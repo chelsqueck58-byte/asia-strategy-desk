@@ -1,66 +1,1063 @@
 {
- "updated": "2026-12-07T18:14:45+00:00",
+ "updated": "2026-12-08T07:58:42+00:00",
  "items": [
   {
-   "title": "TSMC Stocks Fall 5.22% as Nvidia's Taiwan Shipment Review Hits Taipei",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc2Y5UWI1aU40Z1Jadi13eWR5R19OZDdKa1F5cUU5RVlqT085XzNJY2NWUFJDMUJJWDF6RVpYYk9ZYTNNWFBGSzliTmF6ZThkSkhCbG1yVS1VSmVpX2FJVDJCbGI3UVRIQ016dzItcHpWYmc5UUhNUlplY0JPLXRwOTdsSTJRR3hOZGhsUFB2NHR4d2lHeTRPdkZXVUFpcEJqR19QV3A2S1k?oc=5",
-   "source": "GuruFocus",
-   "published": "2026-12-07T18:00:00+00:00",
-   "theme": "Taiwan",
+   "title": "Hang Seng Rises 1.31% to Close at 22,563.81",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVHV4MWNxLTB0MnVfSHpLdlk4QUYwYWxiLXFyWmNXNGJsd1Z1LXVwaHI5RkhJNlpVUF9QOWxYRmpRQ0NSaEU4QXpYXy0zYjRGRTlkSzF5RjhBdGEyVl9OYi15ODk1ZVlESkpWekpkMlNrYnZKZl9IQlFSV0ZnbWxhOTFLSUpZck10SmVfZHlaaHJKWGZsVUJ0OExoZw?oc=5",
+   "source": "Business Upturn",
+   "published": "2026-12-08T07:56:44+00:00",
+   "theme": "China / HK",
    "tags": [
-    "Taiwan"
+    "Hong Kong"
    ]
   },
   {
-   "title": "MiniMax open-sourced MFlashKV and reduced the cost of AI memory by 176 times.",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObkFCa2JrS1dXamcwM3p5bFhrVUNnVUgtX2R0QV9SZUI4LXRLVGM1bVpWOXo4dTJXOTBCT09fWkt3OTNOTmU0NXBsSDJXUWFxY3pTRkpRXzdFQnp2dTlsWmgtc19TZEZoTjFtOTF2X2VzV0dPcE9fRHJHWUJZQ2MtVTVkQ0N2a1pCTVN3RTU5bWVYR3VTUmY4YUxwRGRhZlFDalNIYVlMUFVscWtwa2VYYkY1by1rNFBxa19n?oc=5",
-   "source": "GameGPU",
-   "published": "2026-12-07T17:54:11+00:00",
-   "theme": "AI capex",
-   "tags": []
-  },
-  {
-   "title": "Taiwan Semiconductor vs. Broadcom: One Bottleneck Separates Foundry Scale From Custom AI Chips",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFLeWRCODVSLVJCbGVsZHI5bDFVdHJ4Wm9femJhYWkzSWdwRDhrUDZuRW93MWYxT2MyYU1OZHQyY2l4amctN0R5eHUtU3RUa0RnYm9FNzNkbU1RNUVPd21GeFhGeWJfR0lCR1VGM2RseUxaQXF5ZGhWNWhrZGlmQWVIYnhESHB3NDNtb0t0dDZfekdueW9ySzBIcHBGOGh0UUlRLVRLVjRWSUhMeTJSVnpvaXRrWGNBSVlGbkFsOVdxRlhMazNXUFNQSElQczVVMkE?oc=5",
-   "source": "24/7 Wall St.",
-   "published": "2026-12-07T17:45:00+00:00",
-   "theme": "AI capex",
-   "tags": [
-    "Taiwan"
-   ]
-  },
-  {
-   "title": "US Treasury Yields Ease as Bond Traders Reassess Growth and Policy",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVVNrRmM2b3BtM09uMUxENzg1NXprYVFrY0s5MFVUT25qTGduNG1xTl9TMkJLclJERDBlUXdWNUdRcTBBVVZDQ0ZZODIxaDJ6NUtuT09Cd2xkZTF1dTQ5UkNnZlRMQXoxUzZrTW5nSXJNbkNyVjAxbXZILTUzVl9oX0stUUxrcjRobHpyNzdWSlVaTnAyTWIzaUU1akZnSEl2aTBGQzJB?oc=5",
-   "source": "kalkine.ca",
-   "published": "2026-12-07T17:17:00+00:00",
+   "title": "Dollar Index Stalls as Fed Decision Nears and Jobs Data Miss Expectations",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ka0pFSFU4eE8wODZtZUJqQkVpTld0cTNjOVFOVTNLX0lIMjBWUElKYTFWUmFUYXhKd2NPWVM0OVhJd1h5d1hQWjFLZ0ZVQkE3b3l2RFZXMFJXZw?oc=5",
+   "source": "www.tokenpost.com",
+   "published": "2026-12-08T07:41:30+00:00",
    "theme": "Macro",
    "tags": []
   },
   {
-   "title": "Chip stocks slide as Nvidia, AMD and Micron fall amid AI sell-off and analyst downgrades | Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV2RZUW1YQlRJWjdXSFM4a1ZDR0ZKQjFGZG1LM3VHVG54cFZBMmkyYXQ2YzhYX05pMkhLNW93OEN0ajFteFhpZzlsbjdVUFNTemU2MDM0S3FsanI1OThiSmJjMTkxcGtGSTBWOURsTzRsTmxpY0xKMzY2V0lwaTN3VUM3OHRWZVRRanRLZUF2cDZaQ3ZGNmlBTWV6VmZXX2lfMjhpRWVrcU9IUmtKeTFmRVJkVnZaMEJtMHBRTTUwR29jTmJLNUNwTk80d1FKYzJ4Uk9keDZ1YWpEU2RPNlBTeUhkM1lGWkFkYzhIMTJfUdIB9AFBVV95cUxQeU4ySENZbm5VaTd3M3lSU2xuVzBMNlQtbVJMMTl3cVFGa1VlWTcxSTExazlPLTBaS3hLdEMtVm5abldMeUVvTmhwZktka21LY2pBb0ZGMklSSlVmMkFEU3pCeHNBdEtydEhoekdpX2xxcFdiVVpvVThDdDh1ZldOWktxX25wb3dlVUpORW5MM0NRdFU2VWVGaUY1WU54Z1BNdjAwdlFFZ2p3MFZIa0NDUGJTMEh4YlpSOWhQalRCVXJBajNZdHBnXzVEejZSWkRDNXRYcGNjUDFfRHlCVV9uWExVbno0ZHdpRG51U0V3eEZlclBF?oc=5",
-   "source": "Hindustan Times",
-   "published": "2026-12-07T17:13:36+00:00",
-   "theme": "AI capex",
+   "title": "United States Dollar Index holds steady near 104.50 ahead of expected Fed rate hike",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWkY1V0tyMlpHZVRIbjhNY0hGSWxubXBRcTV3eEhSUU40TzdveldmdlplRlNMZkctdlYySjdpbUtIM1ZNUVpFZUhyT2VIaGZFbVZvbkFNMkdZNnFSUFJSeENRSGMtVGg3T1RpQy0wLUQ3UlFvY0lKZHluV05FTkU4cVVnT0VpeFo4Q1lNZnpEdUQ5S0pwN1o4UzVfazg2RUtDUEtEa2dHRkQxTmFkVUVRN2Z0TGtqUDNCQkRMQnJfNmpvbkE?oc=5",
+   "source": "FXStreet",
+   "published": "2026-12-08T07:40:03+00:00",
+   "theme": "Macro",
    "tags": []
   },
   {
-   "title": "FIIs Invest Record USD 17.3 Billion in Indian Equities in November as Foreign Investor Sentiment Sees Strong Revival, Says Motilal Oswal Financial Services India Strategy Report | EquityBulls",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0xU25YMi1oLXcwb1hOUDRuaEQtaWN2bnpULTlmd1ZhRWYySXh4NEc1ZThKZV9QbDViMVA0?oc=5",
-   "source": "Howl.Link",
-   "published": "2026-12-07T17:05:27+00:00",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-08 — cnbctv:f26e1cde6094b:0",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44LWdpNEZvMTBTdzFvZW1kOXIxWF83T0FMTHRFUGZhdXAwWUlRRkpUZjd4bWlkUFlwcm04cUlvQkJlOGNoclMydDRxX09LU3dMMEs5QkNyUzQ5YlVaajJqVTc1MUJpMVE?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-08T07:28:00+00:00",
+   "theme": "India",
+   "tags": []
+  },
+  {
+   "title": "Japan records longest streak of strong wage growth in 34 years as households cut spending",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NR3VKd0dfTUY2dzRPTmJNbHc3NlFRcXZlbFBlcVhPRjZRMGRLbm4yS1N6QlFrblBySnI3dDVsaXYzTlozZkVONWlMaVVKSmRTMC1ycjRxMHpJWkotQUNGLUg5WTBGSi1hZmI3bkpuckx2Ykxm?oc=5",
+   "source": "CEO Magazyn",
+   "published": "2026-12-08T07:22:34+00:00",
+   "theme": "Japan",
+   "tags": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "Oil Price Forecast: WTI and Brent Fall as Oversupply Fears Grow",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYm1hbnlYRmFqNS1vaVJmTGhjWFBFQmtqSlUzNGI1dWQzNVBhOXRWU1YtcUhyOEdBMW9NS2NLeHFDMWJheHVwZnBCS2Y1Q0F2c0lBb3N4enMyTDRLRGtSMDFfZW04OVBhS1VkVndJcWpBRmxyMlo2VXNKcHdvQnFtRV9YeDY3dVB3bGs0M3JOaUNkSkpWcm1sMG1SOTJJWVRsRXJHaGItYXNvS1E2bU9VckNSMA?oc=5",
+   "source": "FXEmpire",
+   "published": "2026-12-08T07:19:30+00:00",
+   "theme": "Oil / Cmdty",
+   "tags": []
+  },
+  {
+   "title": "Yen's Rate Support Capped as Japan's Economy Shrinks",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGx0VVUzdk1zZEJlX19sdHNtRXAtaWFYRlBzVnpLcGpZYlFjUFZWalBBdmxLU0Y4ZWE3ZXhPdXQxQUplV3hJMVRpa2d0d0JyYklpZ1NHeXdRbkZvTXdocTNoQjR6czBOUlpaM1dpTFhjRFh3RFl6czNkMnlsVU85cExFTlc3anFqRC1PWDFZS2hLcEp3b2Y3bzJKNFo3VTcwTmV4SE1KeF9PWlpEal9wWkFKLWM?oc=5",
+   "source": "Pound Sterling Live",
+   "published": "2026-12-08T07:18:13+00:00",
+   "theme": "Japan",
+   "tags": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "Nvidia vs. SK hynix: 23-hour US trading challenges Korean stock market",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWDVqSzZ5ZUJzaHc5MWI2T25icm43b09TNkNWMHV1SkoxM21xWGJfd1NxWUl4Z0xlaEhSQ2FnR19GeVpzNEwxVzUxSlZFbnNUaWNWN1U2a0FwRC1YOTVrUnlYcE1KMWlqdi1qeHhQS1ZCMjNQMWlVWEVIZThVUl9CUVNMZ291MmxqVVhXUEppeGh6eDlmYWgzNVRuNW5FR0JOb0ZZUFI5bTctUmpIZUttQ3ZYOHJuS0Q2NnfSAboBQVVfeXFMTVg1aks2eWVCc2h3OTFiNk9uYnJuN29PUzZDVjB1dUpKMTNtcVhiX3dTcVlJeGdMZWhIUkNhZ0dfRnlaczRMMVc1MUpWRW5zVGljVjdVNmtBcEQtWDk1a1J5WHBNSjFpanYtanh4UEtWQjIzUDFpVVhFSGU4VVJfQlFTTGdvdTJsalVYV1BKaXhoeng5ZmFoMzVUbjVuRUdCTm9GWVBSOW03LVJqSGVLbUN2WDhybktENjZ3?oc=5",
+   "source": "The Korea Times",
+   "published": "2026-12-08T07:12:04+00:00",
+   "theme": "Korea",
+   "tags": [
+    "Korea"
+   ]
+  },
+  {
+   "title": "3 Taiwan AI Infrastructure Stocks Backed by China Export Demand",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaWNoRlYtV040UUp6VkxUcFpmaC1NQ25zcTN4d0lkVS1sMHZrNmRuWTNNNmQ2emstdE5XSUhfdlc1ejA1MjAxRU9vYllfZDMxVzlaaTF6emh4R0FJYlpRNTdPUkg3R1NoVTZXeEhGT2lUcmx0WkFya2lqN3lodzh0UEliWThjbVhRQWxxbGNDSFltUmo2RE1mV2FOYmxyU2xDa3NFUzE4SzFSZXhadU5zeHJEaHVvY0ZmM0E0bWxyQkpBQTVSZjl0eGhHQVFnN1RzbWVMdGlzMmM0bFRsUTlZ0gHkAUFVX3lxTE9BbjJrSUNVa25OM3FWa1YwbVRCUjc4RXRYT2dTSVhVUWIzQnpteEZfX1dHWU42RkxYRm1YUU1tNVRGSlIwNkotU3A3b0Z6SFlZcFBVWi1XZ2VGSjZULVF5UEd6SV9jRTdXc3FUaGdXc3dQNE5SdHdoQUNFaEhnSV9Ld05KNGFYTVZLb0tDazBBOU96YzNSQkZkd3NJbWhuMEYyV3NNZW01MzY4N1lKaEtjLWpQRXlaUWRkXzJCR090aVV1bi10MDJMcjRGY3hHU3FIVjg3U2R1Um85dC0tbnVXVWEtSQ?oc=5",
+   "source": "Simply Wall St",
+   "published": "2026-12-08T07:09:03+00:00",
+   "theme": "Taiwan",
+   "tags": [
+    "Taiwan",
+    "China"
+   ]
+  },
+  {
+   "title": "New avenue for Indian IT? KIE says cybersecurity demand to offset AI threat",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVDNYZFRXT1F1Q2FWR3dpYTJlZktKODVtU3JwQXk1WWtqWWtRLWthc19pakh3dDR1UFJkRXpmRjB6TXFyY2Y5eGFYNE5iVmx5YkFVbV9hZ1ZfOVdMNGJudzFnRExwMEdxWTNVdEZtX2IxQ2htVjlZNUdmWl9uWjNDSmo3cGlDV2lqeEFhNkFodzVkNThuYnhrbUphdXByQmZSUTRtcEtnbkFOUTBBRFFTRGNVNTQ5T2xaQU1BUThNYW4yVDJsWXhxVV8tU2tsbjJRVjJUOTFFMDHSAd4BQVVfeXFMTy1uMXJDVDVJSnpKZFF1UzkzTTJqSzBZQ3ZsTlpRc2VuUGRFMXNWMnRMcE5rVzVEMkZjdmRJdGhqSU5jenRWS2FBTWR2ZmZybUtWMUxKN2Y1RTFsSjVJd1dwa3R2Rkk4UnZGajAtVTNnVmhfMjU4Ym5Cd0o2WXdDNXNFTjFJaXZrc0RDZnR1aVdRajRDeVZpa3d6T3I0RXJPOFdabGpMTXdaQVBFbmZIUjlBRGM3UUx1Zy1vTXJMSk5ZZzZxcERwcVZ3TV9pN3Yzb05NYzkwMmUwSHZhM1BR?oc=5",
+   "source": "Business Standard",
+   "published": "2026-12-08T07:07:01+00:00",
    "theme": "India",
    "tags": [
     "India"
    ]
   },
   {
-   "title": "Markets rise as IT stocks jump 4.6%, easing crude oil prices support rally",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObldRTEpYd1V3R0hWSWVXTDN6dG1CZ0NKLUJ5UEZEb3IwdnYxYk44VkJoTUVCVlJSZVdqVjVIcTVUNVdwR2ZWY0VaVGxvelVjYklLT1NMUnd5NkQ2SFMzX1pyY2hwaUk5WkJnUTc5TXF6Q3FwX0ZYZUxRb0tURjlEb3RqMkdmd21zX0h3c3NPMEhZQjRxODhZRE5Ock9YU205STd6dWpHRzFxTTZvMHM3cjNfVWN1aHdSWkwyODA1ZDNNRXJUd0dUdHFsQ3hKbks4RHljUTVR0gHbAUFVX3lxTE9LQWlWY0FxTThVTFZTb1BvMUZobFJyTmt1Z3hveHJKbEVFOUM4M0FpbUFqZmtBQm1wZTJWSndLSzVva2lSb3VxZDUzRmZmSFJpZF81UjlXR1VvbjlsRnVKaEY5T3RyTjNtV2gyQURMZ2lITy0xTUlRTUVlVjByTUVqSkFlM3VnZlByQ1JXdmZiWk9LX2VCMlZ5REdtY25RLW92NGVtbmE1RXBEZ1AtbUxaMDU2N2lLWkMzNVFRWHBpWGR1cXg0OTdKMnFkUlNTQVJKWWswblVYd29TNA?oc=5",
-   "source": "Business Standard",
-   "published": "2026-12-07T16:53:44+00:00",
+   "title": "Japan, South Korea Stocks Rebound to Close Higher After Lower Open; Kospi Gains 2%, Nikkei Reclaims 60,000, SoftBank Jumps Over 7%",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdEpBamp4ZUtrNmoya0doNnJLWU1kcXNsQllYVk1zb0tIZmV5RUd2S2I0NnNrcXBWeHpnMFlOT0Y5dEhTNjUwZ0RaaTdXeVUxazFpbF82blBvQXduS2JuWUFtaUxSYzYyTzl5M1lMdmdYUWsyeE1MdkRPSkZPUGg2dTI4VDV1WVRNeENGenU2Z1BTdW5vMGZBdktjSXNtYUxWbXhFbjhnY0RZZGlqTmtlczJWWlVBWmdIdHdaZUpJT0o3V05lR0NLcG5GdW9PbmJnOVowSFZ3?oc=5",
+   "source": "TradingKey",
+   "published": "2026-12-08T07:03:07+00:00",
+   "theme": "Korea",
+   "tags": [
+    "Japan",
+    "Korea"
+   ]
+  },
+  {
+   "title": "Nikkei Today: Japan’s Stock Market Trims Early Losses as Buying Interest Emerges After Recent Recovery in Benchmark Index",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdXJsXzZsTlhtT2hVdnBhemdqOUxFRTdZRUxWZ3ZkZUVfcDJlYnZTNU9VVWdTWVhhaVY2WW42SGc0eVNNUHd2YVFoRmFQOWpTb1RWbmVJRk9tRUc1T0FPT1dldTJ0bmZQTTFSY1JXTU5MOFBiY0lBMUotTGxZVVdvYjlnZzNQMzBzRXBiNEpUVGF2bHJZZ1RpWVczVzU1dmszOExXLW5qOFJiZEYtY1dUT3ZrMk01Zk9ibnhMSkNBR25vb3pCaEFnUjZiQXRhYjJUdHVVZ2ZSc0JGV3lmazhCaTNQN2szSXNWUW1DQ2ZxNmVPTnZJdi0tVw?oc=5",
+   "source": "Kotak Neo",
+   "published": "2026-12-08T06:57:43+00:00",
+   "theme": "Japan",
+   "tags": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "Sensex Gains 382 Points, Nifty 50 Above 26,000; Auto and IT Stocks Lead Gains",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbG42M1dDMkVHYVVfbWFaOVdhRjZqdzQzdkJ6eDhteXo4aFd1OVIyc3pwZDMyR0lyN3VzWDBrdjdrbXhXQkh6dFN4RU9QOXF1Vl9Rd2JjMWhIeVZya2E4aHp6YTctTUxfR3Fsc2NGdVNrc2prRnc2Z3VHOEhHQk05LUxMZFJ0eEQ0V1dCaFFxdW9JLXlkSUNOOWVvQnhLMl82aXpMSTV1TjR5T3M3NlZ6UmdDUlN6ZVVHVlJVbGl6STA?oc=5",
+   "source": "Dalal Street Investment Journal",
+   "published": "2026-12-08T06:55:54+00:00",
    "theme": "India",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "Japan may intervene alone if yen sinks well beyond 160, ex-BOJ’s Shirai says",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa0s5ZlZOZ2trQm5DbUMtQlBuSDh3NnpWTHJOZFZQcFVEWDFnWWNpQk9lNUw5SVI3MElieTJxbHRhbjhyZWxxNFM1NWs3bGZYZm9tQi1IMzY4dkdxamdDRjY1UEZGU2dDRFJ2RzktWVdGMHJUOFZhMGpHZlQ3eVptdjBCLWRmNUY2TFZTaUpfWGJKU2JYZTdQb0dWdjFBWUJrX0hWU21n?oc=5",
+   "source": "KELO-AM",
+   "published": "2026-12-08T06:54:18+00:00",
+   "theme": "Japan",
+   "tags": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "Seoul stocks snap 2-day losses despite AI woes",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVRpUHpDbHpXdGc3QXFhZjFPZ2xpamZBWXI5NTRkNERWem81Mk9BbmtQWlF2c0hHSDVLZ1JMRWlzcVMtZjNzV1BUcmZQUlBnbk12M3U2ZGFoTmRDdllmRkhRbEQ3eTFPeGYtMm5VMUtNZVVVNW5MQ2otRFVqSF9BekFhV3RvM3podFpIcHp5c1NHdnJFZDBhMVgzRGLSAZwBQVVfeXFMTlVUaVB6Q2x6V3RnN0FxYWYxT2dsaWpmQVlyOTU0ZDREVnpvNTJPQW5rUFpRdnNIR0g1S2dSTEVpc3FTLWYzc1dQVHJmUFJQZ25NdjN1NmRhaE5kQ3ZZZkZIUWxEN3kxT3hmLTJuVTFLTWVVVTVuTENqLURVakhfQXpBYVd0bzN6aHRaSHB6eXNTR3ZyRWQwYTFYM0Ri?oc=5",
+   "source": "The Korea Times",
+   "published": "2026-12-08T06:54:03+00:00",
+   "theme": "Korea",
+   "tags": [
+    "Korea"
+   ]
+  },
+  {
+   "title": "Asian shares gain with central banks in focus; oil, Aussie dollar fall",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb0FKa2kyRmxVUjRVbW44MDV2bUxnMDNZcXFrUVJnOEdSV2FvYXUyZ0JsMTJEZjRtQnhjMDBZTXg0Q05kUjVSakNJQUVNb2dWQzAzWkYxdHVlT2l4MzhBQk93Skd5RUxXYXJKYWgweU1LeU1KaEVWRTMxVkJrSHdfNTlmU0t3Tm5JdFRFV3AzM2E0RUNtaU4wajkxQ1c4SmNkYnZkLUEzaWd3TXFDQ1ZZaWtIQXd6WjNQRUtHeGd3?oc=5",
+   "source": "marketscreener.com",
+   "published": "2026-12-08T06:50:35+00:00",
+   "theme": "Strategy",
+   "tags": [
+    "Australia"
+   ]
+  },
+  {
+   "title": "Asia Market Quick Take – 8 December, 2026",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX3VRRVFocVREekxqM2RBdnJUdDBKc05zXzBHMDdLR2p6ODlQOEN1dTBydnAtNlVDSEpHSUs2eTR0MXo5UXhxYXlHTlBfTG5MS1V3SUxyVE1GcW9xQ3F6ZmoxVEdCUVlFd1FFYVc3TGpmbmMxZTlpMmdDRnM1Q3EwbGJjN04zNHlNcVRGUHBvY3lGblZKRERha1hXNnVzUkY2?oc=5",
+   "source": "Saxo",
+   "published": "2026-12-08T06:47:44+00:00",
+   "theme": "Flows",
+   "tags": []
+  },
+  {
+   "title": "China stocks climb on Politburo stability pledge, record trade surplus",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96VVVlUWxsek9RS0F6aTlnX1NrNDNvMUdwVUR6Slo4VjhmWXBFTUpDUEh4bUhVdk54WEFWbWxOcm5VeFZzbFgtMlFYVXBqNWNi0gFWQVVfeXFMTlVTWjNJQUlTSXBwdTNOX2FxblJwbzI0QmI0WlpMRUNmZ0dlTnN6alZRNVJLVURQSWlaNzZ4Rm0zYnN6ZUlGbFlXSGdOTE1Ta2R4U1poTUE?oc=5",
+   "source": "Business Recorder",
+   "published": "2026-12-08T06:45:29+00:00",
+   "theme": "China / HK",
+   "tags": [
+    "China"
+   ]
+  },
+  {
+   "title": "Nifty 500 index hits over a 2-yr high as foreign money chases Indian stocks",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNkM2Z09ZZGdIb1VMbHhlLVRGMldldkpzV0lBa2NZaW1jVUVEUFdranJITkZYLXFrU0JCUFJZbXZGZjJYLW5MRlQyV094VXduV044ZGphNzlKcWJ0bXdER1JPSE5QNjc5ZGo3QVVWYlJ3UE5lb0puWTN4OXhZSWpMQzR1bEVvN2xZYmtab1dyTjJDeThubktSZkdBcUI0TUJXR3dYTUp6YnJQZ2k0WWZCVXZWWmtsZ2pEb0lzN0c2cWxLeFFVcTJKLXNsWkdxNHZsX0NUcnM5SzBEUdIB3wFBVV95cUxQVThhSDFDQTg5UGQ0ODR3Sl9jdGlDRkVLYm9CTzJCVFVMR09qaFJiMzVyc29QNjZzMXYtTzhKWkxWYjZKVWQyWXFiNU5icDI4LTc4UmpmcEV1VnA1cTF1WWRSMnhLSFZHM2pGenFJQ2xNRW04QW5tOFZqb05iVjFCMmtIRmFEMXhtLUl2Qk5EWk1EWEtoMmxXTEFkLW9VOEk0bU9qOGZZbk43endMM3RxVVBTRGFrTng1QWQtcGhyd1BRU3lfTHBuRjFjZ0RNeTVRNVpkTG8wcHFmb3dpZy1F?oc=5",
+   "source": "Business Standard",
+   "published": "2026-12-08T06:40:24+00:00",
+   "theme": "India",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "Brent Crude Slips Below $90 a Day After Tanker Attack Jump",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV01ieWFZcl9PZS1KbjVjNW9uMU9McEtNcFlLNThaV3B2bWJWLS1BemN2T2JHMmlURE5tNlBxX1E2N0lLMEEzUkNXcFNBX1RPSk5wNmZhMThULWdZRVpaYUdJcHZ5QTRCN0hyaEFFY1JQUnEwNGVTcC1BZ2Zyck5qRGJpMkZGUE9LWlBkYw?oc=5",
+   "source": "JournalArta",
+   "published": "2026-12-08T06:39:07+00:00",
+   "theme": "Oil / Cmdty",
+   "tags": []
+  },
+  {
+   "title": "Korean investors are trading the Kospi and bitcoin for 4% bank deposits",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM00xNHJvNGhybzVLYmlCbXhmaUZLUFg1VmcxODhTMDRicmZKNGFVWTRxM1hUR1FZUmtOSC0wNG1zN2otbmh2TFoxUGdFNEU4N0puM09PY2I3RmhkekZlUVhRQWFlY3ZFWDdvUm45UHhMcGdmaG1xNEdoa25OcHRhLWM4cnRKQ3k0czM0VHhuSUhyZkJFS0o0UGpNR0laUW8?oc=5",
+   "source": "Startup Fortune",
+   "published": "2026-12-08T06:36:06+00:00",
+   "theme": "Korea",
+   "tags": [
+    "Korea"
+   ]
+  },
+  {
+   "title": "India equities could return 16%-18% over next three to five years, Carnelian says",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWkxLWkZrd1ZYNXJoamd4dzFtSWlEdHNmVEdqY0tpQThyR1RfcUpjbFlFY3J0eVRMYW4zODhaZm9Rd19qV29LV05FQlpsY2pQRFR5TWVqM0tyVlU2Snhvblo0dTV3bFM4a0xBNDRwanhvWUh4dlkyTjlkZDlwWVFlVzhtLXB6UFYweU44YVJhRlJrejNxejRxNDNvS0Y1aHplUzM4QWFyWEdQZ1pEVWo5YmhaM25wYXZ3SjFaLXY5QnZHcHVSUEtiMFJnMkE4cUVyckd3QU9oOVRPWVk?oc=5",
+   "source": "Moneycontrol.com",
+   "published": "2026-12-08T06:35:01+00:00",
+   "theme": "India",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "FPIs pump ₹12,733 crore into Indian equities in early December",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZVMyVWQ5NktBRy1uNlRaeU5sMWJRMmhZWVdCY3gtSGotZVVRR294bUZfdmlmdmt5TkZrMmdBRGhQSFFQSEJTS1RpOFRTMnlBa3hTVkpSWjRKdG5WS1RNN1U4T3IwRXJtV2RPRnM0RVBLSDhzZVpRLVJLN3lDbTJfSHQ3LUFnUFozck5MRFBxdjJZRVE2ZmtydkI2WUNDZllVc2E0?oc=5",
+   "source": "Inshorts",
+   "published": "2026-12-08T06:33:50+00:00",
+   "theme": "India",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "Sensex surges 700 points: Why is the stock market rising today?",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPM0h0dXMyOXBhUkhfS2ZpR2U3WHZtSmtacjNGZEctOEV1aThfMDdOMkpFZXRtelFPNmdHUlgtY0RQalpkNGg1SEJ5VGc1S29Dc3dOZHZLZGZIa0JOZm9SWXdWLUhBUFl1dzVYY3owc0dLQmFsNk1jeEpnZi1Cc2MwRmZWNm1Id2pKUFhSV2k3UVprTEtTRUoxeWU2QWdDOUtzZkdvb2NfNjBmU2VqbHBfTFYzNjRiNWo0SzdVTlFneXVoWG55c0hJ?oc=5",
+   "source": "India Today",
+   "published": "2026-12-08T06:33:21+00:00",
+   "theme": "India",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "Asia stocks rise cautiously as AI jitters persist; RBA holds rates",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVk1cXB3anA1WGJzOTlrcHIzbF9JYTRUU0EyeVBzZWJ6SzZDLXdRU1I5dkFtX3p4VDQ0Y19EZmZjNm9zcGQyUk40RW1nakFPQU9ZRER1VkdZYVVqUVkwZVhWRk9iWEwteUtYLVN5NkZZUzEtMGtxVUJremdBTVNWb1dLTHAxWnZ2MTN0WVo4M0hIVkZ2anJGbmI3Z1dnRVZPWGdmLU04ejg3aVFwMnZiWUwxbEFDaWRWN2tyMFFzRnBiSTQ?oc=5",
+   "source": "Investing.com",
+   "published": "2026-12-08T06:33:00+00:00",
+   "theme": "China / HK",
+   "tags": [
+    "Australia"
+   ]
+  },
+  {
+   "title": "JPMorgan to cover NT$19.8 million loss from Taiwan stock trading error",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54OUc3NnRXNF9QcjlYOVQ1WTUwc0dsNFhqX1RRUlFfZnZpLVNZLTM2aVB0WEJKNEMwRnJSZXpfQ3dzQW1ZU3gxbFRfS01vZWtGeXVPd2hsS2E?oc=5",
+   "source": "Taiwan News",
+   "published": "2026-12-08T06:32:00+00:00",
+   "theme": "Taiwan",
+   "tags": [
+    "Taiwan"
+   ]
+  },
+  {
+   "title": "MCX Gold Rises 0.72% Ahead of the Federal Reserve’s Policy Decision, Brent at USD 89.56",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd1JmQXhhNHY2V3hURHNxQUhrWDFmeDBBN3I3T3A2Y2R5RFI1U3dQbW1nb3F0OTJOTnZzUGlDakNwcGhvMm9VX0NvN1lDZGlseW90U3NoR3hMMUpIVXRsMEtsTlZ6RHFMWTMyYUhrSnNTc1dfTzJCM2VHSlVqc2ZCTGh0TF8wUGZsM0l4alRHSGMxVVVONlhKMXRyOS1GNm9adGlsYnl5VlVmSXA4aWZGS3QzZ1ExSWRYZG5HVDlhaE5ZWHNsREZQdtIB1gFBVV95cUxNclBmb0hPYkw3V1B1V2ZIY1VveklYTWM0RDZKT29OQ2hPa0JtbkQxRjRIXzA0U2llTUE0RDNzdzduNENpVjRwR3ZzQUlBWC1DWnRfRjNlN0dtNUh3TXJDZzlEMk5UcU1GNGpDRXpaeDNubjRNXzVpUmdpa0hxYzQ4OThZUENaTFQxVUJYMTN3QlQwcU5rc3NaMmVUTnBhS2FNUVpLSkc0VGROY244TVdxSzVtRC1ScUk3VVBxaXI1WklWZ3dHWTl4YnhOYS1IYk9sTGU5Z2JB?oc=5",
+   "source": "Analytics Insight",
+   "published": "2026-12-08T06:30:00+00:00",
+   "theme": "Oil / Cmdty",
+   "tags": []
+  },
+  {
+   "title": "British Pound edges up against Japanese Yen in a broadly sideways trend",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTGNvbkJqRDNCSkM0MmxqdTZFM3Z0SkdvYm1aYjVTWEl2bmRBcW9odEVFUWYzT1RQU0VzaDYxVUVGZTFpYkZXOW92S3FIcTgxN0JTWnBVOEl5dm5CVEh1MHdCWm9Jd1pBaVVFNThOdjg2cENEblZFU0Frc2VkbWtJNGY0TjJXQ2lNVG1wNDRhZVd6Uzk5dXlxNVQtV0YyNzNUYjNsdWtYd0lwSmUzdmU2eXUwMnQ?oc=5",
+   "source": "FXStreet",
+   "published": "2026-12-08T06:28:53+00:00",
+   "theme": "Japan",
+   "tags": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "Mid-Day Bell: Nifty Up 0.53% as Auto and FMCG Lead Gains",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMzk5VGdQSnF0T01wOWx0X19lR3huN1otSV9XM2tfVmo5MEpEcG9YSkdlcGphVUNqTmFvNjRZbzR6ZUpuUVVwbmxhaXdtMDd1WXYtQ3ppa2hhM0szVTF5dk9kalp0S1BBektXcDF4MFl0S0pBdG1BMUc2dWYyN0g0VDNVejNCeHBTUFl0U3pUazkzU3QwSUZZaGV3cEpuMFBlWmtjWmttbzd3eGQ1NGhSZXRxa0VOakgyU3N6MEVrcE91ck52NVdueHlsZ19TQ2xXZzZNYWNaQU9SYUlKWGpRZEFzb0RnN3lJUm1BN29ZaDlDOUUzMVJpcXJrTQ?oc=5",
+   "source": "scanx.trade",
+   "published": "2026-12-08T06:28:44+00:00",
+   "theme": "India",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "Taiwan Stock Market Plunges 2,077 Points in a Single Day; Guo Zherong Defiantly Says: \"Only a Fool Would Short in December\"",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjemNnN3JJR0xCRksyeEc3SGxJNWFFc00yNXZtUlRNeTFIUFlkeFpmbk5hcmRJa2Z4S0NOaWh4V2U0akpLWmdjQXVhb3otOWswa0hEZHcyaXRseExqUW40NmJSeVFmSTZYeTk5a0E0ZVdrZEE4X3c?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-08T06:25:00+00:00",
+   "theme": "Taiwan",
+   "tags": [
+    "Taiwan"
+   ]
+  },
+  {
+   "title": "Asian equities extend losses as Wall Street retreats on tech concerns",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMmpwZFRkdDIzdktkMlZWcURXYkFTaG13OUpTSXVHU0Vpc2hPWkl1RnhhdDFFcXRzbm9VWFNjbFBlTmVvS0JwYk50RlB5UG45elp2Ni1JdkllcWNQZUhXbnkwZ1pMMDNhc29EMkU4M0dSbFJhYVNhaWE4bUhsU1ptOFZOR2tBV05aZHFFYW9TSlY3c1Z1OUVvZVoyTFFzMGJ0VVQyTzhQdEx2dGtrVWRiSG1hcDFMZTNI?oc=5",
+   "source": "scanx.trade",
+   "published": "2026-12-08T06:14:41+00:00",
+   "theme": "Flows",
+   "tags": []
+  },
+  {
+   "title": "Palm slips for fourth session as rival Dalian, crude weigh",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQblo5OWVkU09NbWgzVS0wYkRRSjB5VkFSaUI1MVBzSU5WcW4xcEc4NUdpeVp2cUlKQVE5MVV6VVc3NVpBLUIzcnFJcWwtQWZLOW9zdEgxR2RTdEZubHk2UkxkQXNzb1B3aXlKdTJOdjhBcjFnSGVUZUpvc2xiYml6eTlXdV9BRVp5SUszdnVRM2FWSHlpcjg3eUVtQm5NZ1EySWc?oc=5",
+   "source": "Investify",
+   "published": "2026-12-08T06:13:35+00:00",
+   "theme": "Oil / Cmdty",
+   "tags": []
+  },
+  {
+   "title": "News by CNBC TV18 on TradingView, 2026-12-08 — cnbctv:c537b9eee094b:0",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BUnZ6MmdQXzY0RGVCWTMzODIyTHAycmdXdGlfZmF1LXFleU1pVFdNTHVUcnVmcjZnNFIzUWdNS1N6NHU1RHk1TDBaQXNqdEpXV2dlYUd1N2dtRDlwN1hvSy12cVBPNms?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-08T06:13:00+00:00",
+   "theme": "India",
+   "tags": []
+  },
+  {
+   "title": "Taiwan shares higher at close of trade; Taiwan Weighted up 0.35%",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLXFIdG5tRkxVMEJ5OHVrdU52MU85TDJ6eVA5SzhvbGM3VnVVWTlPRHVpY1VnakJVSE8zcHVMU0tBWHNsVmpXaHV1a1JKdWtseVphZkJnME5mYVFHVFFKOF9Bak9zMmVUTlpsZk93c28tT3hwY3FxQ3RLc2hTOGFJM3FDWnpvMlNmTDg0bTJ1UGpKVEVMVjUzQjdEQ0JJOERIRmNPNzQzeEpJcHM4MnJoRWRrNTBFTlF4?oc=5",
+   "source": "Investing.com India",
+   "published": "2026-12-08T06:08:25+00:00",
+   "theme": "Taiwan",
+   "tags": [
+    "Taiwan"
+   ]
+  },
+  {
+   "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 0.35%",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMDRlRFZBV2JUTzhuWjdsYUVYcVBBZ0pUaUJTQ3BBZ09NQ2dfTXVIOTVOUEc1cFdNMnFadnhuUWMycXkzWGYyWDR4c2EyZ3FFVFZQc0llVlRDUkhVOEMxVm1rM1BBVzZTZHZPOUI0TDM4RFpPLUUtY250NkhWUEZjZjB2LXozeC1jUncyN3BoNkpVYTdrZGU2aVhZbjF5dlloc0tmTHlYc3dqalViRGstejVxemR6X2E0M3c?oc=5",
+   "source": "Investing.com",
+   "published": "2026-12-08T06:03:40+00:00",
+   "theme": "Taiwan",
+   "tags": [
+    "Taiwan"
+   ]
+  },
+  {
+   "title": "Taiwan shares higher at close of trade; Taiwan Weighted up 0.35% By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ2lUTFhkWTNvaGJoM1B6N0RhNmtUQURhY0pDQzUyMmZSb1p2TVJpa3d2Zi1Jc1pDcGVYQm5HWkdfVnhXWWIyb1dCZWV2MjBodGZYZEp6VllMUDVOTnlFR0hjeDE2aHhCcHNnWmRfVjY5NmZjWTV5V0lUdUtqV2kzMkJTQU52LVJVQlNBYTJTTDVEblN6djZwSEcwekdlZ3BZTE44RHZyb1dJRzRJUDFBRFNnTEFJWTd0?oc=5",
+   "source": "Investing.com UK",
+   "published": "2026-12-08T06:00:00+00:00",
+   "theme": "Taiwan",
+   "tags": [
+    "Taiwan"
+   ]
+  },
+  {
+   "title": "China, Hong Kong stocks rise on Politburo's market stability pledge, trade surplus boost",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWDhCSWgyWWRzSFlta3RneklTMmJNYnNCYXdsdzFULThQNE1YVHlPM1RZb2szbV9jNFFLNjBfSG1CeG1RcnU5TDlyVlRhSnlsOFVaNEFjekVub05tZ2hiOUp1RmZxZDM2NEEyaVJ2d05WdTFtYXpWenpUZk42UHhwZER0NERjb3Y2VF9OSnIwM3VWY3pPWFpqMlBzaER1MjkxWlB6alJnLUROODR3ZVJEZ2lORXU3M01YcjdYR21ySk1qNkxvdGxHekNWYmNHXzN4b2FJNkxTRW5sWjEyU3lYdEdtMUhDVkhFdG5kVXE5ZVRUVXd20gH6AUFVX3lxTE1CSzV6c0dXRWxqMEl1YW9fVlNwOXNKa0J4enNmZ2RlWFpCRjR0b2dQd2d1VXFhU2lZUG1mSVcySXY3LUhjTjV6WE03WHZlQS1DQWtYemE0bFgtbmhRbzJVUmhidUV3SHhYVG1uMEJ4LTVtM0FsYm43RWwzMFl6VDFDSDA3Mm5KTzY3bGxNQzYxZ2hlR2t0ZmpiU2d5WnpNcmduMDY3YzZGbDNSaDhMd0RMMngwSURSV19lUVcxYXlHX195Mlh1cDA3Z0NKUnFyS2FCNUN2a2ROZWNHSTJKY2hZQ1dqR2hTT3NUY1VaSnVEODY0OGVmNjNnMGc?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-08T05:57:07+00:00",
+   "theme": "China / HK",
+   "tags": [
+    "China",
+    "Hong Kong"
+   ]
+  },
+  {
+   "title": "Japan's economy contracts 0.8% in July-Sept.: revised data",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBERF9YRzc5X0NLWGhFc2c0UTBOa2FSTEVpbk1fZXBTLVRORF9YSE9uOUZuRmZmSU1xLUxodGxSc0ljOVRkcTF5N2RvUGZYUW9fSm9MU0JORGpCMUJSWW1qMVc2V0w5a1BKN2NJRV9Nay1wRnM?oc=5",
+   "source": "毎日新聞",
+   "published": "2026-12-08T05:49:39+00:00",
+   "theme": "Japan",
+   "tags": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "Taiwan shares close up 0.23%",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1La29pMGN6aWs2RUxjUDRKSDdsbzRtcnRpQnhtM3FMN1JMOE1fdXJwSzlGZWd0cGh4T0dndTkzVzJKNDFfTEc2VktHQVNqaGFuZms3cmxlVQ?oc=5",
+   "source": "Focus Taiwan",
+   "published": "2026-12-08T05:44:00+00:00",
+   "theme": "Taiwan",
+   "tags": [
+    "Taiwan"
+   ]
+  },
+  {
+   "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdzExLWxUMzdmV2VyenU4elRPS2dOaHB5Ui1ncUpuMnFLVWJjZlo5NHdNeDIyZFdUbjVQNm1BcTNjanFVZGdkclhadEc3TXZlM29vbTV6SWo1XzFLWm55T2c5QzFHdTc1SU94TDJDMU1DOTkwZk1CSGNBVnJvVEpqU0Z1ZW5vT1lLa0lzSEdvQXlpYVMyejA5ZDlNb29jQXRhajJDZlNn?oc=5",
+   "source": "CTPost",
+   "published": "2026-12-08T05:36:41+00:00",
+   "theme": "Korea",
+   "tags": []
+  },
+  {
+   "title": "Why South Korea's KOSPI is suddenly roaring back after a brutal sell-off",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWmJHZU9HZFFMQW1yVWtPWkRobnRNTnd1TEduRGZjb3ZXc19Bbms3MHVnRjlZMld5OHM3enhrZy0tVzYwOUxJQ2xQdjlBa3dmRGl1VzE1cXZGbHVPSnJwMGdWSmt2Vm1zcEE3ZzFMTUY2WklOYjB0SzlKT1o0VlFMc2IxTm1JTjFjeEpDa0VYd0FpOElLMzFEZw?oc=5",
+   "source": "Invezz",
+   "published": "2026-12-08T05:32:05+00:00",
+   "theme": "Korea",
+   "tags": [
+    "Korea"
+   ]
+  },
+  {
+   "title": "Japan Q3 GDP contraction revised to 0.8%; BOJ rate hike still on track",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPelZjdEVpd0p3cDYzelZySnVGVDdDZU9NemdOd0xZTVNkWkxIY3Vvd2tRS0FGcF9ZWkRuNTYwdjk0SUpsd2M5VzltdzhTOXZydVNHeWpOb3VHZzlVZ01qVHAxVzBkdU1qV1czb25OdENTaTV0aVBEUTY2QzlsN2otM0pKZkdRNHpzWUpsWVV3bWEyWDhKQ0FnZEZ5QmphVVRqTXh0VE03bkFabTFodHZEN2pNeUdiSk1fUk5fY2lYdG8zVzdPVWVwYURYUDM?oc=5",
+   "source": "ICIS",
+   "published": "2026-12-08T05:28:32+00:00",
+   "theme": "Japan",
+   "tags": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "​Nomura, Goldman Sachs, JPMorgan set Nifty targets for 2027. How much upside do they see?",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcW50cXVaRjl0aE8zanBBTlpJZFpuS3czMEF0VkhGdHgzR2hyZmZtZnVidDZqVWlYZGV0M1JmZm4teHgtdVNYTGgzTnFIcG5Scmd6bW11V1hKZ3pnWWZ3azdIb2VGeGFCZVRsekRHNTlMNUJodGVNaGYyMDNRc0lEUFZISXJyeUdmdHJfdG1FS0hSWE5nTFM4cnlOT3VPaEZQM1ZLYjZnbWlDQUVtcnBJOUk2Sk4waVNTSllwdkpUMHptbHdjVXIySlUwaHhYWll6TDlCUjVuQXI2bElhVnRxRDVHellRUDRZWWVOblZnbDkzU00wY0d2MA?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-08T05:28:18+00:00",
+   "theme": "India",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "Key Factors Behind Today’s Market Rally",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ReHBCZ2t6SXpvR3RIMDIyN0puMVFqOUdpN3FjYWJwR2Nucl9XU0xOX292VzRaa2l0TzNsd2NEY0doV2xiNm9XUXZ1U2p0TjNibWtLYjUtSERZVXAtM1cyMzFBaXFldHlpeG1aeE5sTm0ta2FzNWV3RjRvaw?oc=5",
+   "source": "Equitypandit",
+   "published": "2026-12-08T05:28:00+00:00",
+   "theme": "India",
+   "tags": []
+  },
+  {
+   "title": "One-week high: Japanese Yen retreats as BoJ uncertainty revives USD demand",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWjJXVTJta2pFS2JFdlZyVDhwYXhrU1JTbklfZHFUTkVZeWxmeGRsTjljQ0ZicTRfYl9YQVM4U3BvVC1QRHJhcnFlbnBneFBMcERocFQ4V0Vzc3VqNkF0SEpaNzVDWk5vVS0tUUtRQ0NkUU5QU0xyWWVZRzRrV1M1b2xleUwtMWZnVGdDY3otUFpwa2xTMEJIbGF4UEZsV0lWdkpHQWM0Tjd0VVM1WDF0c3RxUnE3X1RwdXJNdlhSc3J6a0ZGaVNia1o0dzkzR0dsQmtWcnFZR1g2aFB0Z0FCcUJBYTE?oc=5",
+   "source": "www.tmgm.com",
+   "published": "2026-12-08T05:27:05+00:00",
+   "theme": "Japan",
+   "tags": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "Sensex Jumps 600 Points, Nifty 50 Trades Above 26,000 as Asian Paints Gains 3.27 Per Cent",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWC1qc3ZlZy1MMlRKQThVcFA3N3E3RHRmeDZ1MjBPY3ljNzB3MDlINmF0RHRaZ0lFcWhxTmxLWG02WWhhQ1VxZHhlZUtFdk1icDVMSjJVOXU3MlFOSGF1UjJmeEY2V3NrY3Flb2lLclVCanZVcUh1Q0FlSzc3eEthWE9aenFZVjM5dW5wVkRCenNlWXlrTnNjdDZrZ1I1SWFoYUpaY2NJYWFiRXZRR252UXJsLWVHMk1lT250VF9EQkZ1eDRJU0J0S1B2bVNiQldI?oc=5",
+   "source": "Dalal Street Investment Journal",
+   "published": "2026-12-08T05:20:28+00:00",
+   "theme": "India",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "PH concludes Asean+3 co-chairship with key milestones",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdlZjOFM3TVZaZmpYYnA3cC1uXzFaOUJWMWdSYzc3T1RsakNMTDBmSXNzaGtMeGExc1JVUncxZXRGN0RVTThVVTltS0JLZ3N0VnlrTktXWVdzdXlReUh0RW5kSEZUakNnSHc3M085SFNTWFJya2wzYzlxLVVMNjFNdVBTYnU1UnhYelhmNHJta19Oa1lCajkwaExvWE5EMXZCRTE0X210Y0JLN3luQWNQNWN2d3BZZVHSAbcBQVVfeXFMTnZWYzhTN01WWmZqWGJwN3Atbl8xWjlCVjFnUmM3N09UbGpDTEwwZklzc2hrTHhhMXNSVVJ3MWV0RjdEVU04VVU5bUtCS2dzdFZ5a05LV1lXc3V5UXlIdEVuZEhGVGpDZ0h3NzNPOUhTU1hScmtsM2M5cS1VTDYxTXVQU2J1NVJ4WHpYZjRybWtfTmtZQmo5MGhMb1hORDF2QkUxNF9tdGNCSzd5bkFjUDVjdndwWWVR?oc=5",
+   "source": "The Manila Times",
+   "published": "2026-12-08T05:17:00+00:00",
+   "theme": "Japan",
+   "tags": []
+  },
+  {
+   "title": "FBM KLCI extends decline amid risk-off sentiment",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWXFzb3h2RHp1X0hzajRNdnJhYlZ2MkRfT3p4Z3Rhem9FN1hWRUFUdjJJQnNsSWpRa0U1Uk43RmFGM25qNDhScnozdGhFYU8ycnBrNzBnSl9nRHdvTVM3RFlwNjhoX1RzeHNzVzJDdnlWMGF1WmNwaFJYbHp1QWRnNTM4aHV0UWpEMm1GX1FoVTZBYkNRZ094OU1razN2SHM?oc=5",
+   "source": "KLSE Screener",
+   "published": "2026-12-08T05:16:02+00:00",
+   "theme": "China / HK",
+   "tags": []
+  },
+  {
+   "title": "US stock markets begin week with losses",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CLTNSZExXWVg1YnM3ZW9ZYzhHTy0xYWFLVlhYMjdXeFduMWx6MDVTZFNJRTB6LWM3ZkV5SzJ2eklBYmtpNjVaSV9OQlNIU3lCMjItSDdGcTVnbjJrQlNFQ3pMZFVUbDdwejA2TnQ4UGthREVTRkJyNEt1aw?oc=5",
+   "source": "Apa.az",
+   "published": "2026-12-08T05:13:00+00:00",
+   "theme": "China / HK",
+   "tags": []
+  },
+  {
+   "title": "Oil prices decline on global markets",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xS3hNVVhEMktzaGJfdDJnYnRKZTA5N3VGVE1rRXRVTjI3ekZYVWtBRDRPTlp5OXZzeXR6cFdLbkhnbG15aUY3VUZObnJQeG8wQVN3RTUwZTNyeUlMVDB3Qkl5SExhREJuQ1gyX1RMeWFXRW41SUhF?oc=5",
+   "source": "Apa.az",
+   "published": "2026-12-08T05:10:00+00:00",
+   "theme": "Oil / Cmdty",
+   "tags": []
+  },
+  {
+   "title": "Japanese Yen edges lower as BoJ uncertainty meets USD uptick",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMF9YZkUyN2dYSG5LaGNwZURQTFljdk9hc2JyZXFqSDBNbjdBOEdqU19ScVhnTWZxc3ltNzRENms1ZzNzWHRHaTJHVHdqRWFoVzZWdDNDanJDMWx5Tk1GSzVBOFhVUDZjUTVfOThWYW1TZzJWMzVJNHhOcG5IN2VYY0xZZlNrUmwtUVBnQjZUdWhUQlJvQ0tKMDFYZzdicWRENU9BY082TkE3cEJldmNCN3ZRNEt3ZlJBMVFPdkgwM2Rid2VH?oc=5",
+   "source": "FXStreet",
+   "published": "2026-12-08T05:07:45+00:00",
+   "theme": "Japan",
+   "tags": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "Japan's Q3 GDP contraction widens on weak exports, inventories",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdktveG9CZWlSWjAwdWFmRVpHdVdTOFpSV1JlRGVWa1pWRjhjSDlSQmlPWERJUkE3QmEzMnYyeG5JTkF1Q2RRV2lzcDVaS0FQajNTUWlrV1JFOEZMSFNOSkVCV1F1NlR0ZlJjRzlpOFU3UGQ0cDJBS1FaVHZ5U1FFSHZYT1liUnNRbXAzeWRMbG9rVFlsaW9Ccg?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-08T05:05:36+00:00",
+   "theme": "Japan",
+   "tags": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "Foreign investors have a new favourite in India, but it's not IT or capex trade",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc0pTTGVvLTRvclZhX0VYcXdwcUxRNFdnbHduazZ3cDg5RGJoOEE4b01hWjhNRi1CWEJDTHA0S3RRazVMbVhXUHVuQTk5VFJPT2dzMmpqRWJwM2NhRkc0enpKbmVWMVp4dVVNMVhXV1dYQlBRWHdCSXhQUDlEaGJJR01OWlo0TTNqY3VWVFBIMWJaT0xadGFWZkxxM0xINjQ3dW5sMDc5dVhKTWJpRlhpZ2NZTkNjUWQ4em0tMS0xYk5ZR0s4a0RvTmFla0FOS2NzVklfRzlzcmphZ3cydDFMV0ZwVE8xZ9IB6wFBVV95cUxNYU1rYUlUWVBMakVMR0JzUEpXWkZvZVFuaUlvRWxXdEE3T3VwN3hVV1lVRHFVSktPVGhfczluWDRsN0NFVmZIYm81SG9FclpMclpLNl9vVi1yVVFsUEV5cXlHZE9ZeFVZRGVtYVFzVmIxb1ZWdlZQN0tTT3FKSW1kckQtN0hPVkJ0MGhIcGl0a3N2aHZZcUM5R0lUR3hvZXlYSVNhWC1OU1FUSjRjaUF5ZEhvdEplTVlTQldHZ1JrU05hZDZiN0pQWS1hV1g5V01kZ2xzemQ0VTZ0T1FVWlBMTkpzOU50ZWNjMnNn?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-08T05:00:49+00:00",
+   "theme": "Flows",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "Brent Crude Falls Below $90 As Persian Gulf Supplies Remain Resilient Despite Tanker Attacks",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZDBzVVRuTV94VXlXZkZ3NmszYjVDM0psTVh2bXRDLTFDbDQzci1HU1R2eDl3TzNDczlJeFpqc3NTODRBYXVsTHpBUEN5MHpUOTNJa19kM055Q1BuZFJITDM3RzcxbThTc2cwSC1DOU85aTRMR3FxX3IwaEZMWXlHb2s0Qk1UN2lYdmtzUmR0MnNmd0NYNXo5Q0x1SDcwZjA2ZTRyWUtCcmhYLVM3TzNGYWpMd3N5Mjh4NUZxT2xUOUF3bWtMZXpNcTdydEXSAdIBQVVfeXFMTk81RFRYbEpnYzJlbEx3eXhRTlZGSG5RQUp6VEpySG9vWEdaZHlROGxiUURqU2JQTURhaC1hLWtYOHFZSWpxZzN6Z3ozR2hUZlRzWDVqNlZKOVJ6MnN1ME5Mb2pmWU5kYndVNWpudl8yWl9BZENvZ3haZ0JUaUNndEMxMGF5LWl5cjFsamM1X0xtcWhVNVp0Z20tM3g3TVY5U2N2c0pHTGNjZWVid00tblhQMlRjRWl0NEFaQXlDUTVUN3BvSkhVYVNXYk8yZ3JTZzl3?oc=5",
+   "source": "Free Press Journal",
+   "published": "2026-12-08T05:00:06+00:00",
+   "theme": "Oil / Cmdty",
+   "tags": []
+  },
+  {
+   "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1l2UkxlOHBaMW9qMHdXWjRBTEZILS1maW1rVks4eURXVVkycjM5cXlmX0xEX01Bb0YycGhDNmJ4UkhEbHp3d2xOTkhqS1JwTUZjaWRvRHFPNFE1UUNkZjVkX1cxaGVxNWhYZUFTX1JDUmREU0wyY0RtVzNUemQwalFXZWI?oc=5",
+   "source": "The Guardian",
+   "published": "2026-12-08T04:47:00+00:00",
+   "theme": "Korea",
+   "tags": [
+    "Korea"
+   ]
+  },
+  {
+   "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2x4U3k5cjRFVHdrc1ZnVTJtTW05aEJ4RDhHTl9GOTZuMTZ1NWpzOWdQT09OR0VIdXdoMjBubWZkUmdGS0VIZ0p5Q1lPX1BlOGVpM2Vlc1ZnZV9saWlTRkFwUW5nVDU5NW1VVFRtcUhtaGFQejVJV1RYeldYOGVCYS1xYkxuRzR6Z3BKVmYtUk9iSEdxcmp1S3lNVDMyT2x3WGttSEhKRlNrb1nSAVNBVV95cUxNNVhfclpKQjU2Um50UHRDcXRJcEJaMC1vazFfcnZQdDRKLUJKMmg0c1F3dEZUV3I5QUFkVTg1NVBkTTllOS16TUhuMUZWNTlGVkZrcw?oc=5",
+   "source": "Aaj English TV",
+   "published": "2026-12-08T04:45:25+00:00",
+   "theme": "Oil / Cmdty",
+   "tags": []
+  },
+  {
+   "title": "investingLive Asia-Pacific market news: Asian stocks shake off early tech jitters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWW95YW1vTzdHOGhaempkWXotNEdsbzJ3bmoxUTFNUUk0TUc5d0lwYzlNZDNvTHJWRWwyYVdLYnBfNllPdWJ2alV1WmxIRlNxV1FUelNtaEJYanVRWFpnb0ZoUHRuMEhtRC1FWVF4N1BSY1llbGJuRjIyU1lHcnk0ZEFWQ2RwWDNsXy1acGoxekhYajMyWG1DSnNmSGdLWlpQNXVwYkliRzRBajZLQldCcXFn?oc=5",
+   "source": "investingLive",
+   "published": "2026-12-08T04:44:51+00:00",
+   "theme": "China / HK",
+   "tags": []
+  },
+  {
+   "title": "Japan 30-year bond sale draws firm demand as markets stabilise",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFQ3cDJWYTgwSTl5RFVad1FfV1N1dkZYRXdJTGhSN3VkSVF4MFlSU0U3dURyTTZnOXhRaENnYnJpVWktRHVaU3JQRUlyWWFoZjQ4OWpHd0tWTlhqdDZCaks2QWZFV2RMVG1aeTV5ZFdHazFkVWNvWGJtRXJNTlhGNEhhT1Nqd3dKbFdzZ0FDOG5yME92dlRYRm9sRlRnYlFjbjk1OGh0RF93QUFSb3hSS1VScmVaNnVwc2c?oc=5",
+   "source": "The Edge Singapore",
+   "published": "2026-12-08T04:44:13+00:00",
+   "theme": "Japan",
+   "tags": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "MCX Gold prices rebound Rs 900/10 grams; silver jumps Rs 3,300/kg ahead of US Fed decision. Buy, sell or h",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPSGdsVTZOYzZhTWREY3V3cUdQNjMyZ2UwU3g0d3RTNjUxdEpPejJkYWlBSEtGcTdkY2RSV1JiQmYycEdJbnpZaTFMWmd6UXRzcVV0VE1WVDhLRHFzeWY5eUxNYndVeTJydUxqelhmY05WY1o4SjJ0NGZpS05takg0dERpa2x3Q2xENmlyRVRCcnQ1V05vMGFyMFlFYU1QMjRaRGhsSmlaOFdhUGdyV2RPbzVEYTVxclNfb243MnZZQzZZc285clNvWFRsZklEQ1psYk9rUVg3VTRfb2NzV1l0QkdHTFNTVTR4ZUhnTVc4X2R1N1YwS0ZJRkJOT1JPUzVzWm1kc3lOWVBXMlJHTTZQYS1R0gGXAkFVX3lxTE9aUUl5UnRXMXNtQjlkUjVnWEVMV3FndTE4WjZwUXdyYXRpazVJR19jS19nZkdaV1I0eVRmSnpZZU15SmFGWjd5R09xUFJia282c2NCZ09MMDl2Z0t5bW5FZ3RKOUM4MHV0S2JMcjkydVZqTnZwaEpETHNoUFhSSVBuMnV6WTdlaFBKeXpuQVZTVUlEdWVzTVh0UDN2eHhwMVVqblpiYm9jRU1pMlZfaF90cm80NEE1anU5Q28zMWc2dGZfdHduM0hsRG9LTWhycnU5QmNRUDFJM0RxNlA0MVpnLVY4dUFaWTZEXzczNlhGZkhYZG4zZ1FkMC1lUTNHcXRQLWkwYXU2TktzRkhUVTJsNHdwWnd1RQ?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-08T04:39:03+00:00",
+   "theme": "Oil / Cmdty",
+   "tags": []
+  },
+  {
+   "title": "Gold advances despite persistent hawkish Fed expectations",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFpYYkVQVVlZNDE2SmtJNFdkMUtNZnJXa1p5TEc3X216TmNkR1JWWk5NUnMwa1ZPQ3lwa3NjS0RMcGtDLTBsaEprS2JxOXZHS2ctZUo0Q3RkNlJXaTRscGl5NWFJVFc2NUFwSWFpNkViLTU4YURsTldBelo4OWhGSjlhSWh5eEdmWVN2WXBUOWN5Yy1uVTBCRnhENDVjQXd4UUxjOWNOVTdqS2M?oc=5",
+   "source": "www.equiti.com",
+   "published": "2026-12-08T04:23:06+00:00",
+   "theme": "Macro",
+   "tags": []
+  },
+  {
+   "title": "Crude oil price falls on signs of improving global supplies",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMEtmbEVKWjE4bmVTQXZ4cDRYZ25yS0RwMHNZbFhSaktOenVCR1Npc0hncjR4VEVtcEl0WU5tYnFoemJVZmRPZlQ5SGZWdTJpSFk1bHJMZFJiX2p3dW1FUEllaXJ6b1hNYjdYRElFY2pzMTJjMVMzV21OYVd2XzBjbTd5N3d5QTdlaTBNVzBRcDE5R0FNNVBrWllBdnVXLWdoaGNKRDdXc1QxdE94MjhZQWZXa29fWUQxemNiLUNHa0RPbzRyMXhMdlN5Y3Z1b2ViTFRmU1VOTGZWQzFvd3pna3E0dEFfc3JneGpZ0gHyAUFVX3lxTE9lUU9sZlE1cF9YQ0JyRXF3TF9jM0VZMnVEZ1dLU1lFSnpmNjZwb0lPRXpxTFNPYXUzMkJQUm1NUmczQ3hxZGJ2RnVNQ0YzQ0Z0WWIxa2ZlNkUwdWRXbnBDTFNIOV9qc1hwZk1IU0FFR2JzZHRILVotTjI3WVUxeE14SWtGQmNFUGhYUTZOMU40aWxXeHpScV8yNERwOFR3dHV1dDIwWUFPZTdCUnNkcWVqTlhVWEFBQ21Cem1rMXN1VGFpWEFGTWNpZDN1N2dNR0Y5NGtOd3Q1QzFlQ2xxdmtnWEphcnFDMk5KV0lsbk9fNDd3?oc=5",
+   "source": "BusinessLine",
+   "published": "2026-12-08T04:22:08+00:00",
+   "theme": "Oil / Cmdty",
+   "tags": []
+  },
+  {
+   "title": "JPM: Base-case Target for South Korea's KOSPI Index at 7,200 Next Yr; AI Upcycle Expected to Extend to 2028",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTXR5R2xQUGNQZy1aLXZJVFMwbG9STU9VNGw2N1dEZVVzRWNGZ0wtOTd5RmI0a1oyVmx3TXRhaEx4N0VPMVJiVjhmWkYtN0RrTVVvU0VDUTBiNmpRVVJ5NVZrRnNLMUY1bmFwV3k0MWo1MTVRbmNOVktoc1RfWC01YUhTY2JNUQ?oc=5",
+   "source": "AAstocks",
+   "published": "2026-12-08T04:09:00+00:00",
+   "theme": "Korea",
+   "tags": [
+    "Korea"
+   ]
+  },
+  {
+   "title": "Taiwan's King Yuan Electronics November revenue jumps 35% to record high, but HBM shortage prompts cut to Q4 growth forecast",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PWGFubkNCeTJvTTd0QVY3VTVRQXFqQlp3ZHZvbTVWM05fWjJCZkwwVWFoTFdORmdXbklIZHhFVklEaHloY25XUnVQMkx0V1JtMnFBYmllNnp4SGV2OURGcWNPVWxsVXdwODVrVHRDNFN4Q2E3ZGc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-08T04:06:00+00:00",
+   "theme": "AI capex",
+   "tags": [
+    "Taiwan",
+    "China"
+   ]
+  },
+  {
+   "title": "Asian Equities Wobble as Nvidia's Filing Delay Rattles AI Trade; RBA Decision in Focus",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fV2lYRmNrTk8ydjF3X0U1S3YtX0xlQkoxUDJ6YTBUYWtybFlLcU5yQzBJb3JHWFpfVkh5WG5VWVl2RjFYWk9JMkNGc3ZpV3ljLXQtUTU2eTctT0x2TXNYRGJiRFFzelo3c1dFV3RxUkRacUdwWkE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-08T04:05:00+00:00",
+   "theme": "China / HK",
+   "tags": [
+    "Australia"
+   ]
+  },
+  {
+   "title": "US Dollar Index (DXY) bulls appear cautious around 104.70-104.75 as Fed stays in focus",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcWsyYUFQSUFxWGhhUjQzbC1JdUNhUWdPdDNnSzdWMVdGTS1uTXROMEM5RHp6aS1vV3RQYXBoLTZuU05BYTdiX1hVWnZBUDRhc0JKMkVDY1ZTX3lobG5DcUU4NElDWEI2UG1lUm9wNlFZN1M5a1hKc21COHNyY2VET1FKOFFXQ1ZvQkRydUZoQVN0R3VaOVlaUVRENGd6SWR5ei03cEtTckdvNGhmY1JmcHo5VVU2VWQwQ1hOTXoteHhMWnB2Snp4RDkzdWxyN01UR3VBZmIwenRGYkxuQXRjY2xsWQ?oc=5",
+   "source": "www.tmgm.com",
+   "published": "2026-12-08T04:02:09+00:00",
+   "theme": "Macro",
+   "tags": []
+  },
+  {
+   "title": "News by CNBC TV18 on TradingView, 2026-12-08 — cnbctv:63871db3f094b:0",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VT1ZlbC1sa1RURHhsZTNNaEpYQm9JZUQxWkp2MXRxdjByM3U1eXoyNVg3U1hjMjFGRVFaX2dJZ213ZXNxTF9pbkRBd2cxSDFSYXl1V2lQZUhZUU83TFVMRFpkTTFEQkU?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-08T03:56:00+00:00",
+   "theme": "Flows",
+   "tags": []
+  },
+  {
+   "title": "From FOMO to FOGO: Investors flee stocks and Bitcoin for bank deposits",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS3Y3cnZGcTlVVk03cnZoeHJsUXUtQ0dsWmR4MjloMFdNUnJYaDlmeXo0cVVnd09Dck9abFFvOVBGdmx0cXI5emQ5ek1tS2hINXZwRkhqLVVkdGFqYjNzTXBENFpHSF8zWUZCZkE0OFpRSXVZLTR3b0liRXZCZU5iZHhKbm9pZHZUVk5RSHNVcS10dld6VWJsSmF5bnExTGpBdk1BeC1xUm8yNThsZ3pUREJIX1JJa2xRNFQxSHZ6Yw?oc=5",
+   "source": "Korea JoongAng Daily",
+   "published": "2026-12-08T03:49:32+00:00",
+   "theme": "Korea",
+   "tags": []
+  },
+  {
+   "title": "Micron's big run hits a surprising speed bump",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUldlcjFHNzdDZXNZX2RNMngta3Y2ZFd1VzBrNEk2M2FxSzBraVBVZTBDSzhkU1otdHlGMXhzYXhrVjdrekpTbF9LRF9LbUc5TGpDTkx5ajhkc2l4WmdVR3QwQk55V2xUdTNKNjh2TXB1bGpFamhUMktBRDI2NUhhLWhLd3JzaUk?oc=5",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-08T03:33:00+00:00",
+   "theme": "AI capex",
+   "tags": []
+  },
+  {
+   "title": "Asia stocks mixed as AI jitters persist; investors await RBA decision By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT3c1dGtFWTBkWC1mVk1rSEtzMHZSUXNkY3FvRWtsVXRad1NqWUtaVHY2TWdacThETW5sdGduSDdOOGwyNWpsalFmdjdpX2w2QXZBdUlvWnBnWl9EU2dMc1pjRzU2bnIydFJpa1VlbnE2YkhIbVZyMm5PNFdEaGdKanhoanNlT3pOOWc1N3dDbzBxSEUyWHZ2cDRma1N2djl4OWI3ZVBNNkMzYnZZUEwyZEc0S19XSVhxc3JCN0Jfb0pvQQ?oc=5",
+   "source": "Investing.com Canada",
+   "published": "2026-12-08T03:15:40+00:00",
+   "theme": "China / HK",
+   "tags": [
+    "Australia"
+   ]
+  },
+  {
+   "title": "How China exploited a loophole to gain access to Nvidia chips and US money",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb0lsWHB6Zlhib1RoSmJ5N3g1OFFiNjJhNm10Rm1PX3poSllpZ19HTXNnQ0FfWlNwNS0wbUNqZ3o5R3Rab3RXWE5oYWRIWkZWSlU0MElvQ1d5a1VyYjhJSi1vQzNfakhPbkQ5Z2U1ckc2LTZIOGcxZmNpYjM2cXctWFc1LWloYU56VWZNWVBMbnE5RzVJVHdLemczRVAzX0kteWFrUi05NnFwOTJJS1BfUXV1c1lDdmlqNFp1eFVRQkRpaWJyRnVldnhRNE5xb2l2TXZaSy1n0gHbAUFVX3lxTE9MWmM4bVJFN2prSDZMYmljRjhNWEZ5ZXZ6ek5kcDZfVXlidDQ3dXFCS2dYc3VCcmF6NDdxLXMtNUVEa2RLSTJ3YjRKMFpfcDBvdVdaaFc4aml5XzBQQ3hyUWRzNXpBMWp3dGZsSWVwZnEtdmlNN2xSY3hndF9WaWYtN3B2WnM3ZlVIZmxvLWExbmZabWJtNjVTUXBVMVFJMFFEUlloWHhnSXN5cjZOWXYyYWVnSFJsZTZnNWZOWFIySVJNSl9wZEN0Zl9EWHdYd2wxcmhrYkYydEpURQ?oc=5",
+   "source": "Business Standard",
+   "published": "2026-12-08T02:48:37+00:00",
+   "theme": "ASEAN / Aus",
+   "tags": [
+    "China"
+   ]
+  },
+  {
+   "title": "Indian shares seen higher as oil slides; Fed in focus",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeTAtTzh5bnl5SVNPWUxldlFsRHhFQy1UaTBjTHVtTkNqYUdMbXFEbGpubVp6eElIY3JhN2tPTTBiUjMtUG5PLXRDQ0NlbDl0UVB6dmxFbXNDcWxCYTkzSkhlV2MtanoycjVZeG5YcG9wcEU0OG1Oam5SUlNiSmZmZWNUVXBCN0NaRVdIZUlfSklGWk1WSmNIMXlBb0VBNTVwREtiMW52MnpDcVFiY1JranZRbDIwWHdfR1hKdERiXy1tbUVJ0gHEAUFVX3lxTE55MC1POHlueXlJU09ZTGV2UWxEeEVDLVRpMGNMdW1OQ2phR0xtcURsam5tWnp4SUhjcmE3a09NMGJSMy1Qbk8tdENDQ2VsOXRRUHp2bEVtc0NxbEJhOTNKSGVXYy1qejJyNVl4blhwb3BwRTQ4bU5qblJSU2JKZmZlY1RVcEI3Q1pFV0hlSV9KSUZaTVZKY0gxeUFvRUE1NXBES2IxbnYyekNxUWJjUmtqdlFsMjBYd19HWEp0RGJfLW1tRUk?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-08T02:37:31+00:00",
+   "theme": "Oil / Cmdty",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "Rupee draws support from lower oil, softer dollar; traders track inflows",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOUg2Y1NySVJZVThURUdENlpDNWxjakFsaWZRWTlsRmhEOGlOMGpmWlAtWnFmdFhzWmRXSnBoNkJLc3RRWlVuNXA1dGp3UFk0bzdnMGpsVnVHdkR1bnhFVklqVllWbG5uS0Q5SkNaTzhVaHU4Y2V4dTFoRno3NlRnSVVyZTNZVUh4Tk1oYUk1U1FDNy1IZmg4c0tRU0xQVHpwRkVDRjF5WExsX1dCanQ0bGtZRQ?oc=5",
+   "source": "Reuters",
+   "published": "2026-12-08T02:29:38+00:00",
+   "theme": "Macro",
+   "tags": [
+    "India"
+   ]
+  },
+  {
+   "title": "TAIEX records 4th-largest single-day point drop on Monday",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtTDg3QlVSbFNkTG1LVnFyWmtaYmEteWRkRTlHY0hrcWVLZ3dtVjdfTUZ4aTRLVFA5OUNMQ3g3aDFQeDNGRV9SMUVKZnBOUDhIc2RpUVRmaFM?oc=5",
+   "source": "Taiwan News",
+   "published": "2026-12-08T02:27:00+00:00",
+   "theme": "Taiwan",
+   "tags": [
+    "Taiwan"
+   ]
+  },
+  {
+   "title": "JPMorgan sets Kospi 7,200 target for 2027 as AI cycle offsets chip margin risk",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOamFLOTZwTEZXS2R1ZnFDY2dQc19wbjZxSDQwTFRqeHZ2WEI3THY2M2dRSm5yaW52blJiV2ZjN0JrQTBjQ0NhUmVVbHlHMkExenMwOEtvRlVrbzcwQUp2cVRQbXlxamI2QXdxUm9QaDdDVlZDTjZaM3VnQ2pPc0RuVXg4NjBxMWZaYzVBZEoweDdEbEtPSDZDLUNVS09oUDhCdDQ2MXcydTZRZ3EyODl2SjZ3?oc=5",
+   "source": "investingLive",
+   "published": "2026-12-08T02:22:46+00:00",
+   "theme": "Korea",
+   "tags": [
+    "Korea"
+   ]
+  },
+  {
+   "title": "Asian Stocks Rebound as South Korea’s KOSPI Gains 0.63%",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ncFhSdzluaElZYS1YOXI5VzQ5WktVSlBydG1RclZxNnVmcmZIbEVLOVEwX09GLUhHQXZSNW55TWFzNkVqNXowaTc1V0xSWEVyX3BDOGNvRnItZw?oc=5",
+   "source": "www.tokenpost.com",
+   "published": "2026-12-08T02:18:00+00:00",
+   "theme": "Korea",
+   "tags": [
+    "Korea"
+   ]
+  },
+  {
+   "title": "Oil Price Today (December 8): Brent crude dips below $90, down for 4th day as supply outweighs attacks; an",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOMEtKS0RNb0ZCV1laTFlmQlQzRzFHT0R2djltQm9hd0toaUJRczROTkVCanBjZlhpYzkxRmRTWWJIQnlRdE95Mm5icDluMWRILXRGVU13WEJKN1dURGhna3l0Wnc2ODRIVHd6VTdjemx0cUVNWDljNGY5ZzJ2YTZzRWJuQmZ4MHN3cGM3TWh5SFk0SWowMGZTbm1oLWVITnJzZGV4TjNoUXBsdWpBZE1SNXZsNktPQ1lYeWxQZ0ItVDhrRWVZZVdxNlR2UVZmMFVWMnFGY2FsaXgzNjhXTmMtbW5DV2Y3NG9aczBpT3hidWI0ZDVWRV9VS19QZW5KQUxudTlXNVBxR1Y3YnVPc2pxVmlUU1lZVFZ6X2puZWtKT1RKeklmSGhmcVlB0gGvAkFVX3lxTFBOTV9UZF9ueUNLZmh6a2I5b2UzUktuYThja2JIWllQU2xwVkFNUl91cUxyU3FzOTZ3N2lfdVdkOFJBeW1uQm5Zb1l1MkJtTWhsUzdkZS16NHZJN3BVT3g4cXVrZUxXejNEV2RWbXFsRmI1ejdQNnlnWV9oQVNDNThmZmNxVVBjZDd2M0lXeGtGbWFOS3Jzam96UGp6eUR4eF9yZlh5anNmWC10eHFtRUNXX2xweVdhZGRqU3hvbGdJZTZ2ZUpDNkJmMUZZMlJQMTkzajdMZU4zZUk2S1VUa2F6bnhQcW4wa2VwRWVTcGp2bFk5YmR4MHJQR2xxNDFZa0IxV2FzajByeEQ0RGN5YndjdXpIYXE0QTVXb3l5Ulhjam9GLU1BX1RzSHNJbE55WQ?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-08T02:14:41+00:00",
+   "theme": "Oil / Cmdty",
+   "tags": []
+  },
+  {
+   "title": "Aussie dollar slips ahead of RBA decision, Fed meeting looms",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTEcyMDVqMVNmVmVQWjFnYjY0RFpOSDYxUWd0cmVkWVNyS284ZjcwVEw4WXZhV3J1M052R2lYbTlaOWJDcHpneG12M2VmWTdZVE8xZmVHVnhWVjJFbHluNTNhNEtkZVcwNTNLTGN1cERjMHI1Y2FtYXFYcDh3cVBMZTNCOXdOVzk1N2tLOHRUSklaLXNqVjkxTkwtN2c1ckFSV3VwV3NCdmI4c0NYRnBwc0F6MEZWRUZxR1J3Qk9aR0s2RElFVkx6a1g1ZEh3NjA1R2R1dtIB2gFBVV95cUxNaHQ2bWdUR0ZsaDFaeW9JUTNOemtXN3FPV2tyejhJU1paMVNMZnBESHJ4bGVzSHktSVE4V0pDZlN0dXJKWmtSTlRaYlpHcXZ4Rk5ONlhmeUc1NVIydHlCdktMcG5PMkVhbnFNV3lFTmVrMzlVRUw4VjE1LXRnazRXNFpvVEU5emZrSmlTTVhsa1lPT1BlVXpGMTJXVFZuMU11am1BcVBRVHYyODN3VkZRcFg0RDJQLUhnekNyQl8zdGhpRWw2bFljNk8wcDlhbmwtTVB1eC0yVEMzdw?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-08T02:08:53+00:00",
+   "theme": "Macro",
+   "tags": [
+    "Australia"
+   ]
+  },
+  {
+   "title": "Gold, silver brace for US Fed rate hike: Could the latest bullion rally lose momentum?",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUUJsWFNPbnZTMGJiU1dycmd4RHJfRF8teG5yVW1VaXdDRVlER1BlRGVpeHdLY2pwTTNHM2RIVE92bnNNVzNLMGRHYUEwQ19CVHlTSUd6YzhFQnVPalYxSlBkbWFiZGN0OV9wRmpzNG40YkwwUGRkMEN3TmpXSkxPMGVfY0Q4S2lNdkxVNVBPQk9jdTNBQmV2NTlDN2RKWU9GNnVxLUtWc0RxZENCWF9yUXM0TEJRRzBnTXlHWXNZRVNCaUpRN0xwcERWQ01Qb05JZ1pOaUV5b2dvRmFrZHlkY2daTEdJOWh6Vzd4NmxR0gHuAUFVX3lxTE5RQmxYU09udlMwYmJTV3JyZ3hEcl9EXy14bnJVbVVpd0NFWURHUGVEZWl4d0tjanBNM0czZEhUT3Zuc01XM0swZEdhQTBDX0JUeVNJR3pjOEVCdU9qVjFKUGRtYWJkY3Q5X3BGanM0bjRiTDBQZGQwQ3dOaldKTE8wZV9jRDhLaU12TFU1UE9CT2N1M0FCZXY1OUM3ZEpZT0Y2dXEtS1ZzRHFkQ0JYX3JRczRMQlFHMGdNeUdZc1lFU0JpSlE3THBwRFZDTVBvTklnWk5pRXlvZ29GYWtkeWRjZ1pMR0k5aHpXN3g2bFE?oc=5",
+   "source": "Business Today",
+   "published": "2026-12-08T01:40:05+00:00",
+   "theme": "Macro",
+   "tags": []
+  },
+  {
+   "title": "Today's fuel prices (December 8, 2026): World oil prices fell nearly 2% in early morning trading.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMUpHU3V6bEJmeVpKZDM2VWFTcldSMm5KSU05TDlWSFRRSkh4RmRFRFFuQTNUS1I5akxvSHpUc0hXbzZBWHVSbE1rdEVxd2xCSnB0Z3dfOU1EWGdvNGZOV0liS2tjR0JpLTZGcDY2ZFk2UFpyN01OdGExLWhZTlNPellBUzlOWU1pd2Y3Q3RCM1BET1dwYTFfTXZWMlo1b09V?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-08T01:35:13+00:00",
+   "theme": "Oil / Cmdty",
+   "tags": []
+  },
+  {
+   "title": "MiniMax Releases MFlashKV, Using SSDs Instead of Costly GPU HBM to Raise AI Inference Throughput by About 39%",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1ZGEzV01kNlZKRWxGcjhIRG50UzZuUGg0NlNjVzV1THRPQUU0Qml5NV9sNWpnUHBMc3huRFdpcjhqSzVPS3F6ZzA1SXRXUGZoeFBNZUNNbWQwSkt0Umx3OXZkYVp0U0FacC1z?oc=5",
+   "source": "XenoSpectrum",
+   "published": "2026-12-08T01:31:24+00:00",
+   "theme": "AI capex",
+   "tags": []
+  },
+  {
+   "title": "Taiwan Semiconductor Manufacturing Company Ltd. (TSM) Stock Price and Data",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0ta29FY2RGUGp2cGVCeUlDSml5UXBWdHJMQk43a2dSOGE1V2dUdFZzV3dPczNidDhxbzExSGdsZ2JWNWdSLWlncUpfVFlwWmlnWXJobnhDdDdYN3BaTTBwSzhrZWtBQjA?oc=5",
+   "source": "Business Insider",
+   "published": "2026-12-08T01:26:51+00:00",
+   "theme": "Taiwan",
+   "tags": [
+    "Taiwan"
+   ]
+  },
+  {
+   "title": "Dollar Index Hits 21-Month High on Fed Rate Bets",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaDUtTzZKYTFWV0ZvaWpJeUMxdnp0bGd1WWs1RHVIRUIzZnpWWUpEbnlxYzY0RlpUemJ3M3Y3cktqcFRJZmhLaVBhY2Y0LVBndHlUQXNDZEtnSy1UZElLVGFwTUNodlU1blJkLUxLN2xNZjJsS05vUG5oVkl6dlR5dWFlTkQxQQ?oc=5",
+   "source": "Wisevoter",
+   "published": "2026-12-08T01:24:00+00:00",
+   "theme": "Macro",
+   "tags": []
+  },
+  {
+   "title": "Nvidia Lawyer Contradicts Huang by Praising His ‘Amazing’ Memory",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYXp1NUl3ZlpkREdTMkZuMGJRa3EtYWVqb3E4QTZGRmlIQk9XYTBHaWtoZUZXUWwyRHNfYV8xUUdiblY0YUFVVkY3UFJZNk5saXpUUV9VVVFNTVFpYnBrak5BWWstSW9Rc21PODUzemlWZ2lZSHJYcG40V09FakNGOEVIQV96M3MtZkVZMW43cFM5OG1QQWJQU0p6MDFwczdnY2dlY3BUbWFoWF90MW5GdQ?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-08T01:19:00+00:00",
+   "theme": "AI capex",
+   "tags": []
+  },
+  {
+   "title": "Ringgit under pressure as US dollar strengthens",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUm5rYUJNODJMREZ0Unp4NnlJdnJMek9YbUEwLTZ1SjZsMVRSeGpiRjdwMXg3QV82VmxQQWtERG00bEtkS0lPYV9mWjJyV2RKNzJRQmlIb25EZG1peXFYb21Qa1JLTzN6RlBrZmFONG1EOGMtaFVnMDJLTnljMHY3OWFvSnhLbG9BcVZjVk1RWkl2SkdBdHNHTnBwOTlJZw?oc=5",
+   "source": "The Vibes",
+   "published": "2026-12-08T01:12:00+00:00",
+   "theme": "Flows",
+   "tags": [
+    "Malaysia"
+   ]
+  },
+  {
+   "title": "Stock market outlook today, 8 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNWjN1dUtnR3hvSVZpQVVhYjZEb1prS3hRNldHZTlCbkNKbEwzWWtBTGtEM2JjaV9TWEwtVjVtZTllMFNBMUFNanE0elZ3NV9Jb19PdFJta0hYTFQ1VUpUUXVpWEhZdWlQYlRpT3NaQzlyS3FfVHU2SkhYMW5FMlpIWDU1aUstVmpMajI3Z1ZzVFMyajRBdzVha3JWT2RGTUZuSVY3SjR6WkdTSDhjWXdBVzdQTW1uWkxDSGxfRU5fZGQ5ZHV5SV9wYzcxOHhTN0NFNVl6bl9wWjA5czFBMnpVa0IxRzZQMkkxTXhTYVJ6WnBxTHhQVlVUekNwVUhZZzVVendydldiTzZ4QdIBjwJBVV95cUxPaS1EcW5FbV9HY1FDWkxULTQ1N0F1VktxYTBaWGlfSllXM3BTVEt3bVdNdVJMNzV2a3pIUDJLUlNQTmhCODNMR2xWUnh6UHExX05ZRXpWb3ZUVlFub0VRWjJocU8xRXp0Qy1NT3VmVEVCbWdlNW9HMXRMSFA2NlRZRFA3T2dHcnBUSDNQV1FtakxLMFpaRlRFYjM5YzRQSHVYRXFTbVJwV3l2TkpENXlaTE44SVp1am0tbTR4SEFZS3BLSWZjeG5HcHV0X2dsZHhQQWVRSVBlTWp2WTdSbi1pVWw3N3RjZlhWcGZxZlhuVEhhSk0yaF9kMzNOM1lHRzBfajdKbDFCNjgxNm9aRDF3?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-08T01:08:14+00:00",
+   "theme": "Taiwan",
+   "tags": [
+    "Japan",
+    "Korea",
+    "Taiwan",
+    "India"
+   ]
+  },
+  {
+   "title": "Taiwan, South Korea lead Asia stocks lower",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1UmNjdGxCXzJKOURRTFRoTGE2Z0hMMUxtRVROMG9ranR3dFVEVTZ3TGFvdGVPRV81ZjZZVDl1SDRoNWN5QUM4NW9xS3poMERl0gFWQVVfeXFMTjYyVVVlSTcycnlvLUo5M2NJVnFCTHN5eUpaUk1MX1piTXdKMXEyYzFOazkzY2VXOUIxX0l6VjRqRlhWbktKUXFpb1FqaVVUN3JtREg2YXc?oc=5",
+   "source": "Business Recorder",
+   "published": "2026-12-08T01:05:50+00:00",
+   "theme": "Taiwan",
+   "tags": [
+    "Korea",
+    "Taiwan"
+   ]
+  },
+  {
+   "title": "Asian Markets Today: Nikkei, Kospi Fall As Nvidia Concerns Rattle Stocks",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWmdIblJ0RHRNVXdLSVl4OVprMlFxSEdIQUxUWXdhajZ6WkV6SEZIZnV1OFpmcTFZN2pXSTZ5QVl5cHBNdHlKeHhVcjBlQmY0OHlkSUZwejRGeDVpZTVsbVJoS0ZvaWJ4RE91SVQ3S2luQVJLQ0JTVk1SMU41QUgySG1DQzhWNXA1Zm1fTHhNQWV2WFhWcldQSFlEUWlrTFg4bTVqQkxfam15dWF5d3h4RXZxd2HSAbwBQVVfeXFMTkZqSFprR2JMWHVzQTFBZzJvTHhGNjUzU0xTbE40TjY1U2pfQ0U0Z1Bnak42MTlzQ1ZHa1FzazQ3SHpwM1FJTk8xSDNneDc1M2x4TFRyWkNJMEhoRDFDV2oyQmE1aFlxWUJtY2xOeW9aNnRvT2tVMWpGa0JxZjFiSXd3Rnk4bWFCRmgtZVN1OGFIdm9CaFJMc1RqRXlpa3pzc0w2RV91aHJhcFVqYVd0TG5FTXBMWFN2UThzS3g?oc=5",
+   "source": "NDTV Profit",
+   "published": "2026-12-08T01:02:11+00:00",
+   "theme": "Korea",
+   "tags": [
+    "Japan",
+    "Korea"
+   ]
+  },
+  {
+   "title": "Asian stocks set to fall after Nvidia slide, ahead of US Fed decision",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMHNlZUItRWhtQ0Z6QTIyeTRfS21tSFpDM1pXMTNnT1RRTFM4dVh1VkVVNkJIUmx5Rzg3YkFuVXJGYnp1TGlSTWJxYUtxSlZFVUU4bzRhSXNqYzlYd0VIMmNHQ0wzMDZ2SFpweGl3R2hzNElBRWN5Q0d1U1pNZl9tUjQ5S2Y4SGJVSUw4bzNoRTFfZjdWcWZnMWRmODduZnBxTVRySlhta3NUQ25xUjJoRWhrRjNleS1ZNjNtd2hPWW83N0xSUE1VQXpVaEFwSHVNdkQ4Ni1PQQ?oc=5",
+   "source": "The Business Times",
+   "published": "2026-12-08T00:52:00+00:00",
+   "theme": "Strategy",
+   "tags": []
+  },
+  {
+   "title": "Asian stocks fall for third straight day as Nvidia turmoil deepens, AI trade falters",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc0Z1MGdZX1ZpaE5heDJfdzk2Ui0yZEI2RnJkclhPV1p4cE1lVjJBRGgtWWoyYnhmSTctY0hmR0J0SDg5azJxSzdNTUI3T3g5ejNvTHRVTHpnNkhZZm1kVEY4dFVaTldNR2xxa1FKc1ZlMXBZVnlZTWk4X3dCcC1JU182NmRCQkZqRmhyNUNlUnJMVHFpYW94MVNLcHRLTmd0SjhEUURjQnBvRFctY19vT1A0R3IyT1pKeHk0S2JHdGhaWXNhR1p4TFNmZFlZV2c5ZU96dkdaeUo1Mi10d1NMeXV1ZEs5aGM?oc=5",
+   "source": "Moneycontrol.com",
+   "published": "2026-12-08T00:47:42+00:00",
+   "theme": "Strategy",
+   "tags": []
+  },
+  {
+   "title": "SSE Composite Today: Shanghai Slips 0.5% to 3,600.62 as Tech Selloff Meets Politburo Support",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbHJRRTJzaUdKZVcwR0o5dmpDQlBDUktGYnhnY1BHcmdFblhvTGY4U1lQeTRDV0RkQlhJRUtNLW44aklubnNMNnR3bWZDaVpKYmZXMXlYTDVZaDdLYmtSWlNxV2djaDVFSFhpb0E5YXFkeUoyTG5oczRMNVlIcHRVT1EyeUVsRXVsVE1VZXZaN2l3dXAwWFNoWEhWTzRFb3J1a2VRVWs0VXMtcklvN1AzSUtidUxGdVZLT1J1c2VoaXkwQS1TczAzaHd3?oc=5",
+   "source": "BBN Times",
+   "published": "2026-12-08T00:39:11+00:00",
+   "theme": "China / HK",
+   "tags": []
+  },
+  {
+   "title": "CSOP Hang Seng Pioneer Technology ETF Lists on Bursa at RM212m",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTllWSEZQRzY0Y0VYeTRiLVFYV09qWkxpWnBJMGo4RmJua1JJODBmc0ZVRFpmcE5NQjY5czZzeVB4Q1g3ZUk3WEdKbTE5NEI0X0xXdEZJTDVTRk9CMFFGSXBVdzh1MGV0TmJzMjZaLTFxU0xlYUdCU2dBUXB1QWRqeW5sNmNNY3QtcG4xNDd2M25CWG5yZUd6aGNpTGNvcHhISl8zMzZn?oc=5",
+   "source": "Newswav",
+   "published": "2026-12-08T00:30:00+00:00",
+   "theme": "China / HK",
+   "tags": [
+    "Hong Kong",
+    "Malaysia"
+   ]
+  },
+  {
+   "title": "Ringgit opens higher vs greenback on weaker US jobs data",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHhxZ2p0UUlIWEprS0FlcDRMaFllQmpUTTdKMWFPVGZkbERCRTByeVF4S2VlMUxrMUpJRHVYMUF5dldZVF9aeUJFb0tIT21hLWdTTlRkazR0NGF1MWVEQlIwblhWQmVPOUJfbV9SMVc5TmlNMVhEb3l4VXZXcVgxTlN0Z1h6Wi1nSHYxTFlLQ3FrLUZuMXUyMkhYSmtMV2pXUm54b1h1X1ZSR24weUJ1dS1zeFFGVkxH?oc=5",
+   "source": "The Star",
+   "published": "2026-12-08T00:28:00+00:00",
+   "theme": "Macro",
+   "tags": [
+    "Malaysia"
+   ]
+  },
+  {
+   "title": "Morgan Stanley Bets Fed Meeting Will Be the Santa Rally's Catalyst, Turns Bullish on Semiconductors for First Time in Six Months",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JcW55czUxdnJueUhYRU1ZNTc5X0ZHMTZnbFFkSERucFUxZEhObXBtdk9WOWY2NXFxazVqcVpoaVUtX2ZSX1dFc3ZBNGctWVlsWWFaTGJlbl9DbE9pc2M2aVFMU05lNDNwM01DTE5ZYm93MV9PUGc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-08T00:25:00+00:00",
+   "theme": "Strategy",
+   "tags": []
+  },
+  {
+   "title": "China Tax Push Seen Weighing on Hong Kong Stocks",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY2tIWUNFSDh2MWNFZGMtOEEtdmQ3MkxYTVZKY2d4VW9EamJBd1BmRENsZldSQ2V3Vm9wWS1mUUxjYnVVOGp5LTVpLWJCVTd2NDNTMjJXOExZYWlHSWxPLUVWT1prRjNCVFJkNXNaZnlSa3k0X0VidzlBRTJrSV9qbkM5Zw?oc=5",
+   "source": "Wisevoter",
+   "published": "2026-12-08T00:16:00+00:00",
+   "theme": "Strategy",
+   "tags": [
+    "China",
+    "Hong Kong"
+   ]
+  },
+  {
+   "title": "World Markets Watchlist: December 7, 2026",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFN2MnRsYzVpRWpmWTdyMjZVejYwcjlXZlhfWG5FeS1ORTFqa0U4YjU2RW1GNUJsS1RUR2NhMVdCRXNVc0w5THF4elppVWR6cE92cUxScElpbzNhdG9SX25WME9GZ2gzSU1HYWRiRFpZemlkZWlDTW9FVnJUalh0aGU2VGR2NjRDMEpzbEln?oc=5",
+   "source": "ETF Database",
+   "published": "2026-12-08T00:11:15+00:00",
+   "theme": "China / HK",
+   "tags": []
+  },
+  {
+   "title": "Shock Weak Jobs Data Rattles Markets: Gold Surges Nearly 10% in Two Weeks as Calls of a Near-Term Dollar Peak Grow Louder",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BYVNQRWt5WWJULUlUd2hZdUs2UUQ5M1FqOHhjOWZmVnlEeWhhVlIzclZDbkZsV2ZLeFFyUm12WnM1TmdiUWd0RXRkaXlRN0huTk5BcXM5WVg0aWpjZG9rb1doQVg2ZEpaWWJEMm9OX0dNZVpBSmc?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-08T00:05:00+00:00",
+   "theme": "Macro",
+   "tags": []
+  },
+  {
+   "title": "Nvidia Suppliers Say US Chip Build Needs People, Power",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVkF3TFYxZnFrd2daVkMyT3IweWNHVVBYbGxZb2lHTUd3cGRpMHVucEhTbkVraS1QcVZKZndjcHNWNHA3MFk2cmE2T1NkRzZ5d3dZWnhOd3BiUmpReTV0Nks3M2VuUFg5VzVZQlZiT1hOZlI3d1h0ajhGX0ZVMHNJZTRzcmNuZ0tWQjU1TEIyc3NhMDh1eUFwdm1rRG43RFhvRmJxc0luWEkyX1FOU2twZkRVTWhZc2xBdHBRNTlJXzc2UQ?oc=5",
+   "source": "explainx.ai",
+   "published": "2026-12-08T00:00:00+00:00",
+   "theme": "AI capex",
+   "tags": []
+  },
+  {
+   "title": "Taiwan Leveraged ETFs Surge on Retail Demand, Fueling Swings",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZU9QYUwwYkJQQjN2X3hLNzZiWTBkUGJHZGd1RXN0NVlDUGNrb2NDVldmSUtSNnFqc29QSGg5X3BxbEpaU0g4R3JUamY1Nzc4ZzU4YXBfRWdfNEVFS0VaeGs5YkJYNU94Q1J4ZU05NTY5Z0x5UVFtUEh4d3BXWERiWHlzM253QXdwYlFmZXZRYUg0UWVGbkRDWVhhbDRIeWF2b0gzRThBMUVOSGJEX3RJ?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-07T23:57:54+00:00",
+   "theme": "Taiwan",
+   "tags": [
+    "Taiwan"
+   ]
+  },
+  {
+   "title": "Asian Authorities Step In as AI Equity Selloff Hits Regional Benchmarks",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWYxNE0yb3dtUXF6b2ZzTVRsOU0xY1U0b0ZlLUp0dk9qMjBYTkRaclc3YUlCZ2QtWERqZFBBQUtSWGl1MVlrb094R2VnV3hlMjFCYnI1OGtPNlY0ZTR5bnVEak1XLVZSMjI0eHdOZVdybnpuZFlTNXNQMUpkSHJXbTBOVFVrU0ZUOTk2dS1wTTg5N0tYc05wc0FFX20tdEpfc3ctaV8wQXhScEhBeGZxVDBHU3BiZEFBc01nLUtHTVhJeHc?oc=5",
+   "source": "Thailand Business News",
+   "published": "2026-12-07T23:49:00+00:00",
+   "theme": "ASEAN / Aus",
+   "tags": []
+  },
+  {
+   "title": "The AI Inflection Index’s Latest Signals on Custom Chips, Memory and Coding Agents",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbFMzVENsdzZ4dll5akhVZ0VUSlFHSVNhOHZFY2NTaEExYjByZVg4dFhEa3htaXZLektLMDA5SW1kQk53M1Y2NFZCX2tkcUJ5Q0Zya0JCM3ZMeE5fRUcwQkR0SXB0V0JXMXZpS2tXNFV4cVV5dER2RlJsM0hQdENJZ3F1QU9xdjh0VGZ4TFJLOVYwcF9JcWhMRUZrWFk0dndMMHd6akZ3NUJMUHJUdkE?oc=5",
+   "source": "The Information",
+   "published": "2026-12-07T23:26:00+00:00",
+   "theme": "AI capex",
+   "tags": []
+  },
+  {
+   "title": "Jetstar Ends Singapore Flights from Bali and Melbourne",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYnY2UnotTEdwUkdMaWN0U3N4U0FVNnYwYzluRDF5MXJBY1h6dU44cWhtX3VhbVphQ1paUU56cy0tOG5aektoZ015cExQNmRKaXpYX0ZGTVpYTzlKMV9ONlJYRmRNWE1NUmVaTVlqek80ZjBhNGxteEsyRUlhZy1nQ0pGQktQMTNXdWZFUnpRZ2o?oc=5",
+   "source": "Wisevoter",
+   "published": "2026-12-07T23:20:00+00:00",
+   "theme": "ASEAN / Aus",
+   "tags": [
+    "Singapore"
+   ]
+  },
+  {
+   "title": "Stocks fall as pressure on Nvidia keeps mounting",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbU1HeFFCNnJVZmlhZHF1TDRBZW91Vkh2TXIzYUo5ZHRKRzNXa3UybjFZWnZnY28xbDFVeHpSSUdUR0ktOUVzMjFBTUhlVkdLSktFWXp0SHJhbllIUklHYS1KOHp3ekNicExHSDR4YzlBbGFsUjd5WDI2WE8weHFKbTc2Tm4tVlNpQndnQzBORlprVnZK?oc=5",
+   "source": "The Edge Singapore",
+   "published": "2026-12-07T23:06:01+00:00",
+   "theme": "ASEAN / Aus",
+   "tags": []
+  },
+  {
+   "title": "Gold Price Today: Why Gold Prices Are Falling Ahead of Fed Meeting",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BRVR1LTlQejFyOEd6SUNzVDF6c21qTzdEZ0RvSUhUZ2VJeEdjbHVQbXEwRWVPdE9LQjAwV3pOcVVYY21mcTh6a1Q3N2QxV09EcEdXRzBSbW5Pazg?oc=5",
+   "source": "Cryptonews.net",
+   "published": "2026-12-07T23:03:42+00:00",
+   "theme": "Macro",
+   "tags": []
+  },
+  {
+   "title": "Memory Price Surge Could Push GPU Prices to 2.5 Times Launch MSRP by 2027, Analysis Warns",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10dzVveWhNeGk0WlhPd2dZcWRiMGhfUXdvMzhpWEdLY19aaHI1MnRpeGg0b2hoNWEzeVRjb1ppSzc4dmhnY1FJOXg1cDVYbDlqNnlHZVd3T3JNWF9QUlpHQWI0Qm0yQzY5cHlXc05xa1UzQnpuVEE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-07T22:55:00+00:00",
+   "theme": "AI capex",
+   "tags": []
+  },
+  {
+   "title": "America's AI advantage relies on hard power, not better tech",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOS1uZk1RYjVtc19Lemg3NHhjczF6aUtRdU9vSEtFYnFRRjk5bzRHOFNJNEtvT1UwS2NJeUtwNlpSQm9vMGdiRXVWWDYwUHRpeXh1YUdWa1VDR0tEMlBoN1hEbnFHNGdrdHBOM2t1ZHo0N21Uck1uYkkzSEtyMnN2aXVmSm1LSkxOeUNZZXhyb0xiQWFBRlRz?oc=5",
+   "source": "Business & Financial Times",
+   "published": "2026-12-07T21:46:45+00:00",
+   "theme": "AI capex",
+   "tags": []
+  },
+  {
+   "title": "Forex Today: US Dollar Retreats as AI rattles markets ahead of RBA’s meeting",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTUZhMVZGRHRwN1R1YjVZOWVZdVNNb0VnWVo0NWhJaG5KQjBaME5tbHlLWE9CNy11UXFReVFSRDAxQ090X0F6dlBVNkpFUUU1d3VpVE9mZ3ZxVHlIY1JlVnFtVlVMdmtZVUI3dklVZGlSMTA0ZmdQbm0zcDBON3V3Rm9YSTdQZDlUeGlYZlhycDJKMHdYX0laUGZwQ0pzUkdTbGpCZGdpZjI2bktHVDcxTk1waDVOYU5GOHZ5TlpuQXp2Nl9JUHFLMGx1ODlQNkFwMF9tODh6VQ?oc=5",
+   "source": "www.tmgm.com",
+   "published": "2026-12-07T21:44:14+00:00",
+   "theme": "Macro",
+   "tags": [
+    "Australia"
+   ]
+  },
+  {
+   "title": "SK Hynix Weighs Adding Compute Functions to HBM Base Die, Targeting Commercialization by 2030",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nRDZCLVNSVGREUkQxQk9LZmllZEZ3aG10eENKVjN6aU9wYlFtN3RGSUh3Tlpxa0xEYlZwNFlTdkxzaDBKMGRXSjJ6aDlXN1Q1Q2NvQTlfNlppSjN0dHBuVUZ3bFVjUE9QQ1Y1MnI4cF85ZHJfdUE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-07T21:35:00+00:00",
+   "theme": "AI capex",
+   "tags": [
+    "Korea"
+   ]
+  },
+  {
+   "title": "Wall Street Splits on Micron as AI Memory Boom Faces Test",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMUZTNDlmaGVkbnFUdUJUSndoSWdGelM3YkIwUnV4OFdaX0pIYTRvNm5zdVFYUVNUU0lGSERsRzQ5VVpBNlNRVUxMY3JYQ2w1aHNMR2lQNzVlVURELUJpaTdGaVduazFHamNyQnVuTWxlY2RqOGpMempVVDZ4RWlxaThDYk5EejBUVmhrTHdsZXg4S0N6?oc=5",
+   "source": "The Tech Buzz",
+   "published": "2026-12-07T21:00:34+00:00",
+   "theme": "AI capex",
+   "tags": []
+  },
+  {
+   "title": "SK hynix considers adding computing functions to next-generation HBM",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRFNGYlpSWWpyY2ZiZkcwM2ZBMHJNRG9wVGRiSDF0RU51WFpRVjhRNG5TeWFXZUV3RU85S240aXRzdUIzQ1JXQThJazNVM3R0MVF5VkdfVXB5NFlOVlBrWHM4TEEtU0psWlVydkx4ZVNCOTNUNV9kbHlWN0FtZWNzR2M4Y2s2Z21Cei1XLTNR0gGOAUFVX3lxTFBEU0ZiWlJZanJjZmJmRzAzZkEwck1Eb3BUZGJIMXRFTnVYWlFWOFE0blN5YVdlRXdFTzlLbjRpdHN1QjNDUldBOElrM1UzdHQxUXlWR19VcHk0WU5WUGtYczhMQS1TSmxaVXJ2THhlU0I5M1Q1X2RseVY3QW1lY3NHYzhjazZnbUJ6LVctM1E?oc=5",
+   "source": "Chosunbiz",
+   "published": "2026-12-07T21:00:00+00:00",
+   "theme": "AI capex",
+   "tags": [
+    "Korea"
+   ]
+  },
+  {
+   "title": "Grab Holdings Limited (GRAB) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMNGZpMVd3UWtxV3JtN3BtWEJrU05DSVNBaUFqNFNRVm5pZ0hCR1BrVWdGQmZMXzNtU0wzR19mTjVzcnIxVnRndHRSQkRQNEZmNFE?oc=5",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-07T20:38:35+00:00",
+   "theme": "ASEAN / Aus",
+   "tags": [
+    "Singapore"
+   ]
+  },
+  {
+   "title": "Out of Memory: In Testimony Transcript NVIDIA CEO Says ‘I Do Not Recall’ 138 times",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVlNkUENrdVBUZkFxbDN2cWpSTDE4X0lvM25jR3YzYkdDMzdPTUNsVzduenprVlRtNUdldEVYblI5QWRKZEhNR1MzNGU3MEpHX0lISlVnNzh5T3kwbWtLZzJVZmVSQ1M4dHA1OEVpMEJzaDFCa2V6QnhTS0daeVY3Z1dmbU9LLUo3dWpQcmtwRDRSVmZBZXVBcjN3OFZEZ3RoSlJ1eWF5MFZoUTdpQ2h4N2djbUlpMXNo?oc=5",
+   "source": "The Maine Wire",
+   "published": "2026-12-07T20:02:34+00:00",
+   "theme": "AI capex",
+   "tags": []
+  },
+  {
+   "title": "Market Factors: Top picks in the yield-heavy utilities and energy infrastructure sectors",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNGFBeVhvY2laRTMtb1hYOVZqeWh6VUxhQm1ETEozX2FFcDRhbDJfRXY5WmFNdU13R3JrV3kySk85RUJxc3V6Ykx5WFYtNjdnZGpMLTBEb3kxX3BVdnV6cS0wVGVZV0M5TUEyOVMtVS1wTWkya1Y3M3BYMXo0N2pkcG1Rc1pjcjFrQjBPVWkxa2MxQnRrb1hpYnNZeXVPc1ItTElZZWdVNmttaTFNWUM0YWdDczlvb2pucDlPWk1Jd2dKZw?oc=5",
+   "source": "The Globe and Mail",
+   "published": "2026-12-07T19:45:17+00:00",
+   "theme": "Strategy",
+   "tags": []
+  },
+  {
+   "title": "BofA Says Buy Dollar Dips as FX Positioning Remains Light",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOencxR01zRnI2cjJLdDdfNkhXM2M4a1JZQmxZYWVncjhaM2tVWjVYbU9LUzlnMnBNVXFaQzNVRUxYS1U3dHgwWWJST3VwWmctQS1QTi1ob21aSzdWVzZpZUFJWW5NTjNUWnZybHJBUnV5Qmd0SnJyV2dvdmV6Y093RzBnZ293aXl1TXpaZ2p0N1ZHN2lUZUtxS0VOX0k4eExqVnQySXFXdGVHeHBN?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-07T19:34:37+00:00",
+   "theme": "Flows",
+   "tags": []
+  },
+  {
+   "title": "Super Micro Computer Sees Multiyear AI Demand, but Supply and Data Center Delays Pose Risks",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRUN6cG9wS3dQdU16NmIxZ2hFTGFQNlY2MjM0TG1RUzA3aXkxVDY0RXhfOFMxdXhMUXp6Z3liZXRVVS1MRm94eENfQVRrZlJPRG94MnhpLWQ4Y0JhYWQ1VGRkMnVWSlpKUXNEQ0RjeDdRYUxXb2xTalFuQmtGSElUNENOZDBDX3kwZWxZbU80X2pFMVM3VllJQUlFanpGenI2dkJKVXBLaFNDalNSQUxwcTBNbEczT2NKZUZVZkI1M3VUU3RXa0RBRGFsQ2lnX2haY0NDNUZWRURUdUhqUHRGc2Z0RHIxZw?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-07T18:12:19+00:00",
+   "theme": "ASEAN / Aus",
+   "tags": []
+  },
+  {
+   "title": "US stocks fall as pressure on Nvidia keeps mounting",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNkY1bHdxVXFMTzEzem1rRXVkOEowdTEyQTJpYm5YcEJHTXlfeHktZURrbWRuNUM4RC0wemZjTHV1cGxWTFM4d3FpZFBBeWFLaEFGM0dUXzVoMnRZZG15M2xxMExjN0xtOVVVLU9sV2Y5WHZwS3FDelRMdDE1YkJ5dEVQZzlKRkNPa0RYZExUT0VvUHE5eGtFQkdLZ3p6Zw?oc=5",
+   "source": "The Edge Singapore",
+   "published": "2026-12-07T17:02:02+00:00",
+   "theme": "ASEAN / Aus",
    "tags": []
   },
   {
@@ -74,135 +1071,20 @@
    ]
   },
   {
-   "title": "Brent Crude Oil price falls nearly 4% as persistent selling pressure and weak technicals weigh",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTkI4Q25ZWWV2aWxtZ0k3dU9GLWJrcHFwYkNxcW45aFV1QTJKbGo4V19DNFlFcHMtYncwZUhCdkRZMTNyWnQ5YmxoNmhRNkcyUjVNNnhMN2ZtOEQteUMxYWl6bEJ6N1dHd0RJYi05TkxRQXU5MDdXRUt2dmNlb0hqdF9iVHA2SGh5djhZZ0k2a1FMdWNL?oc=5",
-   "source": "Traders Union",
-   "published": "2026-12-07T16:46:40+00:00",
-   "theme": "Oil / Cmdty",
-   "tags": []
-  },
-  {
-   "title": "NY Fed Survey: Inflation expectations ease, credit access tightens",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcElSQ1FWUm14MGNzcm1HTkNkM3dWbUdIRGhRZFlUR3ZsbTN1VG9FTDRGMWpvTm9CODkta3pUUjNGS2RTc2pHbDh1dXJIUXBQZmNjTjRVc2xxWUN0YzRuYURrcjJBZFFyR29IYm1LUWJ4cFFLUXBPdzJTZ2V2bW91Y3BTLWpwZUJvYWdMbC03VU9iUFhFaTJ4WEFIQXRyZXhMeXBxbGozemh5b3c?oc=5",
-   "source": "FXStreet",
-   "published": "2026-12-07T16:35:56+00:00",
-   "theme": "Macro",
-   "tags": []
-  },
-  {
-   "title": "Dec. 7: Sensex jumps 681 points, Nifty reclaims 25,900 as IT stocks lead market recovery",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3A5MDZjUDd1eENaQldyUXBBRF9heWxucVRVMDRSR1h0QVNWa3d2MlU3NENTSTZHV042UVQ3R2Z3YlhORnZtVC05VkZST3BXcmljbDlTdU93TnlGbXhQUXlud1AyUkRFVDBOWXE4S1FSNnRtWGVDRkpYaG5fXzFCNVVCb19RZmlEYTI2QUFBcGUxcjF0Q0ZXdWY3TnkzRFNJTEVhODYxUnhGSnRDbWZhcWhn?oc=5",
-   "source": "The Indian Awaaz",
-   "published": "2026-12-07T16:13:44+00:00",
-   "theme": "India",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "TSMC No. 1 in odd-lot transaction value on 1st day of new mechanism",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YczhXdDAzMFAxeGNlYXIwMWxjcl9xX2M4eUIyQmRyb0JTNkFLREMxWFU5UDEyT1FQWUdjYjdWNExBY3BiaUh3ZXdFNUdhTUJsa0tCVV9PVzNpX1c3WHNxX3pBX19Eemd1dkx0WTR3Zkc1MDFBNXc?oc=5",
-   "source": "Taipei Times",
-   "published": "2026-12-07T16:00:00+00:00",
-   "theme": "Taiwan",
-   "tags": [
-    "Taiwan"
-   ]
-  },
-  {
-   "title": "Dollar Index Falls 0.18% on Weaker Treasury Yields",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vR0RWNnVIOE1KWmdpdmEtOUpoUTR2NlhsMzNJaFdRc25OZTlPZ3hXUkFyazVQaVZ2YVpKOHRMTVhPaUVhZXczQXppSHZmWE1hb18xOUh2UG9DbThMYjJveGVfbXFrVWlPMlNfTl9LdmZBUUd1S1poVG5uaXlHdw?oc=5",
-   "source": "Wisevoter",
-   "published": "2026-12-07T15:56:00+00:00",
-   "theme": "Macro",
-   "tags": []
-  },
-  {
-   "title": "Gold faces a fresh test with Fed decision and inflation data looming",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0VETlQ5Ql9YVEhrYnhEbkpmRE9YbFZPWWJfelhuMGt3LXNfaWFLRklfN01IaE5aRUY0cGZrMTdNbF9tMkgwQzIzNkI4RzdYY0dvVDdhWE5meFhZYXhqemtMb0pRRGdyLXhzSWFRTGVkamtVaTk3YnVqTjJSQUs2QWdHWG1QUzM3S1VlMUEtQUZsVmlFeS1hMTlFRi1jUUZ0cm53RHFURlEyX2dOaWZpcWpENTZoLTNBTVdCckxiNEg?oc=5",
-   "source": "FXStreet",
-   "published": "2026-12-07T15:52:54+00:00",
-   "theme": "Macro",
-   "tags": []
-  },
-  {
-   "title": "US Chip Stocks Fall on Nvidia Filing and Export Concerns",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ2lDbC1RMEhGV1JucHhXb3JLQ0xCbzc0MFZhT3I0T3owX1UzSU9rd2VqNG1oM1NTbnFmTHRnRjh3TTBoRlkzRjRzXzRudzZlTmd3OWZQQlphamVyMkRnU0FNc1B5VGF1V2NEREY5TDZJNFJGMkxKNmRVU0lKM0c5UmU5a3l1Z3lON3RGaXprUno5cVE?oc=5",
-   "source": "grafa.com",
-   "published": "2026-12-07T15:51:56+00:00",
+   "title": "10 Best Online Brokerages For 2026",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VQXRNQXZPbllYWFhtLTR6ZWZMNWZKUkJkYVVJUV94bHQ4ei11eXZVZ2hOYi00cWN4RlRTMGpZbXlQZEZyRlYyNXRzMHVlRHR5ZWFLYmp4QjhnaUthYXZIREhMU2o5VVFTYldvTHFR?oc=5",
+   "source": "Forbes",
+   "published": "2026-12-07T16:41:00+00:00",
    "theme": "ASEAN / Aus",
    "tags": []
   },
   {
-   "title": "MiniMax unveils MFlashKV, an SSD-backed KV cache for AI inference",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObkNmcVFFS19LenBGM2xHal9qcWRnSHJVbDRGQjdjVjZNN28tWDRYaXJwZzlDVTByQ09KbTZ1VktMQW1Uemt4WGZsQUhnNF9sRlk0MkxIaFVKVFQxLUxGN21QZnBUcVRqb0xnUUFVcWFvSmtjYlJDaVBBNjk4NHZnUlBB?oc=5",
-   "source": "Pasquale Pillitteri",
-   "published": "2026-12-07T15:50:49+00:00",
-   "theme": "AI capex",
+   "title": "US Chip Stocks Fall on Nvidia Filing and Export Concerns",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeU12Nndyanc5ZndKNzJoZmNiSlJDSFNSbXMwS0pfVWVIblB4U3o2MU9CNUVoRHhIdUxOMWRCZ1B6Mk14QURNSzZFSV93NFYteks0bm1xeGEyY3MwZWVaRV9BOWNNWkg4NFZRdE5hd21GOTY3dXFsZFYtSmg5Qk1uZk9fMVJmSU5GM1ZOc3piUjNudko3V001NC1pWjNqSHp3RS0zWDcycExsZWVja00xaEpzcGVyX29GUkMzWnpUUWhXb01mVjFuWmJuRVlQbHlGUExJOXVDeDgtTHB1OVFQcg?oc=5",
+   "source": "grafa.com",
+   "published": "2026-12-07T15:50:54+00:00",
+   "theme": "ASEAN / Aus",
    "tags": []
-  },
-  {
-   "title": "Everyone Screams 'Memory Peak' While Jim Simons’ Fund Makes Micron Its #1 Holding—Why I Can’t Stop Buying at $727",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYjBfTG9mcV9sMDROQ1pEeThFdXNoTHJpNVNRd25jUEZpbFpvRzlpYVZXZzZUS1FmWFBTVWFJMmd1VFJfY1Z6ajhRWVVaWEhUNE1LRzVCMFo1X0lHczgzTXNPa3plaG5NcG1QTnlaNGtCWF85dGc0U0ZVRUQ1bjFzUlVfY3NSdXRQaGR3WWVjU0E4Q1YxcDdROV9VM2c4dEVGSHdXVHRUWGc0akY3VFBzSlpObktIVzNHV2tJOVpBRV95T2ZDNnZpTmR3RzJaNGI5aWgxLTJNRG9PYnNIYzc4QWFKRXVWUQ?oc=5",
-   "source": "24/7 Wall St.",
-   "published": "2026-12-07T15:45:00+00:00",
-   "theme": "AI capex",
-   "tags": []
-  },
-  {
-   "title": "India nowhere near US on AI frontier, China only seven months behind: Former US Deputy NSA",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYzdRckZBWDlWNmg0bHdfVWp0MExUVW5Xckk0eVdSa09Qal9Vd2tTZWRZckgxX3dNeTBPMlFSaUYxcnIzSDVqWWt5VmNSUlVMazRNV0l1WDNGUF9zWHhiZ1dRNG16Z1E4bkIzbERZV2h5MGt4bEtoMWFWWkZyWkxrQTN6ZVNpY2xxTnppNUxyRkZSVVpZS3hkYjdxSUU5NzhOSTRjaXJkalFjWXZsRUo2OWF1Rm5iY1FyZ3fSAccBQVVfeXFMTlh6QkVZYXRNVEhvdW93d2l6cnk3SFBCWHBvb3R2SUJkdUdXU0FiRVJSTlVHdC1ETkhFQ0pFQVNHTHAtVGl6WWlveVBlRU9FaEdpa2dGR1VWNDNfb3VnWklKQ1BUNFdOcDZRUVRFN3NJeFEwN09xYjViTk9LLXhMNEJTRkdCTzNpSk8xOHFFUl9ZM2R0dlh6NXRhNERLTE1EbHhfcEdVN28tbHFEdFQtemxTYjJTclBVem9zUUFBay1qT2ZOM0hrNA?oc=5",
-   "source": "EdexLive",
-   "published": "2026-12-07T15:30:00+00:00",
-   "theme": "AI capex",
-   "tags": [
-    "China",
-    "India"
-   ]
-  },
-  {
-   "title": "MiniMax Open-Sources MFlashKV, Pushing AI KV Cache Onto $1.25-Per-GB SSDs",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pUWFWM2dlZnZ3S3ZOa0dieDZYdnVsS014LVRHellxRERBSVRUeDk5dEx5MmY4Vl9wSlA1ZTlfQXpOMnVieDB2MVdYUHd2bWVNaERfbFQ5QzJXRVZwUU9tTDM2QjVsbjBLSHlXQXc5U1N3czV1SlE?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-07T15:25:00+00:00",
-   "theme": "AI capex",
-   "tags": []
-  },
-  {
-   "title": "Treasury Yields Steady Ahead of Fed Rate Decision",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzJwVjZZaGczOUZERURLdWRBTTMyaG9JbElLRVIzU3RWUmotQ21ncENWSGNLMmlHcW5ud1dweGc1T1hVY0pYQmtoZ3hfQWtmQ0lvcThtRjZ2dEJQRW5KcUlPNlB5bnpJZzRscnZfUG81ampfbWN3WmZFdUVBeWxNcHAtM283QlRfQW93TTJXQzhsdw?oc=5",
-   "source": "JournalArta",
-   "published": "2026-12-07T15:04:24+00:00",
-   "theme": "Macro",
-   "tags": []
-  },
-  {
-   "title": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip",
-   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPamYwRjByYkJrVW5QcE5fTnpveW5SNS1CemtCQ1pSc09MbmxtR29FTkctQmF2dUpkQm5kQTFxdEgyVTZvamtaSzN3WWlTRlBXaDY3c2NIaHZsemQ5cHZJNHBIRWlxQi1IaFVwcnFKYjVyN0ZuRHhRYTVwWjdVc3JvSExfNVhfWW9qV0pjT2VrcTUyM2VVRjQzN2QycXFRa1N3RGtqMl92S2FRMjlsMW12RmVUNGdzSHRxWlB3aGVibmZOWEUydWozc1RrMV90c0E2MXhTbDQ5TXhnMXp2MERBWG9uSGppUUtBcmNJZ2NINXRmOUhucVVXMW9oMWc3eTFQVjU4YVR0ZkZYcEk2OThuTUNuSWc2R1I2Qjltd0RQT2c3bHJfR1hubWpWMmYxcS1idEpVWXNrUFBJLWg1cUE?oc=5",
-   "source": "Tom's Hardware",
-   "published": "2026-12-07T15:00:00+00:00",
-   "theme": "AI capex",
-   "tags": []
-  },
-  {
-   "title": "Taiwan stocks fall after Nvidia shipment review",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSnctUWZacnNNRHVkQTZCYTVrTUxTLUh6c3JhNFA3RjJjeVkwamxJR3ViZHlwMWMtYnZXQ2xHLUZLaXE5bnpmWm1rN2E3N0J6NnRXMmxFMG8zMFQ5aXFrZmFoTUwyMlpDNG9BOHE1QUVRenNWVWVEcllwVVBMb19BeVlSVHJaZw?oc=5",
-   "source": "Startup Fortune",
-   "published": "2026-12-07T14:55:20+00:00",
-   "theme": "Taiwan",
-   "tags": [
-    "Taiwan"
-   ]
-  },
-  {
-   "title": "Japanese Yen: Intervention alone cannot sustain recovery against US Dollar - HSBC",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeWdHMVZiRUE0Mmw0STh1RGw3b0tadnJpVmpVcHhHMUVjSWFVUmlWRzhrOEQzNEFpQlpWRU1RdXluVS1DZjluTWxzYjZ1TUpodlhibWVQa0tOekFfWGlxdzNXaXBMalF6VXljS2U2bWNyUEpwdWVrZ1ZjQUktMGJtRi1BQzUzUG9kb25XRUhoUVVnWTBzVlVUeWFMcFBIM1c2aWtCQzUxRnFzUlI3TEtkMXA4UnVwT0pILXBKMlJmQy1Lcnpaa2lUWGI5STJaZnF0am1IYTVMbw?oc=5",
-   "source": "www.tmgm.com",
-   "published": "2026-12-07T14:53:27+00:00",
-   "theme": "Japan",
-   "tags": [
-    "Japan"
-   ]
   },
   {
    "title": "UBER or GRAB: Which Ride-Hailing Stock Is the Stronger Play Now?",
@@ -215,76 +1097,6 @@
    ]
   },
   {
-   "title": "BOJ poised to raise rates in December as weak yen fuels inflation concerns",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeDcwclhGUU9BRmh2azNNeS1NTGtjaEJXdmphNFNKcDMwM3RVZU10akw1UHVCdEVZWXBqOTBzcVgwSWxkN0Uwb3BXVHFWZ2UyakRIcGpGUmxQcmJVVmVqY1piNXlWYWVpbVo1SjE2RVJFaFVob0RaWVl6S0c5ZHVMcEQxUEY2NzdIcDJsbVJPS01GQlItaWRBcHprMHdIcGVneWJiWXdBLWdLZVpzbnY4?oc=5",
-   "source": "Minute Mirror",
-   "published": "2026-12-07T14:47:12+00:00",
-   "theme": "Japan",
-   "tags": [
-    "Japan"
-   ]
-  },
-  {
-   "title": "US Stocks, on Your Clock: Longbridge Launches Full Hour Trading as US Exchanges Embrace 23/5 Trading",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYjJ3ZUNzWXA2R1FPWUUyaHFKUXNtekFiZWlmSTVMQ1RvWXVyd0RsbWplQUhUYnFNbTloeGFpRlc1TlVwSnVBNTNZN1hNR3RJRV83d0JRb0dyQWhOQjRrdjJrcHBqeTRxNk5NVnE4ODVuOVNmM1hPR2ozRi1valRaa2pkOXc5YS13cXp3MURuUDJDVEZtNjJYUEZTVllUaW4zbU9EU2gtZlREUDBVV0tNcU5LRklUUDRBX2JTS19TR0haU2F4R0xBRmw2N200U0lsSERaeHRsRWlBT293U1E?oc=5",
-   "source": "Thailand Business News",
-   "published": "2026-12-07T14:47:00+00:00",
-   "theme": "ASEAN / Aus",
-   "tags": []
-  },
-  {
-   "title": "Jensen Huang Incident Pushes Korean Semiconductors Into Storm",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUUdvN1NtT0hkemFlckdQVS1OOXRmY1Y5d0czd3RMeHpMNWpWQk1CbERtY2FSMUFBZmFEdHViZHYxUGcybmxtNk0xbVJ3X2NyT2ZMSjFIZnlaNUNHYmMyY1Q2U0R1S1lpRUJCSHB4R3JrdF9RcFk4dmJKS0kyVEZKXzdYOFNFT28?oc=5",
-   "source": "조선일보",
-   "published": "2026-12-07T14:46:17+00:00",
-   "theme": "AI capex",
-   "tags": [
-    "Korea"
-   ]
-  },
-  {
-   "title": "TSMC stock falls 5.61% with hourly and 15-minute RSI in oversold territory",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1WeFEwNDhiWG9DNG9yNDVyQUlaV2FDWFVmbWpKQU5iNXFZLUUtU2gtRW4wSmFhRG5wN1Vsa0xTU0ZKQTJLNFByeFI4NVFZVFU3R2loMXdPa29zT1VNWEFHY0Z3ek8tRmpvanJVZlg5WXJmN0E0SFFNVkpYdw?oc=5",
-   "source": "The Cryptonomist",
-   "published": "2026-12-07T14:44:54+00:00",
-   "theme": "Taiwan",
-   "tags": [
-    "Taiwan"
-   ]
-  },
-  {
-   "title": "Nasdaq Down Over 300 Points; Tesla Shares Plummet",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRnFBOWctREtLMmRlcjNDR3ZabUt4V2N6bkRVNjJSQmY3NDBUOV9oQW5WYkJ0b0NndW8zTVdwSXB2R2tZNkV4clRwWXJqNjZuTlZLSEJMY0o4Y2ZoREU2WEVKY0YtVXFoRFlaaWRnSFJIYWZYOGs5NGlHdHN0bjAyX0FwZFpwNmxJbW1yYy1DSnJqWnY2SDNQbEZ3UlJ6MkY0dVR1ZlhDUk9lUVFrTXNOSw?oc=5",
-   "source": "Benzinga",
-   "published": "2026-12-07T14:43:57+00:00",
-   "theme": "China / HK",
-   "tags": []
-  },
-  {
-   "title": "Analysts Hike Oil Forecasts Again as Energy Flows Face Slow Recovery",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMzg3aWlBQnBmc1Ayd3JhamhRbHNFOGJiTGxhanBHUjdvUl8yTTNKNHZ3WGx4a0lqSHpTQTJUeHowdG5rOW1aVjJVNzA5UFIxYl9UQUx0X2FSUVV2X3pYRndCdERWRGo4T09KQ0FXMFNnRTVabkU3dnZQeFkzQm1PbVh6SlhtTUhHS1BxdlFGYzZxMmpidkFVWEJqT2Jxelk?oc=5",
-   "source": "EnergyNow",
-   "published": "2026-12-07T14:38:59+00:00",
-   "theme": "Oil / Cmdty",
-   "tags": []
-  },
-  {
-   "title": "Oil Jump Sends 30-Year Yields to Two-Decade High",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUWk2WC1hN18wT1RfM3dHUFA4N1RoVkNJSVNtdVJYaTZWQzhJbXlLV2RHcTlNVTRRa3dFcWJWMXkwQWI5QS1FdnFsTGg3ZjVQVE8xbjE3QjBuYUQyZEpzMHZzZGd2UzFfNlZqUnRXc1ljRGVWV25OUERiQnRiU0ZRMThjS1hWdw?oc=5",
-   "source": "EnergyNow.com",
-   "published": "2026-12-07T14:32:34+00:00",
-   "theme": "Macro",
-   "tags": []
-  },
-  {
-   "title": "Rand steadies, eyes on US Fed, inflation",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeGtYeUxWc3U4ZjJlbzBCbE9lTXRuX0dYSHJMUENiejAyR3lYVlJSeFR4YjdXVE8yY1F2M2Zxc2ZCVExjbnNySF9VLTZyVUxxdU1sdUhmZ25CMGpPMHN1SUxTOE1RdDMxOVNpUzNjbWtYR0Y2REljS2NLRmlhc0g0VFdGekRXU3Ax?oc=5",
-   "source": "thenational.co.za",
-   "published": "2026-12-07T14:30:00+00:00",
-   "theme": "Macro",
-   "tags": []
-  },
-  {
    "title": "J.P. Morgan Releases 2027 Alternative Investments Outlook, Highlighting Selectivity and Expertise as Private and Public Markets Converge",
    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOUm1YaVhpMmo1MFFPX3YtRFo1TVpCTGhUUnFQOF9TcktLbW1iVTU2cXh6RlZaQzkxd3R3cVBWNTROdHdabXZGd2w3SG1YOXBEM01MWkFDOW5heUJSZjdDaGVUTDhIU3NVdmZ5UkxmaXExdzVRcGNqMUlOdENPN0hPTm1FbzIwcmszOFh5bEtabmpTTDRvSkhMLVJ5ek5lS0Jhb1o2T1JzY2xkYlk4dHpka0xiQ3FYUVZqRy1QcFlob1JNWnRyNks0QW5uUjA3dEg0T1l5QmJnWmEzaXYzb0RRQzFKUUlwVzlMVmRnV2x4d0M3eEgzY1YwM0NKUmVNS2pfMl9VQmNYeTRLcTBqYTdtbW9PZkpCY2lad2s5QmRhcEc?oc=5",
    "source": "TradingView",
@@ -293,653 +1105,20 @@
    "tags": []
   },
   {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-07 — cnbctv:39cb50c5e094b:0",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YOU9qN0QwRDBzM3BCRDl2Y3hLWjRtc2plU0R1cXQ3elhNYmdLdGl4ZmprVGJ1NXVxWjBkVmg2Y0c1Q3R0eGUzRWF4ZkhUeHZNYVo3dmE3WkNEQXZhMnI5dVo5dm5TelE?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-07T14:29:26+00:00",
-   "theme": "India",
-   "tags": []
-  },
-  {
-   "title": "Taiwan stocks drag Asia lower as AI trade unravels; peso hits record low",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmNwSnJTOFlEbDBQTnRYUV83RG1neVRUTzhHZWNSSkhMZWt6T3JDZmR2U2xUbngxazZFNC1NdVZYY1NIWXRhTmhYTmVMUlJWaUg5Tks2OGxBUE9oeVV3cVE4WVNLSXdqdlByclQ3aVFFUlFsT29Hd2xpMTR2cmlhYUw5UU9lLVJoNEVZajV1RE1veVZwM2xudXlwTzFzd3Q1dk51eWVleTZYVHZwZGx3?oc=5",
-   "source": "Malaya Business Insight",
-   "published": "2026-12-07T14:28:30+00:00",
-   "theme": "Taiwan",
-   "tags": [
-    "Taiwan",
-    "Philippines"
-   ]
-  },
-  {
-   "title": "J.P. Morgan Securities Admits Erroneous Order That Sent 16 Taiwan Weighted Stocks to Limit-Down in After-Hours Odd-Lot Trading, Absorbs NT$19.8 Million Loss",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQcGRRazVzZU5XVHp0MTB5dzh5NS04X3RtOGN1d1lfMGg2anBNSW9oTHpHSEVESXZJTEYta3dmWnVlSTRyMVZuZzJ6R1M3Sk52em5KNERrQ21uVWcyelNGcU00OTVpX2dkNi1KRWdCckZoMmtyNXc?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-07T14:25:00+00:00",
-   "theme": "Taiwan",
-   "tags": [
-    "Taiwan"
-   ]
-  },
-  {
-   "title": "Nifty 50 Could Hit 29,500 in 2027 as India’s Growth Improves",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE14TU1vU1pxX2NLWEZCZzg5NUxyTDJ5ZUF4cDFrb0xUWVVHYXJQU29tWXUtd2lSNkNsYjlV?oc=5",
-   "source": "Howl.Link",
-   "published": "2026-12-07T14:20:00+00:00",
-   "theme": "India",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "A Stronger Dollar: The Implications For Middle East Economies In 2027",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZHJKek9zQXVDMVFETW5Icm5EZFBYZFJsUUQ2QklMQmEtZ21fYlVybDU3b3dpS1lRYWgwRHo5N1RBaGxSamt3TmdUTXRURzM5R0FkRHZtdFJxZFhDLXVoa1hnaklGbFRaV2ZhQ3o0NndPN09lZFRkSnJyUklqYWxpWnZSSWlnekN4aWF4X3lVNWdXUWpBUC11b1pOVEFHNVhlZ292YnEtUG1uWlowZDVGYVU2aWN0M0JQRWdvTDM1dzlGNmhyTXVr?oc=5",
-   "source": "Forbes Middle East",
-   "published": "2026-12-07T14:16:22+00:00",
-   "theme": "Macro",
-   "tags": []
-  },
-  {
-   "title": "KOSPI vs Nikkei vs ASX: Which Asia-Pacific Market Is the Better Bet Now as AI Jitters and Rate Hikes Collide",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mUVN6VDVNWkphUlBYM2UzUXdiX1hjN3VUS2toN3A3OFlCZXRPVFJyU0NDWVBaWVBIWFFXeVpjeDR5dU42OVNjR1FNN0tuRERRYlhsMWVsVlNmaWdjNWllTmwyazFhVllBY0hMclZsRS1aQWplSzdoSWUzUXR1dw?oc=5",
-   "source": "International Business Times Australia",
-   "published": "2026-12-07T14:15:06+00:00",
-   "theme": "Korea",
-   "tags": [
-    "Japan",
-    "Korea",
-    "Australia"
-   ]
-  },
-  {
-   "title": "China AI Chip Stocks Retail Investors Are Watching Before Tariff Changes",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaXB1Z1BCWDJTNGJySjBLb0tkcW9UUG8wbG03a0lYalpBMFpqVks5S3czUGtMd2h1MTQwR2p3Q192UHZ2MVlVUC1US195UERwT2ZQTVFHbjZJUVBhNjVZRWZTcWo0NGZuTzZDczJEUWxWQmVCeW03QjUxdlRSTGdjSGh6TWZha3dDWU1DZFYyMmppY3ZwWmc?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-07T14:10:41+00:00",
-   "theme": "China / HK",
-   "tags": [
-    "China"
-   ]
-  },
-  {
    "title": "US stocks can keep rising in 2027 despite AI slowdown, Goldman Sachs explains how",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRkZOTkJwQWpVSU9qM2lrYU05eWxhNEhReU9tNVJJclhLMjNVWUVXU2lMVHRiNm1mMXpqcTk1YWpxSHFPTGtzMU5sZWFQeVRpYXhzVWtKYy1OZ1liakFiMWZ0OVhNQ3BsdmRLY3l0Smk4TmgyZDU4ZTlmbENmekdqbHdUMW1fQVMzOXBxeXVsX2doY0haM3JwM1I0TUV1bkxxY01Pd3ZoM2V6YkxsYnJLVmNlY2hUQW5DSzNV?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXFsMldVME1TTkt2SzNWZG11aDA3dWJMUHRtLXVDY01TQ2ZBUUxEcDBCZ2lqZ0NRRW45TTc2TzdvRTlNRUwzNF9KOTZweWpTQzhYQ0hiSmNsNVNIbGVIZFU2TGVHODl6NUp4bDRiUG9IXy1abU44VDctQjQyU2w3TVdBMU0zbjJvRi1NOW1lUlAwdnpsQ2V3WHV3cFpSRnpUaURIY2R2aUZWV1M4ajJaZVJmRnl2S0k?oc=5",
    "source": "Invezz",
-   "published": "2026-12-07T14:10:14+00:00",
+   "published": "2026-12-07T14:08:56+00:00",
    "theme": "Strategy",
    "tags": []
   },
   {
-   "title": "Gold and the Fed: What Matters Beyond the Rate Decision",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX3p6bkRQRXBNODVQSi1ZSDdHbE1yTzN5b19aUjR4cjFyQ1R6cDJicXVhLXF6M2w0WHNhLXhwbGFrci1aV0o1b3hUeGFkdzBIcVNJWXhtTjM1ckVZQVp1M19vRlJkemNaQjBWY0dtMTNNY3FLYzJBV3drcjRpTUV0VER5U01mUjV1WEdaUy0zd2RkOFB3VFByY1dtbUdmQUF3TEE?oc=5",
-   "source": "GoldSilver",
-   "published": "2026-12-07T14:08:33+00:00",
-   "theme": "Macro",
+   "title": "STOXX Emerging Asia Universal I (Q2QP.Z) Latest Stock News & Headlines - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xQk5EMmQ4Q0kzdW11UVhZZnRlVllQUlBxNXVJUEktSmRpVlhraVlXdlBINk5zODNJM05PSFJyY2EtMkMxMWFvbkZBaXMwM2w5WTlFY21PeVFXOE0?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-07T10:32:19+00:00",
+   "theme": "Strategy",
    "tags": []
-  },
-  {
-   "title": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQckhnWkNrdVVCSmpBN2ZKMWYzY0F4LWZfeEg0TEN1ZGo3Mjh5OWxueUp2cHJnYzhyNE5Hbi16S0ppZ2hSY2ZBRUpNZklNT1kxbEIzU25VeHkwT090YWlRMDU3QzB5eEpiVG1JWUFqYVZrdVBUQ3drSGU3R25zQmREdGxHS0xYRXUyNGphTEQ2bWFwc3RYSkowR04tandPMkJGQWpPeXItb1MyWXY3UzlnU3IySUM?oc=5",
-   "source": "Kitco",
-   "published": "2026-12-07T14:02:07+00:00",
-   "theme": "Macro",
-   "tags": []
-  },
-  {
-   "title": "Gold Price Today: Why Gold Prices Are Falling Ahead of Fed Meeting",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON2tsNFBPX3YyU2U0MWZqQWVEZEJRb1hreVZSZEQzSTNrN2MxLW9vWEltODV3MWkyN3VHTXFDWFc3ZUEwZHZQaGhVLUtrWWYyRzFDMlZQTGNpdTU1anJSNUNOZ2lXcnFZSDhIUFhUVXFaRHJOekFETHN2bDIzVVpmZXVpV3Y3ZDZzNHBXbS1CcGt3ZjFId0c0YW9VNzJ4OGl3OS1KLTBQUnkySXBocVVxT0xpM0hiQkloM0hWMWZXUU5MTXc?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-07T14:01:00+00:00",
-   "theme": "Macro",
-   "tags": []
-  },
-  {
-   "title": "Dollar gives back some gains as traders look to the Fed",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS1BKQk55T3NJaDFzcnV4eHVLQk4tUXlBelRhREt1SkJkenp5SlVMMUppWWlJTWFUaHNvR1VESHZXQlQ4WjBOaWsyRVRhVTNwR1FCT1VaaUZnV202LTRiTWlnNkt2WFN0T2RWV29FNzZ0cEdDUnoyMGlERWhPVUljNTdFZjRoQWR1bGI0UnN5dGpoQXZwU09ORjhPdU5HZHBQWXc?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-07T13:58:51+00:00",
-   "theme": "Macro",
-   "tags": []
-  },
-  {
-   "title": "Japanese Yen: Recovery against US Dollar needs more than intervention - HSBC",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMHE0MEwxSGFHajlSWUltV0oxUHl2U2NkZDJaZUpXQ2t2Q3dOZ0VRWU5PU2pXNWt3ZTNuRGJNdUdCTjdDYmhoVHlCMWhJOHFXTnhkb1puWGg0NGpFWFpLX2syMVYxazYxWDJ4VGVELTViMklfVk1OOThERUJzUGtzT3oyOXp3ZDYxbTBTRUczYklNd29zQ3lXdkRDVVFORGhMRDdMdjhDUmtzRkt1VVQyc3dvYV9jb00?oc=5",
-   "source": "FXStreet",
-   "published": "2026-12-07T13:49:51+00:00",
-   "theme": "Japan",
-   "tags": [
-    "Japan"
-   ]
-  },
-  {
-   "title": "Sensex, Nifty post best month in six years as foreign money returns",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLXlwSUJyd3Y4X2VGRU1qclBvRUJxeDZIWG9IRzZ5SkxqSUhXMW5sd2puMzZ0QTZQclJGb0d0Y2Rwa1lldWw4R2pUd1RDR2hNOWEzMVdnb3pKRnk4ZjZBdWxkcVJkR0FoTXByLUJtWWQxSVREbGc5MUVQTUFYNjVscGt3cHVOTGlOYTE2R1pSalk3Mi1lLTVxVDdYRkJMVjIxQ2RCM2NERWFBTzNJcHpUUHN5ZTZSSFpyOHZmbk1GenhJc3UtRGZqbENtc0ViRlhrS3fSAdIBQVVfeXFMTS15cElCcnd2OF9lRkVNanJQb0VCcXg2SFhvSEc2eUpMaklIVzFubHdqbjM2dEE2UHJSRm9HdGNkcGtZZXVsOEdqVHdUQ0doTTlhMzFXZ296SkZ5OGY2QXVsZHFSZEdBaE1wci1CbVlkMUlURGxnOTFFUE1BWDY1bHBrd3B1TkxpTmExNkdaUmpZNzItZS01cVQ3WEZCTFYyMUNkQjNjREVhQU8zSXB6VFBzeWU2Ukhacjh2Zm5NRnp4SXN1LURmamxDbXNFYkZYa0t3?oc=5",
-   "source": "BusinessLine",
-   "published": "2026-12-07T13:43:23+00:00",
-   "theme": "India",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "Nvidia Export-Control Review Rattles Taiwan Stocks",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jV1IzOFpyS1M3bXZ1UFo4cDVweXZJVVA3WXZMMVZFRkVlbGV2TWVGQ0pSb3VYREJYc3pFZ0ZBdEkyOFpZV2ViUGQ2WkxjQk56SkFxQUFBaF9fNUh6VWNtMXJpMm5OdHBDQnk2QlM3TkdxN2RPYWdZdTY2ZDBzdw?oc=5",
-   "source": "Wisevoter",
-   "published": "2026-12-07T13:37:00+00:00",
-   "theme": "Taiwan",
-   "tags": [
-    "Taiwan"
-   ]
-  },
-  {
-   "title": "Current price of oil as of December 7, 2026",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MOFZxVWxOeXdOSlQ3TTVHdWs2aU1ORGhoa1dQaE5yb0g4Y3BobGxZLWFYV0FhMzh3WHdBd2RGX2JvOUJWOG5lRDJfMjBQazZyQU80RWZLbjIyVzB2aWxJOFZ3?oc=5",
-   "source": "Fortune",
-   "published": "2026-12-07T13:30:00+00:00",
-   "theme": "Oil / Cmdty",
-   "tags": []
-  },
-  {
-   "title": "Rupee gains against dollar on softer greenback, RBI's surprise rate hike",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSmFhcHNZSjVhVU1MZTZPemxOdWJOVnA2OEItTVAtZXhNRFpHZmZTY2dZZW9xUUgwb0VZbC01dVBFNzMtdWd4QmY0X2NsRkdMb0IwcThITTdROWlYYWJycnpORDlSSVdDZ3pmcUUwMW5vU1IyMFNqc2FDSzJCZFh1anFWZWFaZlFQVWp0ZnNsUHVyZmYxbHVCRmR0c0lEWTl2cWVuV1ZXQ2NrbnRhT05iNlNvdFFRMDJQVjYydTVvSmFqN21ydmN4UjFhZkV1VWJIOXV2V9IB2gFBVV95cUxOOUYxXzFTS0Vvdi15MUVXVzVaUzY4TEs5Ql9SY0tPY1NlaHZfbHVqdEZHbFc4cjN1d0tYZW90dkM0OWtaam5yNGxVanVtckVwQnh0UUlIQTZ0Qm9xNmU0NGduOVNUcE1xVk5GYTExS0Rid29mUkI0dWVuOEpwVW9XYVV6ODNua1I5eG9TY1dVNktCd0gyRTRVSHNpQmJXSmVZejl4TVpBWGpEMnN4NkFleVNvbnhXX2lVVzBIU1N2TU4xaDRDczdpLTFIU28tVDhlcUpScUF4aEVYdw?oc=5",
-   "source": "Business Standard",
-   "published": "2026-12-07T13:28:19+00:00",
-   "theme": "India",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "Yen Stays Weak as Markets Price a Slower BOJ Tightening Path Ahead",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNkZKLThsUjNQRVJnZ3d3OWkyc0x1V0o1TkR2eTJEbGNnMm5yZTZ1UUlTY3VOOFJRNUVpb2FPa0QtNC1jRG9ualc4U3pPLWNQbHg1dmFLSGo4SkhzUGVWZDE1U3dJTGZtU1R4M2ZkTlFoX21XTUxGZ05QejBRR1lUeWFjX2NwT2o4UnM2TWlFZjl0S0RJaXBZdHJFYjhXSWZval9JdThqb2ZqczFqcUxySDRR?oc=5",
-   "source": "Disruption Banking",
-   "published": "2026-12-07T13:28:05+00:00",
-   "theme": "Japan",
-   "tags": [
-    "Japan"
-   ]
-  },
-  {
-   "title": "Oil Price Forecast: WTI and Brent Stay Range-Bound as Risks Mount",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNmVBRGtHTDNBT3Ffc2JTR2FSNmR5THV4Z1FTelUxSE5yckVwMkloS2FZcFM2X1d0SEdDeXBVbXNjNmZtS2xPZ0R0a19jMDRvSTVCd2VTX0xEVlZfZ0hLSUt1Smc5SWJiWmNMd3NHY0dqM1FOTXJHWG1VYXdGai1Fc0xUeU9udWhVUEdqUy1Xc3U0SVdDUEo5UE9Xdl9kekdmWUNuQ25sOExFVnFCX2hwcDhRMHNWQQ?oc=5",
-   "source": "FXEmpire",
-   "published": "2026-12-07T13:25:32+00:00",
-   "theme": "Oil / Cmdty",
-   "tags": []
-  },
-  {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-07 — cnbctv:778564466094b:0",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HRy1iWDVUZ1ZvR3RfblZFRlZXR3NPZlRhV3FvSHpCNnYxcDBublV3czJPOW1iNXU2Uk1lYnhCRGlhRk40OUxERDhNZ1U3ZWVWODhhemUwa2tiWHBvUDhKdHcxSFAxWDg?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-07T13:23:25+00:00",
-   "theme": "India",
-   "tags": []
-  },
-  {
-   "title": "Oil Prices Today: Brent Rises to $92.68, WTI Hits $84.06",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xYkdBNmhHN0tPak1xTGh4SV9xR3o0Y1V5ZHQ5cnlPaVVQOXJqTExkV216aXMzaV9WdXFyMzhyMDVYcHU2ckF4dHlnUEF2MkNyaEtQamxwTHpDSWtCUW5OV1hyMmJiT0lXQWVKUEh3LVBzbzVfWlNqU3VJQTVHTW8?oc=5",
-   "source": "Arbiterz",
-   "published": "2026-12-07T13:20:22+00:00",
-   "theme": "Oil / Cmdty",
-   "tags": []
-  },
-  {
-   "title": "Hang Seng Closes Up 0.46% as Hong Kong and Shanghai Split",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaERYTVgtbm5kbGF5eEpxd2F5eW5oY1dJX1U2UHdNSlBwLTdhbTZWNktzeVhOdENlNG5ocWRKOEVZOXRuTEpXZkdCN04wcmxLdS1fZkt1Z044TGFkc2diUkw4Qkl1Y2ZrVWpwTmp0dHpuX2Q2Z3Fhc0h2ck1GX0t6STJQUmNzWGYtTzI5UmZXVFpOWDc4dkFlV2diLVp4LWJNTS1taDZjamFuU3VXbkl4UUZlWDZyNnlCeTJINlZMY0p6bTE4Nm9TOTZ3?oc=5",
-   "source": "24/7 Wall St.",
-   "published": "2026-12-07T12:59:04+00:00",
-   "theme": "China / HK",
-   "tags": [
-    "Hong Kong"
-   ]
-  },
-  {
-   "title": "Dollar-yen steadies near 161 as Fed hike bets and intervention risks keep traders cautious",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOVZFcDhydy1kOVVnNTZTaDRGRTZYNnd6RzRzUVNYRWRkZXY1TE9rMnh5WElZQWNsbUxnb1hjbVlvaUoyMkdqZTZ3U1A3dHc3UDM0ajBsRDlVeklwd3pqZUR3c2cteGFvT0NtR3hBdHJRVFc2cV9BajJuMHJYaEhNNXp1bUxxNVM0a2hEbUtRVUV5S1BtYnAzNWJ5RmNZYWNrS1NJYWR2V0RVenpUNk5YWHBuaUxnV2pMbXhuMFJCaW9VZTctc2c5S3dNMl9OTXJNckNQcw?oc=5",
-   "source": "VT Markets",
-   "published": "2026-12-07T12:56:12+00:00",
-   "theme": "Japan",
-   "tags": [
-    "Japan"
-   ]
-  },
-  {
-   "title": "Sensex jumps 681 points, Tech Mahindra, HCL Tech among top gainers",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ3Znc1VvMkRHOVdfZXRUT2xzVUNTdC1mdno4eUlUV3l1TTJ0S2ptVlFUVUJtNUl1Y0ZvZ1NKRkRuMGFCblpzT25sVXB0aUFuT2daREF5ZjRqVElmV1pIYWg0ak4zNkxLcktoNWFiZTFoSzRwTTlkbEJqc3BEN1VTY2VaWHlCZklISUdzNUNFWGI1Q0YwOHdZOVUtZW85VmgxeW9JR2lrYlIwTkE2UzFKM3A4MnFOYUEwdklfUXFKWWFCV3lodTJCT081T0ZoSVU4WFA4enBOamp5RkhwZzlEMHZ3?oc=5",
-   "source": "Rediff.com",
-   "published": "2026-12-07T12:48:44+00:00",
-   "theme": "India",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "Taiwan Works With the US to Probe AI Servers Bound for China. Who’s Exposed",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZXlRNl9rN1UwNFBoMEJGZUFYYW1lZV9kbGNXdGRTWVhTNjNGUURfMG9sRUthUm1HcGVsVnVMQWJoQ3I2bTBWY2hDUzF5YXE4Z2hOUDNDQU5BS0tNcG14RFU1eWdBdXVvSXZpaU04ZXhDRTdzcm50WXlwVlotU3dYZVlnRDVSTHQxWVJ3dzJlcWdOa1JfXzVOOHQxNTJUMlpkSmJrZm01OFg4N2EwUzRMWXBfNzlpV3J0?oc=5",
-   "source": "24/7 Wall St.",
-   "published": "2026-12-07T12:48:00+00:00",
-   "theme": "Taiwan",
-   "tags": [
-    "Taiwan",
-    "China"
-   ]
-  },
-  {
-   "title": "Sensex rises 681 points, Nifty tops 25,900 as IT, pharma stocks lead gains",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSldVTGdLTVBLUnB6ejF5Vzhiakc5dUJxRURwZHVDWTNxa0xPb0xWZGpkR1kxLU01NU5NVlplb0oxLXprbVY0Q0VVcTFsNGEzdy0yT29PMGdGMmZqZnJuNWNHaVBoN1N5VWlMMTA2bTFWMHFJemIxelV6RkF0T0ZtWnhKY05lR1dQNXpxa1RhM3cxMExIMWUwRWlxejlRcXo4bDhR?oc=5",
-   "source": "MorungExpress",
-   "published": "2026-12-07T12:27:16+00:00",
-   "theme": "India",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "FIIs make record return to Indian stocks with $17.3 bn inflows in November",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZVp5bExjcmtNUDdxTDNJYWpnblhzRzFQZXh3RnhCdHIyc3dRQkZoTU4tTm9QM1RJV19pbTcwbi1md1VCU3otS2NDb2EyWjZ5V191eFZ3Wi1JTVBBTDNRbmJCMEM3eS1NdzloSEN6TVB5QnlUVXo0Snl5ak5DU085a2pLMWJKVEdnZS1iUUpZcVloY2c5OHVmSVRtRmp5R3BLWkRUUEFPLXZ3NDJxM0ptb0pJV2hvODl1OWUwdUVvNHhYdGszbnBSMzR1NER0RFdZSXpWaENBUTVVcXV3U3RJdVhSRXE1NzjSAewBQVVfeXFMTU5xMFlVczVXSkV6RW9lUGtWNnYwUkxHRHZNVjVQQmNKNGN5Ni1SZV9HMkZiaG1zYTBCODJpeVFJb1FjOWNQdW9YNUYxMDlQLWloaGJVZlk1cDRJekU0d3hYOV9ZVlU5WVlVOE9ILVZMQ1hncWJHV1lhemhLbnFqd1FsTmtTNWJxTUVLTGR0Tm9xRENZak8zNDVJeTRaUDFEdWN0cnlMMHl3MGU3UzNOaUFXZEhuODlocm9KZFE5SjIyZjhOZ0R6cVJzSUhsS3FmWklTNndieWlJWFUxU0hnaGt1Q0JnX1VfTHhFTDg?oc=5",
-   "source": "Business Standard",
-   "published": "2026-12-07T12:23:01+00:00",
-   "theme": "India",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "December 8, 2026: Brent crude oil price on Dec 8, 2026 at 5:00 PM EST Commodities Prediction Market",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb2pnX1BLRllFWjhkM2NTdVM4TnN1NC1PT1FNM3M3RlZGMlp2ekJfd1RfdXFEM1F3N3VxSkk4NktnbUhJX2lZaklpWjFYM2I4SzNHeDItemxZbU9lYzE5YTJ6VEhTd1BzS3JoQVNMSS1ZcXhCMkhua2Vaa2ZkUmxSNndXeUE4WHpkeVJ3NkFRSkZFUWgxSkVQa0JRV2hkTU5RTE1ySjNFMFJpVmk5ckhMMk5mcW0wTTBtaUxULUpaeS02XzRhSEpHZA?oc=5",
-   "source": "Robinhood",
-   "published": "2026-12-07T12:11:43+00:00",
-   "theme": "Oil / Cmdty",
-   "tags": []
-  },
-  {
-   "title": "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeHBkbE14VjcxdVB1aU53MzJ4VGI0MzNDX055RUs4bGxIY1lyT0pQcVIxcTVIcEQzeFJPaWpycEhyazlCMUZXbFYzelBqbUV4XzdTNVZFc2E4dzB3NUFIT1NqODdSSGhNVzMzX3BhR0VHbHYyN1Q0Tkc5T0JaVW5PUm1qcFM1c1g1LXo3NU14cVdsbUEwWWZOcjloVnhRSklvbWfSAaIBQVVfeXFMTXhwZGxNeFY3MXVQdWlOdzMyeFRiNDMzQ19OeUVLOGxsSGNZck9KUHFSMXE1SHBEM3hST2lqcnBIcms5QjFGV2xWM3pQam1FeF83UzVWRXNhOHcwdzVBSE9Tajg3UkhoTVczM19wYUdFR2x2MjdUNE5HOU9CWlVuT1JtanBTNXNYNS16NzVNeHFXbG1BMFlmTnI5aFZ4UUpJb21n?oc=5",
-   "source": "Daily Excelsior",
-   "published": "2026-12-07T12:10:07+00:00",
-   "theme": "India",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "Why China Property Stocks Rallying On Politburo Pledges Isn't An All-clear Yet",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdTV4SkE4alBNbXVkSjJKa24zN3JON24wVl81cHp1dDhqSW91bWxmNWs2YW1rN3pITThvQjVESEtuaWNXbkNsT1RRYkZOOHRRVXRFcGV4dEQ0d3VVSTZFcXlUc2lqZUhhODR3S09LT1RLWklRUmZZbHAtVkFaTlRlbFRYZU9jckY2N1FTQzJLRUZDUQ?oc=5",
-   "source": "ИФЗ РАН",
-   "published": "2026-12-07T12:01:30+00:00",
-   "theme": "China / HK",
-   "tags": [
-    "China"
-   ]
-  },
-  {
-   "title": "Crude oil at $70, gold and silver in corrective phase: Atul Suri's commodity outlook",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQzgyekZCYmFsaW83M1NkVUR0TV93dW1JbFMxemhEYUxKSGt3WFgwZDVPS0dMYTZSWUEweFE5dnNYMlUzbno5SjdJanFSYmVZY2RXYV9GRmNQSFNxbzJiZndxekxqb2pQYWY3QVYtTENDZDU1VUtqUjJ5MXgxU3piQk9hdndDeTc4SDktSGg2YzRHeUM3R2VlalFlbl82ZVhsM1RJX2pxVW1wZ2E0cWtfTU9pa2FZeTRsRGhFQzIwcFZMT0FBVGdzeXRyZF_SAdIBQVVfeXFMUDl0MldGUFBsOU1tTnlPQ1o2b25GSzlFdkpySEx0d05yMWFlYnJlSDlKQ2hIVWF3M0RhTlBlbktIY3pIVWd5Z2QwTlRnMjV6Tm5FcWpwZDJjSnFoSEx4clI5OTBRbWcxUXFMbXM3UjhvQWhublExNzlYeXBNS0gyWER4S1M0OG1qNUhqdkFDN04wV2tXbkY2aHRlSGV4LWtWMkhLM25tcG5MTmJmVXV0Zkd3S2VuZ0hrR0RBR2lfbi04N0p1clh5QlFBYi15VlJJd0ZB?oc=5",
-   "source": "CNBC TV18",
-   "published": "2026-12-07T11:54:58+00:00",
-   "theme": "Oil / Cmdty",
-   "tags": []
-  },
-  {
-   "title": "OIL PRICE HIKE!📈\n\nAfter weeks of consecutive rollbacks, oil companies will implement a price hike on petroleum products on Tuesday, December 8, 2026. \n\nHere are the estimates.\n\n#AllYouNeedToKnow",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQzlDYUZXYW85THN0TkJmU3doYVBRemVOMVNFOFlGeVJBNnEyT1VHZW1aREV6a3dhSG5lZUNfYklYeTJ4aHlfamZhd0M5c1VCaFlhWHhkQW53YkdSSEFQMUhRM3hudG5hVmtaWjlsSFZ6bV9laWF1OWROTENkeTVZR05jWFFKN1puZVIzUXhWRnd0TGlxVzZ3VGZud25JOG55TXBoZ294TmFIb1l5SWRkQkFLLUxMS1dHLVFRSno1alVwQmFQM3RIYXJ2YklsY2Fram5HbmVvUndYYThnZXVF?oc=5",
-   "source": "Facebook",
-   "published": "2026-12-07T11:44:56+00:00",
-   "theme": "Oil / Cmdty",
-   "tags": []
-  },
-  {
-   "title": "Brent Crude Oil Price Rises as Fresh Tanker Attacks Renew Concerns Over Middle East Oil Supplies",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYl9MNW1vZTJ1TDF6ZE53MXpfQTQzRjhCWERZUzF4eE9JX3dfX0lPM1NvNHNIc0syUExWNlhFOWxoa1lDVTBsNHVtSFVMRkthb2FjOHlkZkUwZ1FaWjZIcU1SVnpUd0xpRjdJOEZvX0pFd3AyUUNnUzF0ZWZQSmR3OVMtZjdZZDM1LW95NTlncl9lRUFZNkROQ0ZFMjRoekstSGVkQmNMUVh3Q3MzVU1iUlNDY3k3X0E2ay1lZnQ1aktTSzc3VVIxRHFxM3pULXprekVoVmRB?oc=5",
-   "source": "Kotak Neo",
-   "published": "2026-12-07T11:35:33+00:00",
-   "theme": "Oil / Cmdty",
-   "tags": []
-  },
-  {
-   "title": "Gas prices unlikely to fall below $4 a gallon before midterms, some experts say",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3Z1R3J5SWEtcnJqMGdDUDRNa1pFMG5rajNmMmo1a2hYNEtSWGc3ejlzc2FWaF9JYlI1ZC1QMURXY3g5aUxyd1VhdVJSZ2RiTzQ4aFFQekthN1pZTDdjdWE5MGtzNENpa3pNWUFvTDN0ZmxnemVsTTlyZUljeW1UZk9fZjZyRVlvdHpjRnZuaTlMWC1RbC1fRXJxa9IBoAFBVV95cUxPRjBNS2w5blRaN0NMdTJTLUF4WVQtdmZRanl5cHFIcXpiS3lsUnprWUpHZFhVSDh4QWoxclhIcW92NjJCSjYyZ016R2JJMEo0NzQ1NElGSThZSmplWXZGR1lLYnlGUkhTb2hmUGh4cFM4ME5XLWpQTHdVOVZRb29Ha0xGWXRtaTd2dEdVaFN4bzd3ZnQ0ZE1VRXJGakdvaU94?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "published": "2026-12-07T11:30:20+00:00",
-   "theme": "Oil / Cmdty",
-   "tags": []
-  },
-  {
-   "title": "Traders flinch as Bitcoin, Nvidia, and the Fed set negative tone for stocks",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa1NVcUZmMWo4Y1FoaENTOUtsZDFBRmtMcG5wQzJWcDZaQ1lyWDhIcS1LRUs3TV9neFdGcWN4eVNtVnh0eGlJNVo2VFl0MmlHYXo3SFh0RGtYZ2FXQmVxTUtYZGtqdnhPMEVXMUdvU0RWZjZtalhtRUpYdHVWcWY5V0xCQzZlNVFJaGFXcXVSMkt0VkpOYlc4clBFRl83WXFBUUF3RXRUTE4?oc=5",
-   "source": "Fortune",
-   "published": "2026-12-07T11:30:00+00:00",
-   "theme": "China / HK",
-   "tags": []
-  },
-  {
-   "title": "Taiwan Stocks Fall 3.9% as Nvidia Reviews Shipments",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMlI5N1p1bDFSUnZaNVlwbzUwTldzck94Ykw1VDJ1Ym8wT29ZZms2RHQxVGxBeWo0NWZTSzVfUVhTMFJzOGpIVnZkQ1B1QjJrbGJQNlhlVmZpNEQ4SEVtR2VycllzZVJYNkc1Nm01ZzdkZjdVTDBKbDItX0VLbU5EMTZFZnVXNTBpYlE?oc=5",
-   "source": "JournalArta",
-   "published": "2026-12-07T11:28:09+00:00",
-   "theme": "Taiwan",
-   "tags": [
-    "Taiwan"
-   ]
-  },
-  {
-   "title": "Japan's Nikkei Average Falls 321 Yen After Battle Around 60,000 Level; Year-End Position-Adjustment Selling Persists",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DOHIzbGlUakZTblZDMkpqdU9JUk51RDlhdlBmMkpnZnYtTUpqUWVWVlJKMUNhWHRTY1BaTzJmdnNzR0xYNjNtMEtWNThDWEc4ZFFxMXZWNGpERUw3UzR2b3ZwcUhQY2g4NnhBTFlWRHZVTXplbnc?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-07T11:25:00+00:00",
-   "theme": "Japan",
-   "tags": [
-    "Japan"
-   ]
-  },
-  {
-   "title": "Taiwan Stocks Plunge 2,077 Points in 4th-Worst Session on Record; Telecom Trio Buck Trend as Safe Haven",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EXzllaWNhRXR5bE50Z0FTMnhBaHVLOVBwMjl2RUxCSkRJZGNxcVFkdTRqWW5jeGdQOWJzQWNCaHBhdmNRZXdkdWl3T09EUFo1TE9RZjI2eEY4b2ZNaUxORVBtYmZVTzk5LWk3emtPY3RXb0NVblE?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-07T11:25:00+00:00",
-   "theme": "Taiwan",
-   "tags": [
-    "Taiwan"
-   ]
-  },
-  {
-   "title": "Oil Prices Rebound Nearly 2% as Fresh Tanker Attacks Renew Middle East Supply Concerns",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUjJBcGp1MXhzdXlEbkxjMlRCeE9PdU85c242SE1qbEJsQzNPR1Y3T0N1bF9WUmVfZzVZUkhwT0twM3VBV1Z4SkhEeFVXVW9SZEFnODZmeFB0WFNWV3h1ZmJQU1ZNbXdQd3JyTG9kOENiUm9FREItbXlfUVFZZ2h1aU14Q2ZLS0JjZkNTdGozU0syenNoUl9nRHBlSEpldFd5cTQ2QkFSSGNjbDBadnQwdFhWanl4Zw?oc=5",
-   "source": "EnergyNow",
-   "published": "2026-12-07T11:25:00+00:00",
-   "theme": "Oil / Cmdty",
-   "tags": []
-  },
-  {
-   "title": "Taiwan stocks fall 5% after Nvidia flags a review of its shipments there",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSl9WYTlYUzluMURhLUNlU2tYSE4wSHl3Y2kyNWxDbC1fZGNuRWx5WWxjXzVZTkNmazd4azR4cUpwT0gtQ3VmYVZLQTRkTGpYQW5aTlV4RllRbkx3WkdoSC1nWVgwTEJlWUoxX09jUkxQUkY0YVQ3ekV4MmRQZXV5UnJ0SXJSTWcwQ184X0lHLWxFN0lIdnVhcjNvSDBzSG9X?oc=5",
-   "source": "Startup Fortune",
-   "published": "2026-12-07T11:16:35+00:00",
-   "theme": "Taiwan",
-   "tags": [
-    "Taiwan"
-   ]
-  },
-  {
-   "title": "Oil price today: Brent rises as UAE tanker attacks offset supply glut fears",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZFFwYVNvaWZiZFJRWUQwc09UVy1tdGJPYWFteU1IRXZTRDhsRVRETmZ1MUZubUM3cXN4S0R6aV9jTjY4UlN3Z2tvWWxVYVp4VHJWdFZDSUFsdHEwOFZ0bmNnSHcyNGNzSzEyckJjQTNJdUt2TWtCUXEyaENSdmlGa3YzNk5KQlYyOTJ5R0FScWtUQ3RkXzRycDEwOUtOOWlkMTk5RUV6bmpjbnRrbFhr?oc=5",
-   "source": "Invezz",
-   "published": "2026-12-07T11:10:57+00:00",
-   "theme": "Oil / Cmdty",
-   "tags": []
-  },
-  {
-   "title": "Japan’s Nikkei 225 Falls 0.60% as Paper, Transport and Communication Stocks Drag Market Lower",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMU5iU01IenFtU0lTd0JTT1VZd3l3aUFSOWN3Rm1jYnJWSHFJa0RPUXVFUk05X0VYZVdJb2trS2ZFY3g4V3hDQVBaeGM2T2NuVWRUUjkzRjFoWHZsdVdVR2JlMFpyR291dWJSOFJ0XzR4bFZ5NHI0bXpNYUQ1TzR4NWJXU3h0ejlvbl9FdlZYd0N4U0xuaVFqb1Jkb1o3MnJFTk40VkJiUzFLNFRNdVZ6VGZZc3JtMGdCTV9wOWlobTRFQ05nQ1FDNmYydWVDT3ViR1E?oc=5",
-   "source": "Kotak Neo",
-   "published": "2026-12-07T11:04:23+00:00",
-   "theme": "Japan",
-   "tags": [
-    "Japan"
-   ]
-  },
-  {
-   "title": "Taiwan working with US to investigate transshipment of AI servers to China",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-07T11:03:51+00:00",
-   "theme": "Taiwan",
-   "tags": [
-    "Taiwan",
-    "China"
-   ]
-  },
-  {
-   "title": "The USD maintained its strength on expectations of a Fed interest rate hike, while the Japanese yen remained under pressure.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQmZ3UjVWSkJCd0t6NnYzMmhVemxTeWZQVUZLWnhQa0p5bm1WYjNheGYwYW5vTEJ6S0hxM3VGSGpUekwtcFR3Ulo5c19qNFdXeG9NUnBOc2tWY0pNOTV6UDIxVkxseUhoNVN2S3NhMWZuQ3Z1azJJN3RYUlhtTXhwV3JmUnlXQUZ5VTdHc1VFaFFLTUZHNXN1Yk9VUHpSTkNMa3o4?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-07T11:03:30+00:00",
-   "theme": "Japan",
-   "tags": [
-    "Japan"
-   ]
-  },
-  {
-   "title": "US Stock Futures Fall Ahead of Fed Meeting as Nvidia Concerns and AI Sell-Off Weigh on Investor Sentiment",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUGFPTFBZeG9UUGFEaUFaNlVtcDNMMy1INkVucm8tdEhrTzlUVnhwVVRKanBhajktZWNteUZRQmFpeTRGMEpIRGQtZHFBWDFkY0w5R2NiSlF6QWJBY0ZROENkNVF0Tk5BbDE4OTFtV2NmdW1yNUdTcWF4aXJ5ZkhQM1hxNnprUVJZRXpTY0hBVktDaGZ1RjhZWUlmd09nOVMwR2NfdEtpdFRPdDNEcUNvcXRhVTBCU3B4ZEltRWlIZkwxdTZDczlfWDhUVHR6QjhpNzBKdmtVNW5uOXNETDhSdmpzWTd1UQ?oc=5",
-   "source": "Kotak Neo",
-   "published": "2026-12-07T11:02:47+00:00",
-   "theme": "China / HK",
-   "tags": []
-  },
-  {
-   "title": "South Korea's KOSPI Sees Just 1 IPO in 2026, Worst in 26 Years as Volatility and Regulation Trigger 'Listing Drought'",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LZmQ5NUdHWUxtSkQtWHM2N3lFTmR6X0N6bC1iSllzQ1g0ekxiaE5xejdXWC1OUklWZEUyLWhEMnJmNVktSzhIOTJhbzJmXzRMdVB1WEtmdnFRcXpmRUkxU0VWdmcxRGQ2UUVkdmhBY2ViZjBBQ2c?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-07T10:55:00+00:00",
-   "theme": "Korea",
-   "tags": [
-    "Korea"
-   ]
-  },
-  {
-   "title": "Indian Markets Rally 2nd Day on IT Stocks; Sensex Jumps 681 Pts",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmNKRDFHTk91S2V3M0VNMVlrdjM2eEd6QUZyS2d0OUdkSFVfbE4xT1Q5VlFsWnN6dmhVT3hvQjN6eTBsRElmeHRkOURuU21JcEZlYXFGX29mVnhWNmNxYnA5TDVBakFfbXpqcXNmY19OWjNVRDlWZHk0b0J0ME1INVQyUW9lLUE3UklyMGkwVl8zeVRwcEVJc2ZYaTRuMG5iRkNuZkNWQnExUWdXLUVueDlOb3bSAboBQVVfeXFMTThWcXRPa1haTV9ueUdoNEhDX1VzQ1RTdEk0ZlIyVUQyU01mSjAwbWlkS0pYdUxqQmFDaWFuMU9Tay12MlVPN2s0dFJtMXFjNUxVNlJ2TFh3NlJKYTRYbVJLcUpVdXpVSlBPY3lmdldJaE1ra2dPaGtIaDN3SUUtRWRjUkFkVWFMQmx5dURCcllqRDIxRkVNdlZnRW1HU1BGcjJvQUlXblZ6WTNOS0dhOUV6YXlBTDRUbFdB?oc=5",
-   "source": "Rediff MoneyWiz",
-   "published": "2026-12-07T10:48:25+00:00",
-   "theme": "Flows",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "Advance Technologies Asia confident IPO, business will overcome data centre anxiety",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNml0MG42dWEtVEpEVFdINzBTQ1doQmo0bnM3ZVNxak9xX3JoMm1JUmZIZGg2dXVsTGRvMWRpRHE1SlFRMUdocUVLRkNOZUNwS0psejdHcm5IYnVQWGlSM1U1dXR0XzcxTHQ4bU9vR2NacmxZcWRWVTdiQ3BVcmRQUDJQM1hxa1NKY1pMR3RKNmY0SE85MWxpQkI4VWVWZDRMMFpaVkJjR1VRR01RNUxZSXpqbGZ5cmluOERWcmlCMDExTTJySG1tektSSVQ?oc=5",
-   "source": "KLSE Screener",
-   "published": "2026-12-07T10:47:40+00:00",
-   "theme": "ASEAN / Aus",
-   "tags": []
-  },
-  {
-   "title": "China Affirms Monetary, Fiscal Policy Stances at Key Meeting",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbHJ1bHZkT2I3cnRzdEJYVEVNVTJmUEExM0hyYXpaUFJOeEt1LU5sM29TYXcyS0pJR0lnMGdJdGZYQlNTajB3cEFkRTV3cl9kZUtBM0I4SEctaHRjUHBKOFJXVW1OS1N3emYtZGFQdkt6TjlyOVVhaGNfNkVqQi1WbGxIZ3haVVRnYmh0UEUyT2dwTmUtNkI5MkdDb3d4aG8zcFNXX3B6Uk95MEtIMVQ0d1VDZnd1cEEtYWNKZlZxeEFYZWp5am9BWmtKQ3NLd29iZDFVX0VlOTktdw?oc=5",
-   "source": "Bloomberg",
-   "published": "2026-12-07T10:40:04+00:00",
-   "theme": "China / HK",
-   "tags": [
-    "China"
-   ]
-  },
-  {
-   "title": "Rushing to patch for AI’s encryption threat could backfire, Akamai’s CEO warns",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUzUyam1Xb25DZWNTcHExS0llTk05SlpuRDRNV2dKYVBkQzZON3lsY0pkWm5pRE1YUFAtRXgyV3ZZZWJ3cm55Wll0bVFBaDh6bHZxNF9rbThOVW5Icl83OW9WTU41Rm1jWkpHbEtpemFZbUxkbENISWFXZGhlb3I4Z0FB?oc=5",
-   "source": "Fortune",
-   "published": "2026-12-07T10:38:00+00:00",
-   "theme": "China / HK",
-   "tags": []
-  },
-  {
-   "title": "Nifty rally to 31,700 possible but CLSA warns of a near-term pause – Here’s why",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVmtHUElwVXlhZllRblgwSWFadzFZUzdkbzNmcU1iSkxMOFFuWXFVaVF0Q0x0TTlnTXRTVzZvMm1DRk1uRC12YzRQOFMwMnBFOGd6OGpPRUNiX1B0cTlkaGFNSGduS1c2Vm84QVhuOS1vaTZTOXFrbHY1SmpKVkQ1aXBmYUF2TEhWWWg1b2xZN1ZRZXJDQWJBLWpsencxNmNZUnBxcG5yQzdtdDJwdEJIZQ?oc=5",
-   "source": "IndiaIPO",
-   "published": "2026-12-07T10:32:36+00:00",
-   "theme": "China / HK",
-   "tags": [
-    "India"
-   ]
-  },
-  {
-   "title": "Japan's SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWmdCejZsSkpHbmhxRmR5eU5Wc1pYd2xSWml4T25OTnNjQlpEUVNGV2RMMVVxaHE2WTJKdTJ2S1FGaGx3Uy1DaW1yZ0RhRzAxVm9KTDJyMlFIRVctd2o2ZTh5OVpVb0h4TGdwRG9RZ1FuUE5TNFhKREp3aHdsdVdoRg?oc=5",
-   "source": "The Block",
-   "published": "2026-12-07T10:32:00+00:00",
-   "theme": "Japan",
-   "tags": [
-    "Japan"
-   ]
-  },
-  {
-   "title": "Singapore stocks fall further as banks close lower; STI down 1.3%",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR0hEczMxRDF6aVZ4WVNrM042ZHFEbFZfaTZOTXpZV0RhV0J6QzY2WVFPSHE5aUY3SUZfZkRMV1dmMEluV1RfbmpTdzZmOHE4LUEwV1lmMlN0MXR6Q19WMDlCQy1ydlpmVHpDalRtdGdoX19KcVgwQTA2R0l3bzNoVWtNYW80WjdOQkJveXVlVlNmQlhYNW5DckJBNkpKaWZVc293YURJSUtvOGlnVEtwUg?oc=5",
-   "source": "The Business Times",
-   "published": "2026-12-07T10:17:00+00:00",
-   "theme": "ASEAN / Aus",
-   "tags": [
-    "Singapore"
-   ]
-  },
-  {
-   "title": "China property stocks jump as Politburo pledges support for housing, capital markets",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLVFsZk9qc0hyREpfSE0zZjhjelYwVE1pR3hQTzd6VnNQSHU0UWZaTHE0eGJSVUY4b1N6QzZHREdvcmxKeE5wd1BzM3hLU2QwS1RTclZsZ3VsWGNqYk9ZWV9PMHNSazNFZUpvMjdEZHBOaGVFTWtMZElxS1BUNXI3QkRnay1CY0lyV3BWMjFWa3d3TndQamlTTTRXMUlacU5uS1VnbVNQellEZ2ZyZFRZQmRNdnhTcHNhRnE0WmxR?oc=5",
-   "source": "The Straits Times",
-   "published": "2026-12-07T10:09:00+00:00",
-   "theme": "China / HK",
-   "tags": [
-    "China"
-   ]
-  },
-  {
-   "title": "ADGM’s Wai Lum Kwok says institutions need integrity before entering crypto",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZGlPcE5VXzdQODBTSUVjWTRUdkQtSk0yM2xyMlZOVExwMkI3Y1RHeGRBQjJGdWNQVVFOS2xoUXBuX1NmTjFCbnU3RGUxM0lDU3ZFdFk5ZW5nOHZoZ0VLZC1BMGFENDhVMWx0THVfOVNHREtiMFdMRGk4NFNZY0lVSUxvTzhrS1E?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-12-07T10:08:58+00:00",
-   "theme": "ASEAN / Aus",
-   "tags": []
-  },
-  {
-   "title": "Southeast Asia becomes an AI computing hub for China’s tech giants",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mWmdrb0x4R0dYSGdTNWRNLUtwb3JXQmlWWTRrWTQ2YWJWUy1VR0tzNWRnaEstMDJBbXFpS0UwZURjR1daakN5YVZKYlV1STNnYXNad3cxVEQwMUt5aWtMUk82eHJLSzZoSVM4WGp5MTh1REU?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-12-07T10:08:41+00:00",
-   "theme": "ASEAN / Aus",
-   "tags": [
-    "China"
-   ]
-  },
-  {
-   "title": "Nvidia AI server suppliers seek up to 100% upfront payments amid export delays",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaFp6Z3RoYjVyRUVMSlpKTHNqY1Z5RXVkOE1kTkg0NV9KbEh2WjVWVDctdm0yNFJMalZHMGRMdXpzQ1pKVmJNR3h3ZVRrZjJOS2V5U1BsdWZVaE5hSHRlV0NSaHY2VEc5eVh1UWhZNlpLZGd4UW1uclQ5NnQ3c3dnblByMUg?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-12-07T10:05:40+00:00",
-   "theme": "ASEAN / Aus",
-   "tags": []
-  },
-  {
-   "title": "STI Falls 1.32% to 4,942.29 as Banks Lead Declines; OCBC Drops 2.9%, Jardine C&C Gains 1.4%",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91aWZPMFJPX0UyRmthRksyOVB4NHJEUUJRMndSazlhUkxZNHh5cXUyRHAyT280NEZObEl6d3RRem9RN0hoVGNwam00UEtDVEVac3c?oc=5",
-   "source": "Longbridge",
-   "published": "2026-12-07T10:00:59+00:00",
-   "theme": "ASEAN / Aus",
-   "tags": []
-  },
-  {
-   "title": "Pottinger: US ahead of rest on AI",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV1BuUkJoOWpFVDBjSGRpNlJSRUduNVZseXFNMnhlZUk4RTlmbVRPY0Nob2Vqa1VuVnVIZ0tON1Z6UGVfUzlSTmt3Vjd1Q2V3VGZFajZHSHpnUFZTMHBEV0F3RTdrcXdMd3gyQUs0YThsQV9zUkhBclNOd3lhRXUyd2k1NDJFVFplOEpDamtlajVjSkdacWtR0gGXAUFVX3lxTE9XUG5SQmg5akVUMGNIZGk2UlJFR241Vmx5cU0yeGVlSThFOWZtVE9jQ2hvZWprVW5WdUhnS043VnpQZV9TOVJOa3dWN3VDZXdUZkVqNkdIemdQVlMwcERXQXdFN2txd0x3eDJBSzRhOGxBX3NSSEFyU053eWFFdTJ3aTU0MkVUWmU4SkNqa2VqNWNKR1pxa1E?oc=5",
-   "source": "The Hans India",
-   "published": "2026-12-07T09:58:27+00:00",
-   "theme": "AI capex",
-   "tags": []
-  },
-  {
-   "title": "China property counters jump as Politburo pledges support for housing, capital markets",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSnRvR1B1cE5aYTRkb19Mb0dCMHo5Q3RJSVR0QUJEZk50d1daZ2VZN0Y2cWRCSUdGb19lY2MtU3Z1bUxuUWNhdFdxY0VtdmZfNFU0Ykl4TU8za1RhYUlObjFjdVZmSFlwc3BRUHNiX05mQzBjNXVHcC0tbUVsVHBLQnVlbTYtYkJtWkNNY3dhcERjTkpMV3FGWDFKUkpfMTlSVDYwdWZ2XzBGM2lJalJMendFdkNzOHJWV3NTZ2RtVmxFVmc?oc=5",
-   "source": "The Business Times",
-   "published": "2026-12-07T09:54:00+00:00",
-   "theme": "China / HK",
-   "tags": [
-    "China"
-   ]
-  },
-  {
-   "title": "KOSPI Today: Korean Stocks Swing Over 200 Points Before Closing Lower as Samsung, SK Hynix Slide on AI Worries",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiMDgtMnhxQjk0Z2NUTmRndVB1T1BxdC1fUWotaDJIWjBKR0Fod3J0WlJ4cWZ1eElkaFJPS1JhdzNERU5lWXpVWE5BZ191WmIwaGF1dFkzcFk1ZC0zX3FkV180Q1Brd01uRlZmNWNfc2I4OFlsQ3hnRlQzSUZSM1U?oc=5",
-   "source": "International Business Times Australia",
-   "published": "2026-12-07T09:38:38+00:00",
-   "theme": "Korea",
-   "tags": [
-    "Korea"
-   ]
-  },
-  {
-   "title": "SSE Composite Today: Shanghai Stocks Rise 0.40% to 3,667.76 as Domestic Chipmakers Lead",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQWlTa2t2Z0w4WFJOTFQ1NkV5TnpSSF8wTkY0LUZRbF92LTZneWpMa3JBZTJwU0taS3ZyWEt4Ri1XSFlDczh2MWdPS2t6OFBhd21lOG9ZWmtCeTItMXRrODFmbXF1MGNaOHZIUVpVREhnaWhaaExDWDZWc1NNT0dRWGJWdXN4dmhQWVBpMTFNZTNXalN0QzZ4TmxPU3kxd09adkVWQnhUakxDd1NCRDV4VS1qN251c0E?oc=5",
-   "source": "BBN Times",
-   "published": "2026-12-07T09:28:07+00:00",
-   "theme": "China / HK",
-   "tags": []
-  },
-  {
-   "title": "Joint Japan-US Yen Intervention Seen as More Effective",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzB5VEVPYTg0X09aZjlVZElzOXdnYnZHRFZ5czhHd0xJZG1qT251VmZOdDUzd21WcGdpUWxhLXczaDNsVDlxTzA4NmtRMTRLT3J3REFPd1doeDF4Y1F2RVhoZllMVmVLZTQ5aFVCUkYwRERGNDNRWGluYURSNTgzeG1neEZJY3M?oc=5",
-   "source": "Wisevoter",
-   "published": "2026-12-07T09:26:00+00:00",
-   "theme": "Japan",
-   "tags": [
-    "Japan"
-   ]
-  },
-  {
-   "title": "BOJ poised for 31-year high rate hike amid weak Yen pressure",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdkFRYTB5b2JRZ0xORGxaSm0yN0g0dkh5ZWlhWUd4NDd5c2NmN3VxTm5pdFZncFFUMS1vS0FQN2hsNG0yQ1pPdjF0eFl6WGpjTXJBbFl5Q3VzOG9KR2o2V1JYMmZJMXZ6VVA5VGI5ZG9IY3A5R1VwaHB3N1E2LXFtQk5GeWdwcGFsalFmY0VRS2xkVTlvRHhwekR0VnBGTXI5R1gwTNIBoAFBVV95cUxQYWFraEVtYlpCS2N2LUNPWHdqcWg4WnVEZnFvQWJkemhLZlR3Y0p4ZHZBX09rc21pTVo3QURwLVh2Zk1ZUjFGb2tBZ3h3WE9rYVVFc0Vnb3pCRzlaSWpuV0F3ajZLNS0taWM5OVUxRlZiakZ5c3duR3R0WHhrLW9aYkJGM3gydEFpWEVKX0RhVHBjXzltS2R2Xzd5eS1rSmNn?oc=5",
-   "source": "The News International",
-   "published": "2026-12-07T09:20:00+00:00",
-   "theme": "Japan",
-   "tags": [
-    "Japan"
-   ]
-  },
-  {
-   "title": "Chip manufacturers are seeking to break free from their dependence on Nvidia.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON3BhU0lRYlNZbUg4VFgzdkNmX1hUM3VFdFMzUnVJRFowREhDMTk5RjRkdnNETktnWkhqdUFzNmZVY1Q3WUs1dHowVWhzU2doZlhLdDZSUHpCRnNyeXdidjRJckRIZXd4dVdPYklMMk9Ma05ySzkxb2U5SEp5djA2QVJUMkZqZw?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-07T08:39:14+00:00",
-   "theme": "AI capex",
-   "tags": []
-  },
-  {
-   "title": "South Korean Security Stocks Surge to Daily Limits on Hacking Fears; LG Energy Solution Production Halt Acts as Catalyst",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnRnhFRHZ3NDhpXzFhZjdzSFFXNUZJY1lZd1I4cGVLZjJkT1Z6X0xkVGR1VE9FR1NvbDJKdHdYZWtHejdkV3JNN29tOER1VjJKbnJEdjh4Rlo0Y3NwNFc5Nll1STdSNXU0VVNSYmNtVzNBcGIzR3c?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-07T08:36:00+00:00",
-   "theme": "Korea",
-   "tags": [
-    "Korea"
-   ]
-  },
-  {
-   "title": "DeepSeek Pursues Gigawatt Data Center With 160,000 Huawei Chips, Testing Nvidia's Grip",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uWi13MWZndUJJOUU5dXppOEh6ZURCSUtnaUtHaVRzLUFKa2IwcHAzR1oycUpXQUExSTZTRy14aXVRTmxvSVVFS2luZWQwY1p6d3FOMXdiTXdnTy1JNGRtcGQzTTlYTXVjMTlERkVjZm5OWnNYZlE?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-07T08:25:00+00:00",
-   "theme": "AI capex",
-   "tags": []
-  },
-  {
-   "title": "South Korea's KOSPI Ends Nearly Flat at 5,223 as Nvidia Woes Weigh on Chips; Security and Holding Stocks Surge",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1RV9NUEE2eHVUVzE4dHp2QlAwcWs1N2x1WE1CWFJtM09vMUV3RHVITTA0R04wdnBQWS16X1l4QndhT3RRNUxxSFk0QXFNM2F1dUYwWDhwenBBU3dCbUVwRWZ0bDRNTGxJTTJVQnItWWs0cFZtUGc?oc=5",
-   "source": "BigGo Finance",
-   "published": "2026-12-07T07:55:00+00:00",
-   "theme": "Korea",
-   "tags": [
-    "Korea"
-   ]
-  },
-  {
-   "title": "Taiwan, South Korea lead Asia stocks lower as AI trade wobbles; peso hits new low",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOHJHZEdNdDdPMjNySFdhS1NqaUd6NllQNHJYYkFkM2pTVWRKQV9tUzNrNGg0dGhKN1JFRlAyM282dExzWm5Wc3pLeDFCN0taOTVtSVRvODQ0SUpWNUxFckZtY1JNMjJkakEyZnpVMHI4S0RjU0hfTzNhM092ZjdtZ3UyRUpXYk9oUkt0Ym9qa282d014VWFNZkQ4T29ac3o0UVM4OXdpU3o4RzR1WHRfUXJGdXZKMnN4UVBsVEwtMGoxQzVLdm55Tg?oc=5",
-   "source": "KLSE Screener",
-   "published": "2026-12-07T07:49:52+00:00",
-   "theme": "ASEAN / Aus",
-   "tags": [
-    "Korea",
-    "Taiwan",
-    "Philippines"
-   ]
-  },
-  {
-   "title": "U.S. exchanges expand trading to 23 hours, reshaping access for Korean investors",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUw2ME9MbVhUR0Q5eUpjUDBJRnRkei1rMkZmRjh4eWMxd2RSREE1OFEzSnJ6Ynl6VUtsTkJBSGtLWHAyUjlsS0xVTjRtRmIxSEo1V1d4dUZRaWdhSUZvN0tRLXFyRGh6VXA4Ulg0ZTZZZnktY1dOXzFnblRGeU5sa9IBlAFBVV95cUxNSmZsZDJMSnNNNFNRdjZ0UmdVa1RwYlZHWm9TNXVBejcxRFl6WERmNl9QR3JGc3NVVmFHNWlvcVBybDNYbVR3MGFUNDJ6bFhkWmZHaWhoU214bTRfZTZHUnoyeEJKbFdoMURKZUVJd2h5NkRsUDEzbk9yZDJEYUVpNE13ZmNZSDJyVmtiNl9qYTI0TlIt?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-07T07:41:00+00:00",
-   "theme": "Korea",
-   "tags": [
-    "Korea"
-   ]
   },
   {
    "title": "Goldman Sachs Sees $95 Billion of Machine Buying, but Wall Street Managers Still Won't Chase",
@@ -948,37 +1127,6 @@
    "published": "2026-12-07T07:31:01+00:00",
    "theme": "Flows",
    "tags": []
-  },
-  {
-   "title": "Tiger Brokers (HK) Launches South Korean Stock Trading Services",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUVFXMTQtV2tFWEZXT1IxUnhYUld6N1ZwckQ0MWRpZ1ExWFNwS3VpdW5GMU9MZFBuUW1wVFBoVWgxWk9yMTlZWkNxRlIyaVhVT1dHMHNXUTZQSVduamNGalBWd0tkTFdNN09lSVR0WUFZUGZsSFplQVl6c1pSTUlLZVoyeWRPS05McGdIVFZGUnpCSHhkUjBWLXMyX3phQUFobHc4Vk93bzZ5b29mOXlOS1JnRVNlUkstWUNuakxYRQ?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-07T07:30:00+00:00",
-   "theme": "Korea",
-   "tags": [
-    "Korea"
-   ]
-  },
-  {
-   "title": "South Korea’s KOSPI Falls 0.34% After Swings as Holding Firms Rise Amid Chip Weakness",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yQlFmWTBJZzBRR2o0NzRvSTIzYkxtaDVfS0JaYkQ5MnM0R2hYd25YT28waTNNT3FFcHM4RWg2MDRuQWN4UjdpeHJlNTVXN3p0ODBsRGp2U2Y?oc=5",
-   "source": "파이낸셜뉴스",
-   "published": "2026-12-07T07:06:24+00:00",
-   "theme": "Korea",
-   "tags": [
-    "Korea"
-   ]
-  },
-  {
-   "title": "Japan, South Korea Stocks Close Lower as Kospi Falls 0.34%, Nikkei Drops 0.54%; Kioxia Jumps Over 4% on Buyback News",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRnJEVFplU1Q5bENxWG50Q0d5YUY3Q0ItRXZ1VHpPdWd1NDgyX2lHTURpdW1qVkRRNUtackVaa01PQ2FYUmtOU2pzVVpfUHJRYU5PSlJMWGJMRU9qSGhyVUhRcVV1eGV2MERzZnBuTUZ6bnFHaUVHLVkxWHhGejRFY2dOVnVIb2lidGlzZ01rVjF3Y2FfeVR4TEs2UWZXbHlySWRNRko5bkxSZGJUSllKcWp2eTZnbDdIRTZENnZOV0NoZXhzMDVwSmpNNEE4NWstOXFoc21R?oc=5",
-   "source": "TradingKey",
-   "published": "2026-12-07T07:00:35+00:00",
-   "theme": "Korea",
-   "tags": [
-    "Japan",
-    "Korea"
-   ]
   },
   {
    "title": "Morgan Stanley PWM’s Vincent Chui: Extended trading hours good for China, Taiwan clients",
@@ -992,26 +1140,6 @@
    ]
   },
   {
-   "title": "KOSPI edges lower as AI concerns weigh on investor sentiment",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY0ZCaEVMZUtvUi1HaUVaUmhUbWlEWU1kdG5ZZGVwOUJ0U3JSSGhxYnVyR0FVRjM3MktHWFBDTGo5VEpfNTFLMnBfajU1dmo2VXlCMnFfT2VVYXJBQXBpd2NlZE84NjNfTXRZU1hsdWdoWXh1Q1pFazJock12ZHl3NdIBlAFBVV95cUxNckJYTEdTN2pzUGtJckNtREtfN1k5NktJLVRoa3dfeWR0R2VFTXZvSmxwclRmV09MdFZkMFVNdWxKaC0yQU12czNBRnkyM0hsNHI3UGliTmFiRmQ5V3RoNTRqaXdMN0F5dmE4V0NmTnBrZGxFZFJSUUFfMjg4V1VuLWxEYXBUTksyRjVjaU1Va21RWlVF?oc=5",
-   "source": "Chosunbiz",
-   "published": "2026-12-07T06:56:00+00:00",
-   "theme": "Korea",
-   "tags": [
-    "Korea"
-   ]
-  },
-  {
-   "title": "Korea Eximbank, IDB Invest join hands to secure critical minerals",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObjZ4MGxteVZaNzBmb1MtQll6bFNaSDFRb0RUbmFnR0VNTDdPWEoyOURVQ05lbVVWTzc2OW82eGJMUGdVM25RejZ3Rm9rcHhrNXZUbWVGbVB0MV8xcUJsekl2elowNGI1bF9xWFBpellhUU4tNHBEV21oVDN0aEhmMFhkQzdkT3gwZF9qVHIxV1RmMmpDYzlVTnlNZnlZcGFTV1J3d3lHMVh3THdIVjhrRU9OdDNMY2RGS3VHaXF5UVVFN1dsU04wWldPWdIBywFBVV95cUxObjZ4MGxteVZaNzBmb1MtQll6bFNaSDFRb0RUbmFnR0VNTDdPWEoyOURVQ05lbVVWTzc2OW82eGJMUGdVM25RejZ3Rm9rcHhrNXZUbWVGbVB0MV8xcUJsekl2elowNGI1bF9xWFBpellhUU4tNHBEV21oVDN0aEhmMFhkQzdkT3gwZF9qVHIxV1RmMmpDYzlVTnlNZnlZcGFTV1J3d3lHMVh3THdIVjhrRU9OdDNMY2RGS3VHaXF5UVVFN1dsU04wWldPWQ?oc=5",
-   "source": "The Korea Times",
-   "published": "2026-12-07T06:45:03+00:00",
-   "theme": "Korea",
-   "tags": [
-    "Korea"
-   ]
-  },
-  {
    "title": "India Private Bank Stocks Narrow Gap With State-Run Peers as Rates Rise",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWRZdnFzdWdKd0ZFYmp5ekx6NE1yblFIQTdNOTJGQlVTTkhtX2dNdVM1RDdYVEsyYndWbG12Z291NlNQMURma3lBblVtclhteDZ2RGNFNm0tdFFZQ3FNX0tXUFVCb2p4RDZiM0N6YWhEenhreU5VQVJzWmU3d0FGcFNZd0hlTTgwV3ZDU3lmNzVUeUNVeXlyeGFsb2JQTVVUWjYyTzY3ZHY3aDUybTRWdWxfVi1pbXlm?oc=5",
    "source": "Bloomberg.com",
@@ -1022,13 +1150,13 @@
    ]
   },
   {
-   "title": "Seoul stocks close tad lower amid AI volatility",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM3BVNUVBWTRvc3dsR0xTVVRzNzBaZHhjTUFsZWFQNjBJX0FmM25iRjVCTi1QRnRkV294Q3JPbTlJVmEyOEpsRnNLUXVHMUFFOWRRenBIU2R6OGVicXFYbG1RNUNJVmRtMy1hRUV1V2pYT0FEemdjSUdoVmJRMXBFUE9CbWVYWktmaFEycTljZ2dPLXRnUUtUMk9uM1RiQdIBngFBVV95cUxPM3BVNUVBWTRvc3dsR0xTVVRzNzBaZHhjTUFsZWFQNjBJX0FmM25iRjVCTi1QRnRkV294Q3JPbTlJVmEyOEpsRnNLUXVHMUFFOWRRenBIU2R6OGVicXFYbG1RNUNJVmRtMy1hRUV1V2pYT0FEemdjSUdoVmJRMXBFUE9CbWVYWktmaFEycTljZ2dPLXRnUUtUMk9uM1RiQQ?oc=5",
-   "source": "The Korea Times",
-   "published": "2026-12-07T06:41:04+00:00",
-   "theme": "Korea",
+   "title": "Markets rally for 2nd day on buying in IT stocks; Sensex jumps 681 points",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOXzlVamdvNmxxb0RwNGxwYUJlbUdYYU5wYzBkcnduZkpDT2trZnJCcXNqUERtUDl2T081aVZPajUzcVg0Wmo3RGg5N0hIRWJKU1NHRE92V1NmanE0R0h1YUJuSVpmSld1RExmS3owLTdfS1NMV1ZWb0dNMWkxRUdha3BLUGRUc3VDZUpPY3ZzUklwTnFKZUNTOWRkRWJnUlA3R3FuRmNDYXJZQlBmbVlPMXg3eW9kR2JqQkhVT1NidjF1Z9IBxAFBVV95cUxNOU5XT3VfZVRHVm1KbjhOMDlfMnR3anotNDdmcWNLZzlselJkd1pkTWU2VjEtTGVEV3RLbnV0N3hFeTFPdkd6LTJvTVpHQnlxampPc0c3YktKelRiV3ZGWHRYRzk2SUdEMHNYUkdGbzZOUWRTTGkzeU1OOW80a2pKWkhvM24zWG94SUd1VHFjY2hiVGZYZUNoaVVaN2hDUXBuaXVHckZCMXZ4QWNuM1FVZ3U0TU9ydkJtVGhqMEZiRVR4aGlN?oc=5",
+   "source": "Rediff.com",
+   "published": "2026-12-07T05:30:43+00:00",
+   "theme": "Flows",
    "tags": [
-    "Korea"
+    "India"
    ]
   },
   {
@@ -1040,34 +1168,10 @@
    "tags": []
   },
   {
-   "title": "Wall Street's 23-Hour Trading Kicks Off With Monday Session in Asia",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTE91QjBqRlctamZvUk44UmxPaUF2ODUydVJoLTdPamZ2Sk52ZjFoTFkxTERubXlwRGl5akNFNjdJYmJuVDdtYmpWLUxTR0szbkVSMENpQ25IVFBYVDh3QmR4OWNiVDNoX0VCYkhjOUVFS1RIdVdrczRGdGEtWVVaZ21GaHUwTGZJTDI0azg4b1o3OEhuMEhvVWp5cnhvWkdkdXBCWF9TdTNjUnRUNHF5ZmZTMUlvVmJHMF90eA?oc=5",
-   "source": "marketscreener.com",
-   "published": "2026-12-07T01:59:12+00:00",
-   "theme": "Strategy",
-   "tags": []
-  },
-  {
    "title": "The Week Ahead – The Bounce and the Chop Came on Schedule. Now the Fed, Broadcom and CPI Get Their Say",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNM0JsS3BOdzNJdktHRG1aVzdrVG5IR2dkQ3hZWngzd0tZUFBWeE83NVk3QzZSc3VldDNHM0Z4QXpac1ZldUMwQTlnTXlJRW13ckM4ckx4d0UzNXZhVENRWHNEWnY0d0twLU1ORTU4eG1JMG9TbnpJR0k2WnlMSVQ0eFRRVUJGaHUxV0NBTy1ZREVxUm9sMWlMYTh3ZmhIZ2Q3S29QZ0dSaTh2MkUwOGVHSHhRdE1zOF85dWtZcDBvRFZyTTd0aFBKUldYYTFGREpvVHNSSXdFQTBzdw?oc=5",
    "source": "RealMoney Pro",
    "published": "2026-12-06T21:22:00+00:00",
-   "theme": "Flows",
-   "tags": []
-  },
-  {
-   "title": "Samvardhana Motherson schedules investor meetings from Nov 12 to Dec 9",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2hZSUM0X1JlYzlDLUlMWFd3ckh5MWlyWlRGczVyRTVza3ZYdnRrRS1GTG1ScndORWIwcVVrTk0yc2d6ak16RkdfZFdhcmljT2poN011UGwtVXNLQVZnQlp2S0w4NEVnS3dwUmNGNzZpTnNIYmtKX0lzQXBPLUhhaHB6bjEyOGwzOWhvZGpTZ0pEcTZJVi1nS243TVExT1Awd080cXJadEVYNUFsQTRKbzhOMDZIMmdmZ240?oc=5",
-   "source": "scanx.trade",
-   "published": "2026-12-05T23:13:46+00:00",
-   "theme": "Strategy",
-   "tags": []
-  },
-  {
-   "title": "Anthropic IPO: $19 billion index demand meets SpaceX supply warning",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTXNXQl9mcWhodmE1b0dfWjQyVE5ObEtMWF8wLW53dE5RaXNVejlqdjBNVUFPekU2WTVrM05yWkhLM09jOFZha2VjRk83NjBRSndWbTgybFdFZW04MUlQd3R1MXhkdVRfakJ3RDI1alNyS1RxNFJnbEV1N3NGV1BsS1E3Vkxsd2Q0QzBKMGVCRGVVUE85NTdKRHYzb29FZEpKRjFPS1lGbFRwTkE?oc=5",
-   "source": "scanx.trade",
-   "published": "2026-12-05T20:27:15+00:00",
    "theme": "Flows",
    "tags": []
   }
